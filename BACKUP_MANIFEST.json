@@ -1,0 +1,4756 @@
+{
+  "source_release": 48,
+  "source_commit": "77a0ee23843cf44acc2128b4581f8e0f146d45bb",
+  "prepared_on": "2026-09-22",
+  "original_commit_count": 48,
+  "original_files": [
+    {
+      "path": ".env.example",
+      "mode": "100644",
+      "git_blob": "257b6a2ec04ffbb0d1e4c7d9b8c6e45720cc71a2",
+      "sha256": "4429ec2bef6f5cb1c803e67e577f43a17f828323f073b7000632c7164b173068",
+      "bytes": 533
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "git_blob": "7df3eeceaa1846fa2e966959f17da8a140653835",
+      "sha256": "9a8a4270044ee94dc09ad505616c1caf4d9472fd50565e96e25726274485051c",
+      "bytes": 560
+    },
+    {
+      "path": ".npmrc",
+      "mode": "100644",
+      "git_blob": "0edab15acd641cb940bbc25a32a6a60eae98ced7",
+      "sha256": "494e64a8818b6158e89321250500ad5ad018e33ad5cfea06a1cacd2cf4da75fa",
+      "bytes": 76
+    },
+    {
+      "path": ".openai/hosting.json",
+      "mode": "100644",
+      "git_blob": "494eeefa8efb5d19cb73a7da496ef29a2ae33a2e",
+      "sha256": "1287836ea23df37ae775699f326550db9144685ced2dc3b1a966057689f813a5",
+      "bytes": 91
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "git_blob": "0cbd1a51fc41edda20d2dd0d6166ad6f31b2d8f3",
+      "sha256": "039ff7febcc17dabfc47b4545e7b24a3d9b55e87e29a883d02253a18a6da505d",
+      "bytes": 4661
+    },
+    {
+      "path": "SUPABASE_SETUP.md",
+      "mode": "100644",
+      "git_blob": "547f83ccfee575cda75e76480cc719f8cf79e90a",
+      "sha256": "469a8aaa8c84a5cedc60f9c03f007bace0e1e3f279a5b71ae7ec33caa423cc53",
+      "bytes": 4632
+    },
+    {
+      "path": "app/account-restricted/page.tsx",
+      "mode": "100644",
+      "git_blob": "e538be4cd973f965723a019a2e6b28f57757976b",
+      "sha256": "3b6f4b773649789b44269c5280f5635016390935708ad454a432e09ebf80d040",
+      "bytes": 4912
+    },
+    {
+      "path": "app/admin/announcements/page.tsx",
+      "mode": "100644",
+      "git_blob": "456eba51c0eddfab60d7272b5ada62ee2d758e7e",
+      "sha256": "01ea2229d7f8d2136c25584051f1466f73569876cd34bd0fd4c730dc92691c9b",
+      "bytes": 1344
+    },
+    {
+      "path": "app/admin/commerce/page.tsx",
+      "mode": "100644",
+      "git_blob": "79bb6e3a7e6a14a5b1644fa92c78792474d5a132",
+      "sha256": "8970c79b6cec14747677ba7552bb761a85630db97cd640e14f46c46a2a54de5a",
+      "bytes": 3477
+    },
+    {
+      "path": "app/admin/customers/[id]/page.tsx",
+      "mode": "100644",
+      "git_blob": "8da4a2a0c66fa0ef9f28794096c85f260b1d6089",
+      "sha256": "e2042d21be37f9cb7cba5c43eeb9b40cec73512ba281c9508ab4ca7aa57b34a5",
+      "bytes": 28265
+    },
+    {
+      "path": "app/admin/customers/page.tsx",
+      "mode": "100644",
+      "git_blob": "7a9a4171217ff01134c77be7d38146b429431eeb",
+      "sha256": "7b57db0217b49b9ade74a161497e6e2affa57222dfca8d7fd02e31c6f8499a7f",
+      "bytes": 20063
+    },
+    {
+      "path": "app/admin/earnings/page.tsx",
+      "mode": "100644",
+      "git_blob": "41dfedbbf1f62b028efb11053c0d19c1115f1bd5",
+      "sha256": "42dfed95d290b01719d6cc559eca08138d0dc8953073459370696409555d5ed6",
+      "bytes": 22822
+    },
+    {
+      "path": "app/admin/error.tsx",
+      "mode": "100644",
+      "git_blob": "3e66ee239ec10cedf0cea49115327605be69c91f",
+      "sha256": "06007f3a78e0d631a78334764ecbb2394ab1f45fb611d8973c501fed3feddd22",
+      "bytes": 80
+    },
+    {
+      "path": "app/admin/finance/admins/[id]/page.tsx",
+      "mode": "100644",
+      "git_blob": "9771fcdac69b5569146badebb21bfad46fd81cd0",
+      "sha256": "d7e61c00ce69dbac39e5579c44329e00dbbb39bf3672710247fe96a209e2d34c",
+      "bytes": 17187
+    },
+    {
+      "path": "app/admin/finance/page.tsx",
+      "mode": "100644",
+      "git_blob": "d2f4933dc3ad59b9b7564bd546832ca929cf69d3",
+      "sha256": "9cdbfcf732a1ba727ea07500f1eddbe0e5506aad62c1ed3bbb4767af78040024",
+      "bytes": 26478
+    },
+    {
+      "path": "app/admin/inbox/page.tsx",
+      "mode": "100644",
+      "git_blob": "3237f49e40fae382858b4978f67fde81e4992a80",
+      "sha256": "7b313d57c764f6931c12fd54fb59f0364b2eb2b5142ab40783d4cfa63f28956d",
+      "bytes": 569
+    },
+    {
+      "path": "app/admin/layout.tsx",
+      "mode": "100644",
+      "git_blob": "6bbcea44f901b2f36c23a2d3bbde1ef9dc97e470",
+      "sha256": "5baa2e1c4156d98680c43b066ea4a20102ce2005ddfd621c78099f487d232994",
+      "bytes": 954
+    },
+    {
+      "path": "app/admin/loading.tsx",
+      "mode": "100644",
+      "git_blob": "8267e0b39d68718121695bf3add59f7f3586128f",
+      "sha256": "7da5302b1ee36b2cc1db1abc22efb7e7bb52b958918a0d2801d5e73e048aab59",
+      "bytes": 70
+    },
+    {
+      "path": "app/admin/messages/page.tsx",
+      "mode": "100644",
+      "git_blob": "0a6549fe66c4fd3ffe6f25171fb4d01dbcb2b51d",
+      "sha256": "0d3c70a7036c4713862b592d21a6b4edfd6bcbd6973cc791646141a6056bea04",
+      "bytes": 1474
+    },
+    {
+      "path": "app/admin/orders/[id]/page.tsx",
+      "mode": "100644",
+      "git_blob": "ff3f8fa899ed53f5879515a8975ffa7537ec1fbe",
+      "sha256": "135b9aad98479be5dd2963a62eb39ac89a23dd6b98fa10d5e62efad4b7f4afe3",
+      "bytes": 18303
+    },
+    {
+      "path": "app/admin/page.tsx",
+      "mode": "100644",
+      "git_blob": "fef641d65a89bd03d4c84384023632a7a062a22e",
+      "sha256": "f6916ffe425a844d455b47a48db8da8bac173435bf18b858c3b88046a3fcfa0a",
+      "bytes": 15774
+    },
+    {
+      "path": "app/admin/payouts/error.tsx",
+      "mode": "100644",
+      "git_blob": "30b45bff293777656031d97e313b2b121582679b",
+      "sha256": "789136ad2127088ad253ce3171257a6668b03a2bbc5a8d89f66f0750599e1f0a",
+      "bytes": 1112
+    },
+    {
+      "path": "app/admin/payouts/page.tsx",
+      "mode": "100644",
+      "git_blob": "3be05e0e47710b5301ac776b21d9ce82441fb8c8",
+      "sha256": "1a8dc091635c6a3d7a4554587723b6bfa9880e6128c8bc19bb3311abd09653e8",
+      "bytes": 7961
+    },
+    {
+      "path": "app/admin/rewards/page.tsx",
+      "mode": "100644",
+      "git_blob": "116ff84c4599d1b1590df41e0a4f6560a7bb2191",
+      "sha256": "31e50c215b2ded62bb137170494a7703d93304bc92cf83f1668b5c4017054f89",
+      "bytes": 8549
+    },
+    {
+      "path": "app/admin/support/page.tsx",
+      "mode": "100644",
+      "git_blob": "4e4e41f33a355324d4f5b20c6eba7f950e89584a",
+      "sha256": "8c79a1600d70ddba3a98a2cadbe8e3f2012e851530aa8a35a68b2946bfc2ecb7",
+      "bytes": 5536
+    },
+    {
+      "path": "app/admin/team/page.tsx",
+      "mode": "100644",
+      "git_blob": "e3ce10208b5c202037a1dd1642e48b90de266f8b",
+      "sha256": "ccc7b01671fdaea9da8fe1d64a8f77750f0b6ef9dd7e58a04c0ede1912fdcd79",
+      "bytes": 10463
+    },
+    {
+      "path": "app/auth/callback/route.ts",
+      "mode": "100644",
+      "git_blob": "92d488fca6b85833603fc95e117611d6beaeec35",
+      "sha256": "b4490bf0d92554472e7b466c99b98a9b502c07f4ea1650f2ab1c648057e39074",
+      "bytes": 705
+    },
+    {
+      "path": "app/buy/page.tsx",
+      "mode": "100644",
+      "git_blob": "de800dcc3326be205f8dc7ae8069138c8043f911",
+      "sha256": "f1d66df06b1ffdbfc903d2ddf9a6036bcbd6e48efebf151add423cc608f3c82e",
+      "bytes": 6135
+    },
+    {
+      "path": "app/chatgpt-auth.ts",
+      "mode": "100644",
+      "git_blob": "8d1fb3534463fb53fc0ff10ce6d5eccebf5964fa",
+      "sha256": "17a965f8948b21510cdf8ecbd70c5fdf58100e10970463f6a8fd2cc4795f8044",
+      "bytes": 2404
+    },
+    {
+      "path": "app/dashboard/page.tsx",
+      "mode": "100644",
+      "git_blob": "34bb8ba65596421916d8d8855c04f5f036d6e8bb",
+      "sha256": "cc20be717da913d78f020cb9e7ba9b34651dafc5769b73e59b1f202b85834138",
+      "bytes": 7965
+    },
+    {
+      "path": "app/error.tsx",
+      "mode": "100644",
+      "git_blob": "3e66ee239ec10cedf0cea49115327605be69c91f",
+      "sha256": "06007f3a78e0d631a78334764ecbb2394ab1f45fb611d8973c501fed3feddd22",
+      "bytes": 80
+    },
+    {
+      "path": "app/forgot-password/page.tsx",
+      "mode": "100644",
+      "git_blob": "07a159b73d1d7cb96b6c4b49ff4e610fedb8aaab",
+      "sha256": "3c01af64fba506e327ae6f8d33c6e345a7210a1a5cc19d777bd88e5ea2e03045",
+      "bytes": 365
+    },
+    {
+      "path": "app/globals.css",
+      "mode": "100644",
+      "git_blob": "186239ab9bae5aa49bf40e84bfd9353940cd1ca7",
+      "sha256": "edf5a7a9919c6f62e20c9f58916a5fc33b5da369355a170717dcf0f46c1c84f5",
+      "bytes": 4984
+    },
+    {
+      "path": "app/layout.tsx",
+      "mode": "100644",
+      "git_blob": "21f026201f09cbdbeec18269eae1e45270bcedc9",
+      "sha256": "79e0ec20bb8ff9f844f0354d1bece91602f0f671d24a297dd3f08d78bce079dd",
+      "bytes": 742
+    },
+    {
+      "path": "app/loading.tsx",
+      "mode": "100644",
+      "git_blob": "8267e0b39d68718121695bf3add59f7f3586128f",
+      "sha256": "7da5302b1ee36b2cc1db1abc22efb7e7bb52b958918a0d2801d5e73e048aab59",
+      "bytes": 70
+    },
+    {
+      "path": "app/login/page.tsx",
+      "mode": "100644",
+      "git_blob": "f0c3d55e48dfa6e3db3484d7858fb67c4308ce1b",
+      "sha256": "02b035fc7ead778f9af8265a6438ecb136a1861f8ececc6f12f32e18f9512d06",
+      "bytes": 455
+    },
+    {
+      "path": "app/loyalty/page.tsx",
+      "mode": "100644",
+      "git_blob": "6ae2363a8eef98f1f86e1b70660d21201ece4d2a",
+      "sha256": "cfa15acb0931f0579ac48d03a98b7b7122f72acea662839561facb645d346580",
+      "bytes": 10843
+    },
+    {
+      "path": "app/orders/[id]/page.tsx",
+      "mode": "100644",
+      "git_blob": "989f4c3e4d2e9dafe277da100fa4eebee8c0ac5a",
+      "sha256": "8b2b3a341a4c639e3992807838c3283c68a80b2c8b8d8e0723d44fa89078b4d0",
+      "bytes": 18675
+    },
+    {
+      "path": "app/page.tsx",
+      "mode": "100644",
+      "git_blob": "a020c653b68f07b939b24397212dd666309bb867",
+      "sha256": "98c4748f10913d5cceaccc83337b85b046fd8d1ccf2f9b7a2c3dfbe2d8982b6b",
+      "bytes": 119
+    },
+    {
+      "path": "app/register/page.tsx",
+      "mode": "100644",
+      "git_blob": "d4ac83c1e04c4e6b746983da513489bac19f76f4",
+      "sha256": "f292ab9e063134b535508eb0e63f1853193e77b87df6a15022849874e8e1215e",
+      "bytes": 525
+    },
+    {
+      "path": "app/reset-password/page.tsx",
+      "mode": "100644",
+      "git_blob": "8246f4a3a8d4e182e6bd2165beb97c13fe410945",
+      "sha256": "8b71d811042ee35b6c105f12d7ef14dcc633ef7210325c3b1c0ea15f746e67da",
+      "bytes": 359
+    },
+    {
+      "path": "app/support/page.tsx",
+      "mode": "100644",
+      "git_blob": "d28284c7d58fa4c00fc503f5648fbf43636dc20f",
+      "sha256": "f40031fff924378bec8bf0919e25455ddcf53e407cb7a70ae5df309193ca1a35",
+      "bytes": 5670
+    },
+    {
+      "path": "build/sites-vite-plugin.ts",
+      "mode": "100644",
+      "git_blob": "26563fdd77ff1027eeb08917d15d733da79a560a",
+      "sha256": "81b7cbfaeb970611572256aba0e313425beb3809f6426f63750696c15d9c756b",
+      "bytes": 1254
+    },
+    {
+      "path": "components.json",
+      "mode": "100644",
+      "git_blob": "c8f5bb16f79ed774f67415a8dc2b4a38243e3e90",
+      "sha256": "31f4ca67a4a62572571003d3d5aac85ee6fbfca67a192924bac6b168d95e98fd",
+      "bytes": 420
+    },
+    {
+      "path": "components/admin-availability.tsx",
+      "mode": "100644",
+      "git_blob": "afb1d17edb97a8dfb7244463bc05876eb6631d65",
+      "sha256": "5a4fc898b976b12707537a8150ec63906b1d44bc9a9bbe23164e3e7d305b31be",
+      "bytes": 4604
+    },
+    {
+      "path": "components/admin/admin-duty-control.tsx",
+      "mode": "100644",
+      "git_blob": "d4a5ab66fda675156f43316e094693abe3794cbc",
+      "sha256": "2429cb8a50841d6251621b43de9f013588afec800ee7b46e297fb7aa524d26b0",
+      "bytes": 3199
+    },
+    {
+      "path": "components/admin/admin-fulfillment-actions.tsx",
+      "mode": "100644",
+      "git_blob": "838bd721f08f0bb45c7619d91e72bf0e5b514408",
+      "sha256": "7d1eb6f40e18560f5cf8a702326f7bb2123ad9ecfe176c8907cac69661bb9c43",
+      "bytes": 11570
+    },
+    {
+      "path": "components/admin/admin-header.tsx",
+      "mode": "100644",
+      "git_blob": "de7131cffefb3d039af1ccefc35ddb08c8203789",
+      "sha256": "ae73bfe68f5d743ed5eff4cd09bb82bdc6e3b7cf81646528217e1be770c22539",
+      "bytes": 538
+    },
+    {
+      "path": "components/admin/admin-loyalty-actions.tsx",
+      "mode": "100644",
+      "git_blob": "8da62d5f869061836a01cb0cb665865e8a63437f",
+      "sha256": "38b139813da774927e996890a9e1b700e8eb7cd156578ffedc70eaa147298421",
+      "bytes": 10241
+    },
+    {
+      "path": "components/admin/admin-navigation.tsx",
+      "mode": "100644",
+      "git_blob": "800a4b65a7422dd17ff7c5bb7973b969efc2a1b8",
+      "sha256": "e2e20533cd6934304978f8fd3d990b7e040cf8f24214ca5223997c3850cc4e03",
+      "bytes": 2170
+    },
+    {
+      "path": "components/admin/admin-payout-wallet-form.tsx",
+      "mode": "100644",
+      "git_blob": "fc560185e662811115c2d271167ee7a2fdd5520b",
+      "sha256": "991b6a93aac62d9f57adcd1bf9192068e02f3616ead54fa3db6a995254a7b17c",
+      "bytes": 3994
+    },
+    {
+      "path": "components/admin/admin-presence-heartbeat.tsx",
+      "mode": "100644",
+      "git_blob": "1c22e5779cb32b831d4a1c954f9575b62eacfecd",
+      "sha256": "e072e151305ffb1ba8a7b00aafc598abf9688a3878bda0fbd524b58dbca117bd",
+      "bytes": 678
+    },
+    {
+      "path": "components/admin/announcement-editor.tsx",
+      "mode": "100644",
+      "git_blob": "7e4c8e48d4a623f5010e30f8c1c2bf2b1b56361e",
+      "sha256": "e72fe8ad02544dcd8054ab6279bf39cb8d03c6e5d28ed9573522d5e7bc201894",
+      "bytes": 5806
+    },
+    {
+      "path": "components/admin/communication-inbox.tsx",
+      "mode": "100644",
+      "git_blob": "c33feeac8b5f475f29d0532378e3e577d0606c78",
+      "sha256": "b04e84a8bda6190b1c5aaf3333b1725c2180769a89c8265c9b729a89e014a554",
+      "bytes": 10668
+    },
+    {
+      "path": "components/admin/finance-performance-chart.tsx",
+      "mode": "100644",
+      "git_blob": "507d796b250b908443084a53b38566cd7c2758c2",
+      "sha256": "abb6edf282b31f48d513c6ef753ceb659ebe34d56c304a838eefa87676ebeae4",
+      "bytes": 1891
+    },
+    {
+      "path": "components/admin/master-admin-team-actions.tsx",
+      "mode": "100644",
+      "git_blob": "6be350392f14442781cd6841a36c65adb3e3d76a",
+      "sha256": "d1c006c2fc49838a1e3e8dd1aa7c3fb73bdefe579f0f719f5b0d4016ef105f04",
+      "bytes": 14521
+    },
+    {
+      "path": "components/admin/master-commerce-controls.tsx",
+      "mode": "100644",
+      "git_blob": "ab34f526a1dc899792c29f9c5a3c5dfacf94fa67",
+      "sha256": "510cfc39e3f683c97e0fb33b0a16322f4ec054e89b1bb255e1b54a6e2c634042",
+      "bytes": 24992
+    },
+    {
+      "path": "components/admin/master-customer-controls.tsx",
+      "mode": "100644",
+      "git_blob": "49cbc339e072aa53ecc446b2343eb4314ec7ba39",
+      "sha256": "d2bc9f5fd5ca97fa7f8610259750a37b08777312ab63ac86f42fba0c88d04211",
+      "bytes": 30213
+    },
+    {
+      "path": "components/admin/master-rewards-actions.tsx",
+      "mode": "100644",
+      "git_blob": "07939f880787b85ac2298af49bfa03e89bf3718f",
+      "sha256": "bb564f3c858521500c6acd1a60d271eb6da997cdf5e16e035b23f6a19f535e17",
+      "bytes": 33084
+    },
+    {
+      "path": "components/admin/monthly-statement-download.tsx",
+      "mode": "100644",
+      "git_blob": "1db80cb3c9590d3c66dfce6f4d2224a2b182ab03",
+      "sha256": "cccfd51d212311945fc198679573fcf40f6d5cd42296a9d91971a507793a1798",
+      "bytes": 3339
+    },
+    {
+      "path": "components/admin/payout-requests.tsx",
+      "mode": "100644",
+      "git_blob": "0c28308cf1f81115f75d5857f093266e31e2edbe",
+      "sha256": "b5b13a9eee654397fbd9fca52d6de78288e5b69213c146e1780fb42927b7dff4",
+      "bytes": 14866
+    },
+    {
+      "path": "components/admin/payout-settlement-actions.tsx",
+      "mode": "100644",
+      "git_blob": "e3b6a5e2551f564b3e6c69667ad5c19a5457e797",
+      "sha256": "a16e4a5f4e985e7e3365ecbfadbfb38a2a57edcc3ba4bfd9cd5a45e475a1d53d",
+      "bytes": 35006
+    },
+    {
+      "path": "components/admin/quick-replies.tsx",
+      "mode": "100644",
+      "git_blob": "30954c09f698ff87028b6a1c7f88899fe6fb9f48",
+      "sha256": "958a3c320df5e94376cca8172d9cc98c1a0944d89310630ef56069a5607ff3bc",
+      "bytes": 6201
+    },
+    {
+      "path": "components/admin/staff-messages.tsx",
+      "mode": "100644",
+      "git_blob": "8c13ef9e6f5dc5bf03508986490555954485f406",
+      "sha256": "7a9ebfe8ea678c81a8fe5d70b6a6543b584b2773e77b8e71e96ae8cee174c6e4",
+      "bytes": 14007
+    },
+    {
+      "path": "components/admin/support-inquiry-actions.tsx",
+      "mode": "100644",
+      "git_blob": "cd4a31e8e962ac4bb870861fe9ebdd95ee2e66a6",
+      "sha256": "d71fa44aa121635de293dfe8e65cb2b11c3a4b4980adf7b5d7bcee2dbbb08b14",
+      "bytes": 3445
+    },
+    {
+      "path": "components/announcement-banner.tsx",
+      "mode": "100644",
+      "git_blob": "cb9bb3fb5ed2725856de014158dc710bdaf4cd2b",
+      "sha256": "c59ea9e446919eb421ed96347fad08906a1e6c31716b496bda4f9a870421b572",
+      "bytes": 1251
+    },
+    {
+      "path": "components/auth/auth-form.tsx",
+      "mode": "100644",
+      "git_blob": "eb52d959012dbc59b29fadd3597feee9d8957e16",
+      "sha256": "f0f0faa92823d413fb11c2cf4bd978991c5761d8dd35e6525ca871d577c30ff1",
+      "bytes": 7654
+    },
+    {
+      "path": "components/auth/auth-nav.tsx",
+      "mode": "100644",
+      "git_blob": "bc0f00d21a96497a775a6b8f42771ff524412ddc",
+      "sha256": "5defcfb7d4b16f859d66efbe139f30c0a07c24594f88d98ab6c87d6e3c63a379",
+      "bytes": 1425
+    },
+    {
+      "path": "components/auth/auth-shell.tsx",
+      "mode": "100644",
+      "git_blob": "410f55e7cf986f9fb4d861085484cb8183dcf258",
+      "sha256": "3c6938c3bc7cd4086d2333f058c497d9a890df46c9b7c6da9046b4727b4c2b31",
+      "bytes": 2367
+    },
+    {
+      "path": "components/auth/logout-button.tsx",
+      "mode": "100644",
+      "git_blob": "0528656a9219b883104a548c002b55efe4f72c77",
+      "sha256": "dca659dc84cfb645360df6646edcd06f44773da0b42ff026880710bc5718c521",
+      "bytes": 632
+    },
+    {
+      "path": "components/automatic-payment-status.tsx",
+      "mode": "100644",
+      "git_blob": "a2d5fca5cf0d1533c0bc20da38c3103638d94017",
+      "sha256": "70be4684f487ec5064ead157fda26b08b30ef62eba7194015f071cae8fc6997a",
+      "bytes": 4273
+    },
+    {
+      "path": "components/brand-mark.tsx",
+      "mode": "100644",
+      "git_blob": "a466534936680433e89317806cd38d9d1221bce5",
+      "sha256": "c00fb8e4571e34ada3079c28548695b9b3fd964ea0bf1f1d1a19f8dba670e6e0",
+      "bytes": 681
+    },
+    {
+      "path": "components/buy-stars-flow.tsx",
+      "mode": "100644",
+      "git_blob": "fb7517e689784855f2cca53ebb5a53ee2d57b65c",
+      "sha256": "8ff511b07050ba457fed8de387175893f7ead560f2f7a0aafab0519772238324",
+      "bytes": 34025
+    },
+    {
+      "path": "components/chat-screenshot.tsx",
+      "mode": "100644",
+      "git_blob": "b9fdc466edc42d376bae2da63d198debfee1f42e",
+      "sha256": "2188fb7b41e975d55095a6e3d8a3b570a255485ed11a1cf8e95ac9a533b9fe2c",
+      "bytes": 1569
+    },
+    {
+      "path": "components/copy-id.tsx",
+      "mode": "100644",
+      "git_blob": "9f7dc17736a0f0dd265bd57c66e0f39ba387363d",
+      "sha256": "5975e180a770154efb1f05fa70f14813712d343c2ce038ff9171ccd1cb263d2f",
+      "bytes": 619
+    },
+    {
+      "path": "components/customer-navigation.tsx",
+      "mode": "100644",
+      "git_blob": "e35a5aea5011cdde0e4293162cedf93254a15b9d",
+      "sha256": "d69fd6673d0c8e6087d4e07248a0c0033f6b237284136bba7e7ccfe4636d11e6",
+      "bytes": 613
+    },
+    {
+      "path": "components/customer-order-history.tsx",
+      "mode": "100644",
+      "git_blob": "44920761e5b5d85f1e9dcba73deb457098bff038",
+      "sha256": "ed5934993e6b4ecb7db138a0b94a38350de4707eac98a45b08832f1622ef2a26",
+      "bytes": 6652
+    },
+    {
+      "path": "components/customer-record-tabs.tsx",
+      "mode": "100644",
+      "git_blob": "740890c943f1770f67bf92e87af3157e4a9a8baf",
+      "sha256": "3bf40ee7395c401380d52adc7a748f71e8c077c4501f39bfc60196493b9236ae",
+      "bytes": 649
+    },
+    {
+      "path": "components/customer-shell.tsx",
+      "mode": "100644",
+      "git_blob": "16b8693347699d681911e374f288239a79712d75",
+      "sha256": "44f6a2970f840931c6284d42c964708ef2c6c3197ea1637720dbae765dc8c9ab",
+      "bytes": 1158
+    },
+    {
+      "path": "components/invoice-download-button.tsx",
+      "mode": "100644",
+      "git_blob": "13a7a23b66556e88e2ec158f4e66d55dbacb5aaf",
+      "sha256": "0ed086889d87532dd96743d3f4c472ab8c8d19c2e82989cd461d29821578e320",
+      "bytes": 2681
+    },
+    {
+      "path": "components/loyalty-earning-notice.tsx",
+      "mode": "100644",
+      "git_blob": "f905b21cd273fb4e3c56c511d0adb3be70025188",
+      "sha256": "e9151360fffe7bd77158ef54c6edb8bcfadbcc0125fcdd013306a330aefa60af",
+      "bytes": 713
+    },
+    {
+      "path": "components/loyalty-redemption-form.tsx",
+      "mode": "100644",
+      "git_blob": "5ac69b01a56bcab5af3a1817e08f2cfb0d72b3e4",
+      "sha256": "10bd608f0fbe051cd234f5b1c4f7d625a5f94d592c5bc24ece97d8343878fddb",
+      "bytes": 8173
+    },
+    {
+      "path": "components/notification-center.tsx",
+      "mode": "100644",
+      "git_blob": "25952a7a386d303dbffb5b642e1b96a3bc5c5b71",
+      "sha256": "48b9a5808e44864344b3b92549b2fe3b32db79ad09d3346969aed96d92623e04",
+      "bytes": 8316
+    },
+    {
+      "path": "components/order-conversation.tsx",
+      "mode": "100644",
+      "git_blob": "ab7ef73d226602ef4e933e5501131aa4142ca27a",
+      "sha256": "de021006beb87eaa283665e92164fb4443589ac4abf8b0833642f4a3ad2c9a1c",
+      "bytes": 9012
+    },
+    {
+      "path": "components/order-rating-form.tsx",
+      "mode": "100644",
+      "git_blob": "d71d1c8653692af126872fe717f23605f22bdb6a",
+      "sha256": "eaee30401ac7d0679c281ae3855ab7d434d82fe4e59c0253498043ed73bbdc26",
+      "bytes": 4449
+    },
+    {
+      "path": "components/order-realtime-refresh.tsx",
+      "mode": "100644",
+      "git_blob": "9a8598b7b30e92218c0beb09a0c713ae962518a6",
+      "sha256": "2fec4b87ee9717a1e1c6c0f43672c428fbfd407f58155432f681e3a5a5a12479",
+      "bytes": 1584
+    },
+    {
+      "path": "components/payment-address-qr.tsx",
+      "mode": "100644",
+      "git_blob": "eaac4e3dea1900fda47435953b24c2465309d5fe",
+      "sha256": "71ef3d13761eb38e1823d822d9a439e8798a9d2ce3de3a36e3fb66c29fccbe57",
+      "bytes": 3293
+    },
+    {
+      "path": "components/payment-quote-card.tsx",
+      "mode": "100644",
+      "git_blob": "419548583e388ae554b37391672ca77dc865e797",
+      "sha256": "e7679707c7bb2010952563da5d0dddabc4e4b5f85e54bd463f0920dddf5fcca3",
+      "bytes": 5965
+    },
+    {
+      "path": "components/record-pagination.tsx",
+      "mode": "100644",
+      "git_blob": "26690dbcfeca8b2b68da0bc25221bd62d68bbf51",
+      "sha256": "8d2d7ac88f2b1ea51b89d469f4612de82575a0f781397e109de3bac1bdaff9cc",
+      "bytes": 898
+    },
+    {
+      "path": "components/route-error.tsx",
+      "mode": "100644",
+      "git_blob": "e0d2d1a754a64ea03f22f9e6fcf52d5571baa5d8",
+      "sha256": "de00aae9be5c6e4ed357b27c0e4092260f456f8572eb2f79b469548f76711282",
+      "bytes": 627
+    },
+    {
+      "path": "components/route-loading.tsx",
+      "mode": "100644",
+      "git_blob": "0185d738de011530efe61b0c930e7edc4da8a494",
+      "sha256": "49890b8d953ff8d5dff1c0f5e98e461336a40416e161b63b14e9c7e56d102d83",
+      "bytes": 333
+    },
+    {
+      "path": "components/starvia-home.tsx",
+      "mode": "100644",
+      "git_blob": "d34aa9b1027beeecc45415ebd8de0ba96c36cede",
+      "sha256": "4673cb862990f10fef813f339b24311c384a604852ad07ed5fb4a9346f38110c",
+      "bytes": 15375
+    },
+    {
+      "path": "components/support-inquiry-form.tsx",
+      "mode": "100644",
+      "git_blob": "8b61ba1d7ffbb8dc9574b66f9ff1c827cc919ec4",
+      "sha256": "587e08ab87e1197bd4509f0a9487d14e1a9aaac5db4f11096555c59a341d0393",
+      "bytes": 6685
+    },
+    {
+      "path": "components/theme-provider.tsx",
+      "mode": "100644",
+      "git_blob": "58bd0dc324ae82e6e42de01a1ef5b22307353fa1",
+      "sha256": "3e6cde377550aa2dcc325568950b809fb34afe6570605779793903ee7fa135ac",
+      "bytes": 299
+    },
+    {
+      "path": "components/theme-toggle.tsx",
+      "mode": "100644",
+      "git_blob": "fa2a1172f633095d2d4b86f50dd5c92e632d779a",
+      "sha256": "3a60235cd5540b805ee2947aef5e47b60d1e43bbc4bdc2dbe97faa73e0e44b6f",
+      "bytes": 1323
+    },
+    {
+      "path": "components/ui/accordion.tsx",
+      "mode": "100644",
+      "git_blob": "91e3a250ce6ee0797b0258454d774800650adcc8",
+      "sha256": "a4f153089ba886dfcf73fac26b5c01ca933fa12fbe88df6fb723912bfffdfbb0",
+      "bytes": 2048
+    },
+    {
+      "path": "components/ui/alert-dialog.tsx",
+      "mode": "100644",
+      "git_blob": "dad327341382f200b84d5f833eb1b7a74b0e7469",
+      "sha256": "9a8d950f2b9b4352d5ebb762fb44d5c28c2d353aa29712071973656a8736e311",
+      "bytes": 5439
+    },
+    {
+      "path": "components/ui/alert.tsx",
+      "mode": "100644",
+      "git_blob": "f99164ed4b320790482f514342dab5e72f284aca",
+      "sha256": "2cc59b5f7bda91c1670884b1bf46bfc8a2a6f226cef184f5762acc037188885b",
+      "bytes": 1614
+    },
+    {
+      "path": "components/ui/aspect-ratio.tsx",
+      "mode": "100644",
+      "git_blob": "57e38fa96f9c0cb767d7b8de0d6dbc171d1b921a",
+      "sha256": "b1c157886236782cb92d8fbcd4749532aaf6d8aabefd6e157ca40358f902f407",
+      "bytes": 274
+    },
+    {
+      "path": "components/ui/attachment.tsx",
+      "mode": "100644",
+      "git_blob": "5bdd1ce7db5800eb55198cd0291a1e47dc67fb0d",
+      "sha256": "ae8a25dd1a896d3964e3ef54d97e51221b418cde287dfd794428b89951c5c790",
+      "bytes": 6002
+    },
+    {
+      "path": "components/ui/avatar.tsx",
+      "mode": "100644",
+      "git_blob": "ea658505703a577fe93341e5e1a0b478c27245f7",
+      "sha256": "58a846bf1617b94b9681921db9b8461d0145f311424663d11678a06b6153cb34",
+      "bytes": 2916
+    },
+    {
+      "path": "components/ui/badge.tsx",
+      "mode": "100644",
+      "git_blob": "6eb2a057aae0e23a74368cc4daf9657210e9a740",
+      "sha256": "46a0de5224f6a5d5d63d45246534288518dce888f031064bff925bbc7fe6ad97",
+      "bytes": 1776
+    },
+    {
+      "path": "components/ui/breadcrumb.tsx",
+      "mode": "100644",
+      "git_blob": "004bb63a4c92229e612b6126d79fb7b078aa7565",
+      "sha256": "d4c0831bba2212e778248f54a6ace6ef378df8bba4616d1abf27787a31eabae5",
+      "bytes": 2350
+    },
+    {
+      "path": "components/ui/bubble.tsx",
+      "mode": "100644",
+      "git_blob": "792146e61d80ef595d032d5d09a3d572d50f1374",
+      "sha256": "870cc0c5cfc8a515053f7e41e706a6bd017a909b45f1305fd3b164a52cc4483b",
+      "bytes": 4699
+    },
+    {
+      "path": "components/ui/button-group.tsx",
+      "mode": "100644",
+      "git_blob": "cd550d7afca6562548afe3f595b352406f7f3951",
+      "sha256": "784c89d8ee683e1bc972ae69e6ea8225a7f63abe22aa1b5fc3423ae8a2a399c0",
+      "bytes": 2202
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "mode": "100644",
+      "git_blob": "4d38506cee5430d95a59ec6a2a0cef2b79217e7a",
+      "sha256": "cc36af0f8b5019c33cc039fbf03bb952a513072b15b55b53c592b78af3e5f4c4",
+      "bytes": 2392
+    },
+    {
+      "path": "components/ui/calendar.tsx",
+      "mode": "100644",
+      "git_blob": "5d31419b130a18c52320f5a21546a9236123b6bf",
+      "sha256": "3855fbe0d3f8ad3a4b93071f98b76a9f6782d46ec8b05f5d2ddbee1e4e39bc84",
+      "bytes": 7832
+    },
+    {
+      "path": "components/ui/card.tsx",
+      "mode": "100644",
+      "git_blob": "acf57dc5a534792273b8fb86227e92e001f3dc53",
+      "sha256": "c48dd3b96be90a7066f1aebf294f0af9d00ebcdc367d5d4aca55429ade570c1c",
+      "bytes": 1987
+    },
+    {
+      "path": "components/ui/carousel.tsx",
+      "mode": "100644",
+      "git_blob": "0e05a77ea155fde6af5d9a4848b1d3953df6ea5a",
+      "sha256": "b7ea0dda3903d972c186f739e23da61f547bc83b5a0bf13b16856577846d5fc3",
+      "bytes": 5556
+    },
+    {
+      "path": "components/ui/chart.tsx",
+      "mode": "100644",
+      "git_blob": "9813c584e125847d88e9e7e7f9edff7e9ba45a97",
+      "sha256": "45aa5ea4a386f4fb5b8869ff4bab3a08cf89255190ee322043baf84c3e950b6a",
+      "bytes": 10614
+    },
+    {
+      "path": "components/ui/checkbox.tsx",
+      "mode": "100644",
+      "git_blob": "f5a7e433f3795b82a00c5c06a1fc6decf116a84a",
+      "sha256": "b23ab9d4deeedf2ac8f512c368361ede681aa383437ef48563a6f9b7dbe95f27",
+      "bytes": 1214
+    },
+    {
+      "path": "components/ui/collapsible.tsx",
+      "mode": "100644",
+      "git_blob": "2f7a4e7fc64a8874373c1584646a63f28cd63c47",
+      "sha256": "c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b",
+      "bytes": 795
+    },
+    {
+      "path": "components/ui/combobox.tsx",
+      "mode": "100644",
+      "git_blob": "2415bd801031a16bbcee8343058825feecfaea69",
+      "sha256": "2d68e78b2dc7e38a085f222dede60a80b4f8229a6e91732c484605e204d46735",
+      "bytes": 9158
+    },
+    {
+      "path": "components/ui/command.tsx",
+      "mode": "100644",
+      "git_blob": "8fe3ccb406be52d28961b0c0220e87ecd19596ca",
+      "sha256": "361193df1e3d64a9e9b5048f045264782fcb387aab3f00f2b805fdcbf538b16a",
+      "bytes": 4818
+    },
+    {
+      "path": "components/ui/context-menu.tsx",
+      "mode": "100644",
+      "git_blob": "5aaca76552cf0468b1def03c9e2c42f1f0b60734",
+      "sha256": "2cf1fcf59df0649a3e2a126d1df2f639145f6b6bf5689ee54af1f40ab1245017",
+      "bytes": 8268
+    },
+    {
+      "path": "components/ui/dialog.tsx",
+      "mode": "100644",
+      "git_blob": "84bdef4bb307087da1bfaf3cadf7be5dbda73f24",
+      "sha256": "dce39c6adc47d997bd2567f8b7a72f466b0134715105cd42f9194007b8ecdb14",
+      "bytes": 4303
+    },
+    {
+      "path": "components/ui/direction.tsx",
+      "mode": "100644",
+      "git_blob": "22e165774bd595fbf41d0c45efef1cf996897983",
+      "sha256": "84ae2ad658207f0e0f367978e5508cd8027cd00c29c41d3d13db21a708c3d1e6",
+      "bytes": 506
+    },
+    {
+      "path": "components/ui/drawer.tsx",
+      "mode": "100644",
+      "git_blob": "ad08671442203fe345093f364696bdf43528e0b7",
+      "sha256": "cb6eaf58eb0757ca91af284e5d925b89a42ad7eb19cb3f44c575a3487aa9350f",
+      "bytes": 4255
+    },
+    {
+      "path": "components/ui/dropdown-menu.tsx",
+      "mode": "100644",
+      "git_blob": "ae1fcf62f1e3b648554789b8fe02943d92bf00fc",
+      "sha256": "98f0dcdae38225b73734aceeb9213dd751fea2c72ea520df31003cd133deac8a",
+      "bytes": 8418
+    },
+    {
+      "path": "components/ui/empty.tsx",
+      "mode": "100644",
+      "git_blob": "ce4b0095f6d19d2eae2e465060e9060b0c210856",
+      "sha256": "ae95bdcf367a076ae02e7925f14522a148798f72d9651749c6d55497dba584c0",
+      "bytes": 2396
+    },
+    {
+      "path": "components/ui/field.tsx",
+      "mode": "100644",
+      "git_blob": "ec849dae4d3dd06a973ba22e4b2248a25cf18148",
+      "sha256": "ba67d76f017ac059fc86cf8c344e0b2991c4322d3619e125498c19b87f6eefbd",
+      "bytes": 6159
+    },
+    {
+      "path": "components/ui/form.tsx",
+      "mode": "100644",
+      "git_blob": "f371fea1bc35380d28678c6cf53df8f65deb2776",
+      "sha256": "315b46bb75ab7d1c6061b5d750aa4bedf6e7a455e15e2d7f9182f053d5972b1e",
+      "bytes": 3757
+    },
+    {
+      "path": "components/ui/hover-card.tsx",
+      "mode": "100644",
+      "git_blob": "91e869c0d3091cbeddf5cb0266e82ddf56f829a6",
+      "sha256": "f5d8df42c59370ec14d61bcc54f7d68e9bb7dfa0d6a872b2f7cffc2aafbf23b8",
+      "bytes": 1526
+    },
+    {
+      "path": "components/ui/input-group.tsx",
+      "mode": "100644",
+      "git_blob": "a7652d936fffd9c5bca4b88e6b9715bf559e667d",
+      "sha256": "6afbd58fea4c438e6252dc4568bddc122e84ababead4ad5cee50ace01100c9a0",
+      "bytes": 5065
+    },
+    {
+      "path": "components/ui/input-otp.tsx",
+      "mode": "100644",
+      "git_blob": "6a556afacd71996bf0e385ff2b04869fb2ee4523",
+      "sha256": "161946daa89f0eda2575b9271c0494e35807c4ffb55598a49f67160c17fec299",
+      "bytes": 2254
+    },
+    {
+      "path": "components/ui/input.tsx",
+      "mode": "100644",
+      "git_blob": "f1124aea14eee062fc2f4c55dad5f0d9de0ccc1a",
+      "sha256": "8c4612a7c41319ac5049daa3b34b080f9784b6245c17780eb87c127e58e473db",
+      "bytes": 962
+    },
+    {
+      "path": "components/ui/item.tsx",
+      "mode": "100644",
+      "git_blob": "d5dbb1a9c2e70456e45a39887a4b7cc56d484a45",
+      "sha256": "6e2144d6d87142dbbe56d568810bf546318c8aa661447ebb0d76ebbf382cb45f",
+      "bytes": 4486
+    },
+    {
+      "path": "components/ui/kbd.tsx",
+      "mode": "100644",
+      "git_blob": "2459224fbc531f6306b73aaeb22e9022d9985332",
+      "sha256": "6088c3a5432338b1719c17e9b5d0e1fa74fd1f66060f248fc88909d33a82cd13",
+      "bytes": 862
+    },
+    {
+      "path": "components/ui/label.tsx",
+      "mode": "100644",
+      "git_blob": "1ac80f701ebfe9dc02d632c08cafade732e46625",
+      "sha256": "a476e41f08b9de5bd447de66a33d8bc2ad18f2fa6b96c064778bab4b6f439f4c",
+      "bytes": 606
+    },
+    {
+      "path": "components/ui/marker.tsx",
+      "mode": "100644",
+      "git_blob": "cfa76c6c014ab342befcbf7571eb932917406522",
+      "sha256": "3d798763f094b2bb5e7ade2d5cd1b9bab498bc8ca7fd4cfaf4e5835bdedc34a0",
+      "bytes": 1864
+    },
+    {
+      "path": "components/ui/menubar.tsx",
+      "mode": "100644",
+      "git_blob": "4af16a428377f81cbb3f66adfe518308e0b690d8",
+      "sha256": "9243af8afcea03703398ccd1c2a8c0a87ad6cbaf2bd272fb609f5b79fe46aebb",
+      "bytes": 8389
+    },
+    {
+      "path": "components/ui/message-scroller.tsx",
+      "mode": "100644",
+      "git_blob": "0b05011259c026a357380c3834bce0ead8565d22",
+      "sha256": "bb7660a248e4e9589c3816c7c1c199ea1381a70d2c8476ae895b567a7a4d86cf",
+      "bytes": 3992
+    },
+    {
+      "path": "components/ui/message.tsx",
+      "mode": "100644",
+      "git_blob": "53437e8db2b0fad1da06a7499e54ddaf116295c2",
+      "sha256": "9d2952bf3b641081f09aa2739535e6bbd1be0a4946789752a2c20d8aaef43185",
+      "bytes": 2232
+    },
+    {
+      "path": "components/ui/native-select.tsx",
+      "mode": "100644",
+      "git_blob": "3058398399ad6c029ad527052475b360b114715b",
+      "sha256": "007516b111fca8c98a6c40c94ab91bb68cc5b52afce1ed1f5e510c3d86e7347c",
+      "bytes": 1995
+    },
+    {
+      "path": "components/ui/navigation-menu.tsx",
+      "mode": "100644",
+      "git_blob": "0a673f513c97fbeaae0872403b7582ab2ba7e3c3",
+      "sha256": "889d358a77de88e9cb6f39ea4895ea4c76eaf01d731b74e44f1c41e97a78a044",
+      "bytes": 6658
+    },
+    {
+      "path": "components/ui/pagination.tsx",
+      "mode": "100644",
+      "git_blob": "1dcfb0cc050c5f2bdd930522d627313d03d3690c",
+      "sha256": "374ad135c3d4ff3ec080a0009cd9745cdd0e12faa89d2b0e86074f11e5127fd1",
+      "bytes": 2717
+    },
+    {
+      "path": "components/ui/popover.tsx",
+      "mode": "100644",
+      "git_blob": "30058c4ec284ca9cad1ed1162d084ce3cd94e2b0",
+      "sha256": "31c350309ff5d3034e6ecf1b0eda75ba8855bdbf987fc7ad6d71f0ef07c5a447",
+      "bytes": 2357
+    },
+    {
+      "path": "components/ui/progress.tsx",
+      "mode": "100644",
+      "git_blob": "b3ae25089ad549b7f13125e482f99b43dd895bd2",
+      "sha256": "c8c26e8f5f041c3cdf4915347dc1d9c022f9448f149990fadcaf303e952fa57d",
+      "bytes": 755
+    },
+    {
+      "path": "components/ui/radio-group.tsx",
+      "mode": "100644",
+      "git_blob": "fe514536ed771f7adef0a6b9e4d1aeadc2c95481",
+      "sha256": "fe5ce39636d0818c2bf9c4eebddff893d1225fa2c81b5fa4bb8cbb39a8c913ce",
+      "bytes": 1460
+    },
+    {
+      "path": "components/ui/resizable.tsx",
+      "mode": "100644",
+      "git_blob": "a76832a10b4c5c2a137e25c16478567ba86daf0d",
+      "sha256": "bc63958467aa00557c551bb0d96a5ae4c965c1e1ba2380e595949d933b132f7c",
+      "bytes": 1815
+    },
+    {
+      "path": "components/ui/scroll-area.tsx",
+      "mode": "100644",
+      "git_blob": "73c4eb1cdcd4a699b150a9ddc3e87bfb90b63d09",
+      "sha256": "8bd9d986b2844c9a87de825c6de4787b6739b36c3dc9a05ccf3eb107160e4043",
+      "bytes": 1639
+    },
+    {
+      "path": "components/ui/select.tsx",
+      "mode": "100644",
+      "git_blob": "c0dc7120b4f78008ae5efc6d1c8b7ec8205c35d5",
+      "sha256": "0b796a108a4eb5ba52d9ad938b7aea36dc56ae66c703a6d0a23dbc24f96daff3",
+      "bytes": 6353
+    },
+    {
+      "path": "components/ui/separator.tsx",
+      "mode": "100644",
+      "git_blob": "cd873e3631b571060f166897b7b62e033e87c18f",
+      "sha256": "6da346505c8629a4668420d2a5ca48891383bbe0b0ceb14163537c671879427e",
+      "bytes": 694
+    },
+    {
+      "path": "components/ui/sheet.tsx",
+      "mode": "100644",
+      "git_blob": "cb53bb28b6850745c9519e8e7462e05f85a50c93",
+      "sha256": "63863cf2df8f8973e52b3459ac9bdbf81be1262dbc70eb53d5271ffb03488e16",
+      "bytes": 4188
+    },
+    {
+      "path": "components/ui/sidebar.tsx",
+      "mode": "100644",
+      "git_blob": "f5f6c5aefc88ffa2e999e284b299472215c05161",
+      "sha256": "4a8d73e7730a2b1fcecfca31299ed26db65c2307b84197a59c6ec7c01c7ad28e",
+      "bytes": 21526
+    },
+    {
+      "path": "components/ui/skeleton.tsx",
+      "mode": "100644",
+      "git_blob": "3ec6be770b846170b8e7f8916e5f165e2d1730df",
+      "sha256": "ba48dd5be5a6a1378bd4e011028654b5bf419f1e7d20ee4b9f8330c1264e7239",
+      "bytes": 276
+    },
+    {
+      "path": "components/ui/slider.tsx",
+      "mode": "100644",
+      "git_blob": "46ebc4b4df1e9baf1f3997a4b6c08ef80c84a9c9",
+      "sha256": "0e37484f4b416e79ac18c655cac961aefacf6e67085cfc2b320ea8af545635a3",
+      "bytes": 1991
+    },
+    {
+      "path": "components/ui/sonner.tsx",
+      "mode": "100644",
+      "git_blob": "9b20afe2e10fd9b94d1abc1ae732054b2fb9821c",
+      "sha256": "13ccc9b0fe4248e622f83a1d3b2f0566b72b5e04162d7d0c8db8945ecc71b55f",
+      "bytes": 1034
+    },
+    {
+      "path": "components/ui/spinner.tsx",
+      "mode": "100644",
+      "git_blob": "a70e713c5b4ecb2af186efe3fadea51805f26ba5",
+      "sha256": "3e6e6e8d37fb4069f8e43e55318f8db06fbc36e6c8be0096da3c9337c1c798b9",
+      "bytes": 331
+    },
+    {
+      "path": "components/ui/switch.tsx",
+      "mode": "100644",
+      "git_blob": "8baa844fdb17d668b3ce07cfbd6a7ef52e2eb5eb",
+      "sha256": "386d4d4deb39f34126f9700fe9bf5393d238485dd94018bba9d154dda84c62ae",
+      "bytes": 1408
+    },
+    {
+      "path": "components/ui/table.tsx",
+      "mode": "100644",
+      "git_blob": "7add5f1a22db954ac6cb3446f1bf8c8a9fc5c335",
+      "sha256": "20e5a7f224959c6b75802995706a97e9da171f693d4b6b1b436388fcd9df96f3",
+      "bytes": 2478
+    },
+    {
+      "path": "components/ui/tabs.tsx",
+      "mode": "100644",
+      "git_blob": "b463afd170637df477e36184aa27d2ad1bd3c3e0",
+      "sha256": "865d0194331b9b2be36723fa79d3575dc83078b4cb941cafee87cb72fc2cff46",
+      "bytes": 3782
+    },
+    {
+      "path": "components/ui/textarea.tsx",
+      "mode": "100644",
+      "git_blob": "e67d8fefe50c41dfa2deed9a5096d5be7691581a",
+      "sha256": "253cdeb487c73beaaccdf47fc163e36e7d5b7ae6ddf09a4f64998a109a112979",
+      "bytes": 759
+    },
+    {
+      "path": "components/ui/toggle-group.tsx",
+      "mode": "100644",
+      "git_blob": "9894607b212ff7182bf2024f4262da03df0a8973",
+      "sha256": "69f643e889e933f05c1439084480d8646f66a161c7d1cf0730ee926382ade35e",
+      "bytes": 2308
+    },
+    {
+      "path": "components/ui/toggle.tsx",
+      "mode": "100644",
+      "git_blob": "5250c98ff7f11f531af38c227230a76b7d25bf19",
+      "sha256": "ba4d0b0a2b2fee75dc36dfc19e32082e721024b919050c97fd5dc70faa924e16",
+      "bytes": 1565
+    },
+    {
+      "path": "components/ui/tooltip.tsx",
+      "mode": "100644",
+      "git_blob": "ec65c1e4255f050d9555c6cdade90a5f8a6c0c29",
+      "sha256": "a0784eb77831a799fad7991df4f1b666f876201565a80175e1aa68733574a2e4",
+      "bytes": 1830
+    },
+    {
+      "path": "db/index.ts",
+      "mode": "100644",
+      "git_blob": "19b379900d94124b674f07ffe2dbba8f70bd8d6d",
+      "sha256": "dc7610b00b918e0ffff1360a63626f16655ced3064b2eaf96095a4101fb14bcd",
+      "bytes": 423
+    },
+    {
+      "path": "db/schema.ts",
+      "mode": "100644",
+      "git_blob": "d2dd83cd250ecaa6ac022559fc9640271f2b2dd5",
+      "sha256": "13ddacbf0be50e054d450a6c642b7fdc1aa943fd6b99084711e07e58b600390d",
+      "bytes": 169
+    },
+    {
+      "path": "docs/phase-41-runtime-fixes.md",
+      "mode": "100644",
+      "git_blob": "b284c3a40dfb0268809f2f93147f6295483be582",
+      "sha256": "f0b552d77971af830b575b6bac807f4a73164b239115ff437ff5a9b3fb459ec1",
+      "bytes": 2926
+    },
+    {
+      "path": "docs/phase-42-deletion-dialog.md",
+      "mode": "100644",
+      "git_blob": "18e46a3c1ae0eced2df5349028f50d8c7d97c0bd",
+      "sha256": "d18af19b9e8f359a751483a875e6a9ec3a065f586f6aba5084ad9617f4cdf754",
+      "bytes": 1379
+    },
+    {
+      "path": "docs/phase-43-reliability-and-ui.md",
+      "mode": "100644",
+      "git_blob": "586275793aeff54aab5de6c78bb62df693a5c9c0",
+      "sha256": "0aef07cd81bc0aeb4fc197331528e69197dc4ba2ab0b04539cf3edaeea93dac0",
+      "bytes": 4373
+    },
+    {
+      "path": "docs/phase-44-order-communication.md",
+      "mode": "100644",
+      "git_blob": "c8da3ac90f84a5fe678f7a32342d7e35d6f5d434",
+      "sha256": "69086a874241e3a90bcc18189349f9cb471e4aa0a1a4d509c13fcd3bb9bef153",
+      "bytes": 3621
+    },
+    {
+      "path": "docs/phase-45-communication-centre.md",
+      "mode": "100644",
+      "git_blob": "d0ee1d71ed8d0bae1ecac2a8be1b4d41e8f0147a",
+      "sha256": "ceb5382b1dc8b1b8bfd2a027edb8c32b743b783b52cacff588905ac1675068c8",
+      "bytes": 4344
+    },
+    {
+      "path": "docs/phase-46-review-and-loyalty.md",
+      "mode": "100644",
+      "git_blob": "7c72032c2ac1521679b4c7404588f39056a1acda",
+      "sha256": "51fb92e76211910f317b7ec8cdd7659420df5d56154ef00c0673d2a07dc90f17",
+      "bytes": 9119
+    },
+    {
+      "path": "docs/phase-47-staff-messages-and-payout-requests.md",
+      "mode": "100644",
+      "git_blob": "5af9e58f4049b850de00a93b0c665955a59addba",
+      "sha256": "4cd4922a18c772b1fa536e87952fbff7c7a4b5e0f383693ddf1e6437410c91fc",
+      "bytes": 6096
+    },
+    {
+      "path": "docs/phase-48-compensation-settlement-repair.md",
+      "mode": "100644",
+      "git_blob": "2cb9a688cde5386df6180799ba542a2ac6dc758c",
+      "sha256": "31d3264be43131d874842b0299df9769b2197555c340c35004af505e4f7cc64b",
+      "bytes": 4699
+    },
+    {
+      "path": "drizzle.config.ts",
+      "mode": "100644",
+      "git_blob": "c2b2f34376984744343453838ce66658ad9d9b6a",
+      "sha256": "af081f7384aaeb0082cf422e29f139d137ca2f6a57c69b2c37b9fb1f8479867b",
+      "bytes": 148
+    },
+    {
+      "path": "drizzle/meta/_journal.json",
+      "mode": "100644",
+      "git_blob": "4377507400414768c5915808bf080a1403cf6cb3",
+      "sha256": "90cb374e093894d0efce6f1830d873a42aadd8ba49d2f024495e5cb2e1c8c303",
+      "bytes": 61
+    },
+    {
+      "path": "eslint.config.mjs",
+      "mode": "100644",
+      "git_blob": "1c56c0144ce558825265a2d79d06b1ce6150d24f",
+      "sha256": "f22a254df7d934bbf9be499d3c969a13abb7f7f64c03f5967d0095cad81dfe06",
+      "bytes": 846
+    },
+    {
+      "path": "examples/d1/app/api/notes/route.ts",
+      "mode": "100644",
+      "git_blob": "07f8318c3c290d68163e95aa3e170ad92a235f27",
+      "sha256": "a3d4a74fd53b7bf53e2df41f169d9d9d44a8b22aeb6d92f4e754956079af8909",
+      "bytes": 1700
+    },
+    {
+      "path": "examples/d1/db/schema.ts",
+      "mode": "100644",
+      "git_blob": "7bb0c157110799b9b53c767517e0d192b7201f2e",
+      "sha256": "d89eabd95716ce404f5f7ca2a254220435be8ddce7c899d7ef461ff22ec80454",
+      "bytes": 370
+    },
+    {
+      "path": "hooks/use-mobile.ts",
+      "mode": "100644",
+      "git_blob": "2b0fe1dfef3b17850bbac040665f514a8ffd0f15",
+      "sha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "bytes": 565
+    },
+    {
+      "path": "lib/admin-profit-sharing.ts",
+      "mode": "100644",
+      "git_blob": "b1436ed500c55b2b512b1a9820cd34d731239f7c",
+      "sha256": "0e82a22fe54240b982ed26453af9c23c6d003d526113988903d55c152890e493",
+      "bytes": 2871
+    },
+    {
+      "path": "lib/admin-requests.ts",
+      "mode": "100644",
+      "git_blob": "c775e4720a326e2733b587ef3cb9625eb93b1309",
+      "sha256": "03c3119a249e95ac7fbd248f691f9cc0a0c0611d22d460f3ba2208f6f118b121",
+      "bytes": 2250
+    },
+    {
+      "path": "lib/chat-attachments.ts",
+      "mode": "100644",
+      "git_blob": "f20a9de745ed10d76330b759cd3baaabe8518194",
+      "sha256": "4a404b7215dbc18f8846b274114f7ad437e93563fe3587475168c319f381ec6b",
+      "bytes": 749
+    },
+    {
+      "path": "lib/customer-access.ts",
+      "mode": "100644",
+      "git_blob": "cae743625a3acb979c13742f086cba2f2f2b1f3e",
+      "sha256": "740aee25b4fdad1ec15f59aa7a7febc372ab06d0347991f9a777e5d43a0a8810",
+      "bytes": 1487
+    },
+    {
+      "path": "lib/customer-insights.ts",
+      "mode": "100644",
+      "git_blob": "c1b795fcf80b1c32489d56dae305f86b8f39c165",
+      "sha256": "0a25f838758b26274a0574fe565cc0f4df961646a54add3740c3382a0f45226d",
+      "bytes": 2259
+    },
+    {
+      "path": "lib/delivery-performance.ts",
+      "mode": "100644",
+      "git_blob": "5380a83b1d758624e7cd5b6b19ca3652196a53f1",
+      "sha256": "cf9d4d4e73dbe483900bcc61af2eb279ea44031eb79d838132b9b4de9c90c9ba",
+      "bytes": 2925
+    },
+    {
+      "path": "lib/invoice.ts",
+      "mode": "100644",
+      "git_blob": "72c4f1eb4cb7faf2922c7341dd49b1c13d4962ab",
+      "sha256": "6cf7cd71daa91a94bda2edc52da72a1e72d2e87d2a608313e6fbc876cdadc314",
+      "bytes": 727
+    },
+    {
+      "path": "lib/loyalty-earning.ts",
+      "mode": "100644",
+      "git_blob": "257456ff099f4e573150aacf4e41c70f50fe0293",
+      "sha256": "97e01161d31d6aa8cf41d01781c0aff0f234cc9a20a03a94186883fe53f10d30",
+      "bytes": 402
+    },
+    {
+      "path": "lib/record-page.ts",
+      "mode": "100644",
+      "git_blob": "74b05cbc6027f363058e5ffd333e0fd92eef0a9b",
+      "sha256": "22dfa1dfae1e778e42d1adf79323c68fa9df937c53f1b3be78614251836680b5",
+      "bytes": 142
+    },
+    {
+      "path": "lib/safe-return-path.ts",
+      "mode": "100644",
+      "git_blob": "2ce67fff0b88e02480b3496e1064930cabbd5e6f",
+      "sha256": "fc0a0b52b114376158a0530211540e3de2d3a3aa7a5987327418787abf56f509",
+      "bytes": 536
+    },
+    {
+      "path": "lib/send-order-message.ts",
+      "mode": "100644",
+      "git_blob": "55896563c0ba62e1c8c426c51e5e50dd5e2a4055",
+      "sha256": "35b9c5f16128b48da81fcd95dea9b2ecb96f3a51b2dd9733b43ebddba6d526c4",
+      "bytes": 2550
+    },
+    {
+      "path": "lib/starvia-config.ts",
+      "mode": "100644",
+      "git_blob": "2f638acba34f33f0e777c7749ff618a946c552e6",
+      "sha256": "89325ab15b7cb33b50b036942de5f0de13700bc3b01dd73c9369e70e14d5272d",
+      "bytes": 508
+    },
+    {
+      "path": "lib/supabase/client.ts",
+      "mode": "100644",
+      "git_blob": "e50bdf6889b8195c9b7a5daae9b5ff2d1a99b295",
+      "sha256": "8317fec273b554a10f9d6b18f701a3a5e73c21a955ffedb8096197879ef118a3",
+      "bytes": 222
+    },
+    {
+      "path": "lib/supabase/proxy.ts",
+      "mode": "100644",
+      "git_blob": "c21b938a1a34d62d38a4d3512a24eaafb5f46fde",
+      "sha256": "72cb0fe8a6da94e7decc4acd5cfd95e9357a413c40d3617755e1df1157e63070",
+      "bytes": 1389
+    },
+    {
+      "path": "lib/supabase/server.ts",
+      "mode": "100644",
+      "git_blob": "af582ddbeb1c2073bae39202b544f1f3c09dd8ac",
+      "sha256": "b764d5e9a58195c67e5bd9c47076695aa10d9eb1a6d19dc07d31e5f160be2a8a",
+      "bytes": 722
+    },
+    {
+      "path": "lib/ton-payment-link.ts",
+      "mode": "100644",
+      "git_blob": "5b48c845b46983735cb6cd8e5fa7841041686aa9",
+      "sha256": "4b70e2f41cfefe43d653e28558bb110bc262ad4b11a1df0df4ada0470e017e59",
+      "bytes": 1477
+    },
+    {
+      "path": "lib/utils.ts",
+      "mode": "100644",
+      "git_blob": "b500fb167fdaa78785feb0ff03b51f8a182a44ae",
+      "sha256": "53f3d3d070f0a9082934da25b875f9499855c2b0693868dd28be8c23d8730f68",
+      "bytes": 177
+    },
+    {
+      "path": "next.config.ts",
+      "mode": "100644",
+      "git_blob": "e9ffa3083ad279ecf95fd8eae59cb253e9a539c4",
+      "sha256": "614bce25b089c3f19b1e17a6346c74b858034040154c6621e7d35303004767cc",
+      "bytes": 133
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "git_blob": "500432a3f6f0e41e5dff7276395ab34188148b80",
+      "sha256": "0a7c2e3d6ffe009ae27727e816a7eb38cea0695b2f1d9a4c0fc9bd1894f4d37e",
+      "bytes": 519168
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "git_blob": "646731cacd7d83db9870152996826f40f0d9a800",
+      "sha256": "64652af2ee771473c184f3409014f7dde05d44ec3cdbd26e4c10099a9adacde3",
+      "bytes": 2107
+    },
+    {
+      "path": "postcss.config.mjs",
+      "mode": "100644",
+      "git_blob": "61e36849cf7cfa9f1f71b4a3964a4953e3e243d3",
+      "sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "bytes": 94
+    },
+    {
+      "path": "proxy.ts",
+      "mode": "100644",
+      "git_blob": "b600234aa288cf1c1ac36edd7a350166bb4be1df",
+      "sha256": "c1c75abf8619d174c8491a0b35e732982187dd178870f8d4c85527727644ef36",
+      "bytes": 325
+    },
+    {
+      "path": "public/favicon.svg",
+      "mode": "100644",
+      "git_blob": "ca747cb66b233fedec5ff0c84f97bb4631c05dbf",
+      "sha256": "e6d2e59b7b5bbb0342e0fb496dfc262decbfe4426bbb7b047aec8d467d1dc6f7",
+      "bytes": 712
+    },
+    {
+      "path": "public/file.svg",
+      "mode": "100644",
+      "git_blob": "16fe3d3a3ab9bd42e1616ec00066faba7e4aabe0",
+      "sha256": "1e0ae4d1a1ddfa36752988647b731e4abf150c414d069ec83c96fb0aaeff0307",
+      "bytes": 392
+    },
+    {
+      "path": "public/globe.svg",
+      "mode": "100644",
+      "git_blob": "c7215fe0f2634ae9f51d15dacc09184f5343941a",
+      "sha256": "d051a8c47936990a9085693d307bb7cea1bc1b6d7ed956bcbaacf674f4ec96b9",
+      "bytes": 1036
+    },
+    {
+      "path": "public/icon-180.png",
+      "mode": "100644",
+      "git_blob": "c93099e572c1458a6b0ffdbdd195b9bbbe943b07",
+      "sha256": "e84fa599cbccf791814041935479b6fce263285f770161aa69a2c718ffc84d79",
+      "bytes": 1124
+    },
+    {
+      "path": "public/tonconnect-manifest.json",
+      "mode": "100644",
+      "git_blob": "3b95f896a547005ff1ee2cdafe85fb835ce205e9",
+      "sha256": "f5fcc3100af8f39308cbb552fc5ecbe816925f7668ee6f6da2c34d782a213b2b",
+      "bytes": 147
+    },
+    {
+      "path": "public/window.svg",
+      "mode": "100644",
+      "git_blob": "d05e7a1bc066341298657dcc304dbadc4ddcab9d",
+      "sha256": "decf1cf7bb22b5c99c4857cfcd5718ce5465c4454166317589c83fc73df74b66",
+      "bytes": 386
+    },
+    {
+      "path": "scripts/build-verified.sh",
+      "mode": "100755",
+      "git_blob": "6c69cf3ad6855c25c312b67f02fd1afffb97b63d",
+      "sha256": "2ae5329ac860076070c9217a43106a15cb5ecf907a0f7baeb9ef903f76b53c68",
+      "bytes": 661
+    },
+    {
+      "path": "scripts/install-ci.sh",
+      "mode": "100755",
+      "git_blob": "d02e1703800ada1677c8bfcb9451c791a10ac314",
+      "sha256": "f63e840679ca885f206d17b7f8285199bb6bcd47ebc360008d04d16b8e54f63c",
+      "bytes": 6326
+    },
+    {
+      "path": "scripts/sites-env.sh",
+      "mode": "100755",
+      "git_blob": "728416424d5d2f4c9a746d53621668225645356c",
+      "sha256": "df86ebfc27d2f00860036658e933ac0ddd7b5f6879aa5d51218f0863c7e1fb60",
+      "bytes": 1530
+    },
+    {
+      "path": "supabase/functions/_shared/ton-comment.ts",
+      "mode": "100644",
+      "git_blob": "0437576c200ffcefa171da4f68cb10dc6f89a0ff",
+      "sha256": "3a66323ce75e196a471dc9864fd74efa505e3292766f08bea99f460e25ec7459",
+      "bytes": 406
+    },
+    {
+      "path": "supabase/functions/admin-manage-fulfillment/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/admin-manage-fulfillment/index.ts",
+      "mode": "100644",
+      "git_blob": "da7f11a418f363274115cfdd4b3da001130baa72",
+      "sha256": "fcc484a289cd86e4431cec4525c026e0c57085d3ea586fcaa541db392042a302",
+      "bytes": 6975
+    },
+    {
+      "path": "supabase/functions/create-order-quote/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/create-order-quote/index.ts",
+      "mode": "100644",
+      "git_blob": "a512e286fbd8520e908dd9e32a48906bbe707c4d",
+      "sha256": "bf001c050961d397360a5a064efb225a2a26a8c41fd833b1ccc977ba98a32af1",
+      "bytes": 15024
+    },
+    {
+      "path": "supabase/functions/download-monthly-finance-statement/deno.json",
+      "mode": "100644",
+      "git_blob": "80af78a1fa6d12d48a8515d6929aa760a6cbf316",
+      "sha256": "cab074c9d47228a68bce1c818201efaf751d99a38f4a2402e369c754349ff55b",
+      "bytes": 125
+    },
+    {
+      "path": "supabase/functions/download-monthly-finance-statement/index.ts",
+      "mode": "100644",
+      "git_blob": "7ab82dbc2dc60be40a03f3d151f178b046b11122",
+      "sha256": "3a460b41a5fdcdbeb138b63d05556734be1bf9632cb488757dee195af2d944cb",
+      "bytes": 26929
+    },
+    {
+      "path": "supabase/functions/download-order-invoice/deno.json",
+      "mode": "100644",
+      "git_blob": "80af78a1fa6d12d48a8515d6929aa760a6cbf316",
+      "sha256": "cab074c9d47228a68bce1c818201efaf751d99a38f4a2402e369c754349ff55b",
+      "bytes": 125
+    },
+    {
+      "path": "supabase/functions/download-order-invoice/index.ts",
+      "mode": "100644",
+      "git_blob": "30ff4b09b4d2bce395f623a9ce977ed2195035ce",
+      "sha256": "eaad539f22b7e669d249b416b244787ba699f7a242913c36f8a668f26b8cf3d3",
+      "bytes": 12117
+    },
+    {
+      "path": "supabase/functions/manage-loyalty-redemption/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/manage-loyalty-redemption/index.ts",
+      "mode": "100644",
+      "git_blob": "5a34382342bd136623b04a893154d6ef83d90650",
+      "sha256": "52a765aa5622a61638423267e83ec3bb6e556fa3ee78b4013cf11a5d3fb8f155",
+      "bytes": 10284
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-commerce/deno.json",
+      "mode": "100644",
+      "git_blob": "eecfeaea7e7540cb31f2a6047f90d20347e6132c",
+      "sha256": "e2e5f424d8215046f2bf1830ce363bff0a7730d7a905430c65a162019b9e8a79",
+      "bytes": 168
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-commerce/index.ts",
+      "mode": "100644",
+      "git_blob": "a3446edb25cb5e65e745fcea19badeb2590774c7",
+      "sha256": "54c68500261cc0c4b2d0bb85fc5806725c768ca9f26887a1f520093ea920c40e",
+      "bytes": 32019
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-customers/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-customers/helpers.ts",
+      "mode": "100644",
+      "git_blob": "4e9f18bced5271cd7befaa6c32562e72af3bb749",
+      "sha256": "8336f82ba6039bb70be7b165d01b517d85ec2a8ab8f34dec69df8d2a02a87174",
+      "bytes": 3996
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-customers/index.ts",
+      "mode": "100644",
+      "git_blob": "fb87542169f43363d70216bdf53ab710a4f77213",
+      "sha256": "6c5c9a9d62e124c489117005ea82d7731f6d337d0f853c9563b79f4e9a820c01",
+      "bytes": 16010
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-rewards/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-rewards/index.ts",
+      "mode": "100644",
+      "git_blob": "5076c1966ad44f55bc2868edc9d51f8ef648bf53",
+      "sha256": "8a78ed3dd62ffe4c6324dbbb185b7c51ddfe3dee3863f0d191a15e70836ce46e",
+      "bytes": 21404
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-staff/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-staff/index.ts",
+      "mode": "100644",
+      "git_blob": "3fb96ef5ec98b312ddd524dbcb958c54fb90c341",
+      "sha256": "7aaf3159f19eec333db302ecc79d4d24e68f27b19ca3870c4d36f65f18f22b0a",
+      "bytes": 10751
+    },
+    {
+      "path": "supabase/functions/scan-order-payments/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/scan-order-payments/hash-input.ts",
+      "mode": "100644",
+      "git_blob": "545370297db7cd462f49fa60c48088e62011934a",
+      "sha256": "b1338b8d4b2478c4270f3db9af02e835875ebd7828845bcca6ab8980a55d6a42",
+      "bytes": 822
+    },
+    {
+      "path": "supabase/functions/scan-order-payments/index.ts",
+      "mode": "100644",
+      "git_blob": "9b657e845960120229226754747dc48cae302254",
+      "sha256": "1d8216ae51b73642a796dcdcd708f5361449cc570fef1c4e99c89fb3c259eeab",
+      "bytes": 14280
+    },
+    {
+      "path": "supabase/functions/verify-order-payment/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/verify-order-payment/hash-input.ts",
+      "mode": "100644",
+      "git_blob": "d91e29b11b0ee00ce0af3dd6a2a44124a0171de6",
+      "sha256": "cad0628c52e9b38d8d7737c6bf7f0d0d8eae56abcc2d3650cc81dc9a8f030221",
+      "bytes": 2138
+    },
+    {
+      "path": "supabase/functions/verify-order-payment/index.ts",
+      "mode": "100644",
+      "git_blob": "209581d987bfd5ec065fe75ba64c98c599f1e174",
+      "sha256": "9662ac5bad6a600b43d027eb9bd10d7dbc8a6feba4f980844a4dfa966568e575",
+      "bytes": 23982
+    },
+    {
+      "path": "supabase/functions/verify-telegram-username/deno.json",
+      "mode": "100644",
+      "git_blob": "c39142772f6fddf7a526bd84dc274bd4ec9c3559",
+      "sha256": "108c74e483b85053a722bac87507429954e1cc96cf098c2eb6c3a08b489cb709",
+      "bytes": 180
+    },
+    {
+      "path": "supabase/functions/verify-telegram-username/index.ts",
+      "mode": "100644",
+      "git_blob": "88ce73bea4412c0c8bf321bc885359ee23fca3eb",
+      "sha256": "52515a2e8b85a5fb130ffe34f7a01afeafea947f966c796235d33faf50cffa3b",
+      "bytes": 10536
+    },
+    {
+      "path": "supabase/migrations/20260829150541_phase_2_auth_foundation.sql",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "supabase/migrations/20260829150552_phase_2_auth_foundation.sql",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "supabase/migrations/20260829150642_phase_2_auth_foundation.sql",
+      "mode": "100644",
+      "git_blob": "004f8f92d010ae5fee6d790c9942100b44664af4",
+      "sha256": "f5f97d1c732ffde608195a950343376847fdd8ff6325e93fc2477e19dbefe3d7",
+      "bytes": 2574
+    },
+    {
+      "path": "supabase/migrations/20260829150727_optimize_profile_policies.sql",
+      "mode": "100644",
+      "git_blob": "c7c88d36e34f5fc20e9ffe05b911d5a1b87a1310",
+      "sha256": "af7279b3f1d94e1d1e3d22ac9d3f67cdac47ceb302f46a26cedf6797dd06a8cf",
+      "bytes": 351
+    },
+    {
+      "path": "supabase/migrations/20260829162000_phase_3_catalog_and_recipient_checks.sql",
+      "mode": "100644",
+      "git_blob": "ab997fc237f4daf39fe0b07926ee9f1340774910",
+      "sha256": "abd4af2ac038175739c79ea3ce21449c36eb7a4b1aaf14e6a1f0bd6c916ee769",
+      "bytes": 8426
+    },
+    {
+      "path": "supabase/migrations/20260829170000_add_telegram_verification_diagnostics.sql",
+      "mode": "100644",
+      "git_blob": "3cee6a06a7ab5ecce9d7f0b0203e9b603325dea1",
+      "sha256": "917afc566331f0759b89b297d4931a78b45d98ddc784d5d5c81eba6f02c167db",
+      "bytes": 1243
+    },
+    {
+      "path": "supabase/migrations/20260830030000_phase_4_pricing_and_order_quotes.sql",
+      "mode": "100644",
+      "git_blob": "4d9c1e40991048d6acafa528b9668c0ea785e46b",
+      "sha256": "238bd35f54e4620adbd49954b2079b36f646c7c2e0fe21f3bbfb26a0c114c9d5",
+      "bytes": 17992
+    },
+    {
+      "path": "supabase/migrations/20260830063000_phase_4_pricing_safety_and_testnet_wallet.sql",
+      "mode": "100644",
+      "git_blob": "b205f898e047eb9b7176cfb40f63d510e5b88a67",
+      "sha256": "ba7c45186e74ec8b899642f77c3440b78688f4c6ee779013f3c60b3cf86e4f6a",
+      "bytes": 10106
+    },
+    {
+      "path": "supabase/migrations/20260830064500_harden_volume_discount_tier_access.sql",
+      "mode": "100644",
+      "git_blob": "086f6a44535d7ad4722a24b2547cfda8018e3333",
+      "sha256": "ace4c67a1884ce1741afd3d4d13cec28c1537c622192c7bca903967302ecc022",
+      "bytes": 964
+    },
+    {
+      "path": "supabase/migrations/20260830080000_phase_5_payment_verification.sql",
+      "mode": "100644",
+      "git_blob": "35428c1160f37ce3f264264074492bac05e501e1",
+      "sha256": "12e4570fd2db88ee82bc6b2f06afe2b6416fd9ef0bbf2baddf14fcebfcdba616",
+      "bytes": 14097
+    },
+    {
+      "path": "supabase/migrations/20260830081500_index_payment_submission_transaction_fk.sql",
+      "mode": "100644",
+      "git_blob": "b43984c00e041fd1f75214d182bd7c59fbbf237d",
+      "sha256": "b170f27b5ebe10962c18d4ea525c8a73db7347599ab83d27743b8f1fb734b4df",
+      "bytes": 170
+    },
+    {
+      "path": "supabase/migrations/20260830083000_fix_create_order_quote_expiry_ambiguity.sql",
+      "mode": "100644",
+      "git_blob": "034a8aa30f7949190133b42b7407933e6ea43dbf",
+      "sha256": "02e827501164e836a1e4afc722adbc1c18fdcf4172638e8a8abaf3e5c705a8f9",
+      "bytes": 4681
+    },
+    {
+      "path": "supabase/migrations/20260830100000_phase_6_admin_payment_review.sql",
+      "mode": "100644",
+      "git_blob": "75f7ec5f5bff314bc825ae354bc9b427849040dc",
+      "sha256": "846549a92c1e2ac399be31fb4ae771873fbeb38a293f34d451573594d8abcb22",
+      "bytes": 3907
+    },
+    {
+      "path": "supabase/migrations/20260830101500_harden_admin_payment_review.sql",
+      "mode": "100644",
+      "git_blob": "4653071a58ae28e7c512db59435177a6249b2dc8",
+      "sha256": "5a25c6eea99abe89b989c2a2a980a1384de3b4af994021edc2debb741184cb78",
+      "bytes": 3722
+    },
+    {
+      "path": "supabase/migrations/20260830102319_phase_7_manual_fulfillment.sql",
+      "mode": "100644",
+      "git_blob": "1881c46dd098ebc4ae33a5a9845270e917c93af0",
+      "sha256": "91a67f0516c7542cbbb145d3cde3703788304fe54d7628b7a3d114d529918cc0",
+      "bytes": 16042
+    },
+    {
+      "path": "supabase/migrations/20260830140251_index_fulfillment_audit_actors.sql",
+      "mode": "100644",
+      "git_blob": "a233e8960ef792c6f53439643ce00624ccc2ded6",
+      "sha256": "22caef21bf1cee5e18f7386bb7b348f986d9ebd813ae1a16074405d83aa5951f",
+      "bytes": 427
+    },
+    {
+      "path": "supabase/migrations/20260830142849_simplify_automatic_payment_and_delivery.sql",
+      "mode": "100644",
+      "git_blob": "a937118b8ce145ad47e0d5a7126c2ead1d4bae27",
+      "sha256": "c34c254968dcea4ae2fb10612cce785aea369774cd3b454599f592f18c296fe8",
+      "bytes": 11809
+    },
+    {
+      "path": "supabase/migrations/20260830150611_fix_delivery_order_id_ambiguity.sql",
+      "mode": "100644",
+      "git_blob": "aa996b39e6375e1bc6a899bd93b7e9068239ec10",
+      "sha256": "0112f4801d139114cb4f203a1fb6d7f846607ef45c43ee984887923eb1d162b3",
+      "bytes": 5727
+    },
+    {
+      "path": "supabase/migrations/20260830152530_phase_8_finance_and_automatic_expiry.sql",
+      "mode": "100644",
+      "git_blob": "931b00e31523a9d0bc9c9a5c696a0e36f3aee016",
+      "sha256": "cee39ee3d946d593b803273dc02cbe677c332af3ceb52eb9d181e4dcf2d23ba2",
+      "bytes": 15753
+    },
+    {
+      "path": "supabase/migrations/20260830194000_phase_9_automatic_payments_support_and_customer_history.sql",
+      "mode": "100644",
+      "git_blob": "42f87d78896de425c76227f80f8e194079c8f67e",
+      "sha256": "8c323b6002c4ac9d427c1ac3749be210c2db8d5044b672b41f0670e8bcddb705",
+      "bytes": 24406
+    },
+    {
+      "path": "supabase/migrations/20260830201500_phase_9_security_advisor_cleanup.sql",
+      "mode": "100644",
+      "git_blob": "db64ace86ffe69ddf6aedc8943602058bf51fe92",
+      "sha256": "aade8e506afaea68dca3dba5096ff227cc4cee83deaf86096ddff53f4cd7d43d",
+      "bytes": 244
+    },
+    {
+      "path": "supabase/migrations/20260830202500_phase_9_quote_status_sync.sql",
+      "mode": "100644",
+      "git_blob": "50a4ab0b25c3a2b5094dbae828e45ec0c95b4567",
+      "sha256": "3cd5f37e56b0461c431201dad8bbeb916815a3ce42fc9b3c7985626a19abb5b6",
+      "bytes": 1328
+    },
+    {
+      "path": "supabase/migrations/20260831120000_phase_10_multi_admin_roster.sql",
+      "mode": "100644",
+      "git_blob": "f255e2c91f25d6439f976b1b82e79bf98e9cb2f6",
+      "sha256": "083ba6ced6a2258132b57c79240aaa377c9e2bb1dc42c3121751fe6091b018fc",
+      "bytes": 32499
+    },
+    {
+      "path": "supabase/migrations/20260831121000_fix_admin_claim_order_ambiguity.sql",
+      "mode": "100644",
+      "git_blob": "e05c82c13727b0481d4d718e33daf06e65794195",
+      "sha256": "a26bfafd91d36881e28c6932ba4ed4c5067076aefe97ce7ca6207158a552977c",
+      "bytes": 3098
+    },
+    {
+      "path": "supabase/migrations/20260831122000_restrict_fulfillment_finance_to_master.sql",
+      "mode": "100644",
+      "git_blob": "532f33608c89ed11e4e3e58ce68a31ef0f2fab5c",
+      "sha256": "e8c92ec997de0605bb795fb6318f25abcaf4d06799720fe60558cf1adaf00039",
+      "bytes": 379
+    },
+    {
+      "path": "supabase/migrations/20260831123000_harden_admin_rpc_privileges.sql",
+      "mode": "100644",
+      "git_blob": "f1c7a78f801966d49b2c49944a7a015408e4728f",
+      "sha256": "36e24ec30c1f83df00dac3756734d4da882128cf48fc645fe52a4808790fa18b",
+      "bytes": 2706
+    },
+    {
+      "path": "supabase/migrations/20260831124000_make_order_claim_race_safe.sql",
+      "mode": "100644",
+      "git_blob": "75c5839685d16e7bbb393a31c4e71269a9f7a69c",
+      "sha256": "dbbbc290e1644ac23ed243a69bc80d766fdcc2927899efcf37b148e60c866448",
+      "bytes": 3086
+    },
+    {
+      "path": "supabase/migrations/20260831125000_fix_claim_conflict_target.sql",
+      "mode": "100644",
+      "git_blob": "a93a3e4919f78f2617431319758f0634ede65a64",
+      "sha256": "456e1a54af6eee6c06e4ef446fd14f52f278b5bfad4f326ab8947c5374ac3352",
+      "bytes": 3116
+    },
+    {
+      "path": "supabase/migrations/20260901090000_phase_21_seven_day_invoices.sql",
+      "mode": "100644",
+      "git_blob": "ed5f3012e859d037ca30fd6edebc5cfd3acc05b2",
+      "sha256": "2c96656d63b149c18335515d41ffef46d6a8238701a0235bc6e099e6862d1ddc",
+      "bytes": 6867
+    },
+    {
+      "path": "supabase/migrations/20260901130000_phase_22_admin_profit_sharing.sql",
+      "mode": "100644",
+      "git_blob": "1277d533932724509b99598e9c9d063d71edbfb1",
+      "sha256": "c661d0f2830ff6f895a4b3d12927fe4e598ed81fe3154b7f11b0a6a8a9468c0e",
+      "bytes": 26117
+    },
+    {
+      "path": "supabase/migrations/20260901143000_update_fragment_star_purchase_rate.sql",
+      "mode": "100644",
+      "git_blob": "3c3b2c30c61e2bf4369363164c8d3d7d2969464b",
+      "sha256": "5eb501188fbb65a685e27174aa26cae4a435b83b9f84919b875075811ed4b669",
+      "bytes": 597
+    },
+    {
+      "path": "supabase/migrations/20260901160000_phase_25_master_rewards_and_star_grants.sql",
+      "mode": "100644",
+      "git_blob": "a711305bf46078a18afacb18eb5349547d8d57b0",
+      "sha256": "4704d248c70b46201a7b5fd07116eb1282dff6ce6e50580670a8cc077025d1e1",
+      "bytes": 19002
+    },
+    {
+      "path": "supabase/migrations/20260902043231_phase_27_payment_scan_30_seconds.sql",
+      "mode": "100644",
+      "git_blob": "ec3afd648db9660ffb753bff1ceefa330c1d66c3",
+      "sha256": "33f5c97da87f8af41e9f7d17a2d34f7d45ddf76e1b4aadc8e6b4c8e4f2866e0e",
+      "bytes": 424
+    },
+    {
+      "path": "supabase/migrations/20260902060000_fix_reward_pool_service_access.sql",
+      "mode": "100644",
+      "git_blob": "cad2447fd4206a947f60449e04c204f7d6e1b0dd",
+      "sha256": "5465909321b898b6d62232fe7a7afdfe664b210fc9372497213473736bafdb64",
+      "bytes": 9261
+    },
+    {
+      "path": "supabase/migrations/20260902090000_phase_29_loyalty_and_reward_pool_controls.sql",
+      "mode": "100644",
+      "git_blob": "3c59443aed50e6d054ae1228d870b898b78290fb",
+      "sha256": "eedcdaf4cef457cbf57f86076ee4a61f1b471745bae877c98de35e36c6819418",
+      "bytes": 31728
+    },
+    {
+      "path": "supabase/migrations/20260902092000_phase_29_loyalty_indexes.sql",
+      "mode": "100644",
+      "git_blob": "d7e88bd4e159d0bff645a3a5faa502dd737c1634",
+      "sha256": "2e35d897c8ebcd0385008d0618c9532748f94a1981936ef43129f8df1a269c03",
+      "bytes": 520
+    },
+    {
+      "path": "supabase/migrations/20260902120332_refine_loyalty_redemption_steps.sql",
+      "mode": "100644",
+      "git_blob": "f82a03fd245efb4ecb947ee83238ccdfb6b51db1",
+      "sha256": "57514d3bc44d17cfe60d07e5bc835363717cbb5fbf3844dcbf4dd34c62de0c3f",
+      "bytes": 5227
+    },
+    {
+      "path": "supabase/migrations/20260903164107_phase_31_customer_experience.sql",
+      "mode": "100644",
+      "git_blob": "0af1538f1899f8dfd857ed75b737b1d349dc70f7",
+      "sha256": "1eb69905504f35088375a3063f993024450a62aed8a476f89845a2a42e331d36",
+      "bytes": 9084
+    },
+    {
+      "path": "supabase/migrations/20260903165024_index_order_ratings_owned_order.sql",
+      "mode": "100644",
+      "git_blob": "ecd21483bb7a80cfabe0cd82c74b37ab2836ee1b",
+      "sha256": "d8e67049cf2557b1c4a129e599a464f7b6bfaa8fb868335d134757aadddae6ed",
+      "bytes": 181
+    },
+    {
+      "path": "supabase/migrations/20260904090000_phase_32_commerce_notifications_promotions.sql",
+      "mode": "100644",
+      "git_blob": "fb5403ade8144a6c394945a31c75ce0c30fdc617",
+      "sha256": "d04a7d4b7a9e00ef8d292455ab928240cf3732bb3aaeaa95b20aeda54dad52e8",
+      "bytes": 56571
+    },
+    {
+      "path": "supabase/migrations/20260904153000_phase_33_testnet_ton_admin_payouts.sql",
+      "mode": "100644",
+      "git_blob": "b1ca8dafdc937224ea391b502e83e44e7606b77f",
+      "sha256": "9cdb4749849cf92c8cd7adb1e63a1e8d13705028b398962a63cd8125aa79d17f",
+      "bytes": 30331
+    },
+    {
+      "path": "supabase/migrations/20260904154500_phase_33_payout_index_advisors.sql",
+      "mode": "100644",
+      "git_blob": "9d724d5539b15dad7c01e17b6f951ff33d6845de",
+      "sha256": "7647c37ad7b6c8aa223d3b6de2b174ca6e10b3e17b38d2a2010f613d827601ba",
+      "bytes": 302
+    },
+    {
+      "path": "supabase/migrations/20260905050929_fix_checkout_payment_settings_access.sql",
+      "mode": "100644",
+      "git_blob": "442fdcdcfd36fa56e938be948fd4f43888ff2ac9",
+      "sha256": "0cc7687a809d4ffea9f4943b0e130d450c9e6a010ec49507d93ed57820102c69",
+      "bytes": 616
+    },
+    {
+      "path": "supabase/migrations/20260905090000_phase_35_reward_funding_and_payout_balances.sql",
+      "mode": "100644",
+      "git_blob": "e96fa4ef9150e6f08386ca35b8582099e0cf0373",
+      "sha256": "9267e922c8a089364393bca1492b9db25b598619739debe31eb763f72a5d969b",
+      "bytes": 56567
+    },
+    {
+      "path": "supabase/migrations/20260905092000_phase_35_reward_funding_advisor_fixes.sql",
+      "mode": "100644",
+      "git_blob": "009f1b7ec113d6a8cc05233ce369d8e70cd1c268",
+      "sha256": "68da49657af35cd4d99aa46d6c255871513cd36b68a11e0eb2bffe583c224f91",
+      "bytes": 353
+    },
+    {
+      "path": "supabase/migrations/20260905132147_fix_master_payout_configuration_access.sql",
+      "mode": "100644",
+      "git_blob": "fc143f321c197ef6336fb6ccd7ebeb1d0fd76163",
+      "sha256": "7333410d92744a65eb58772bceaece022ee81e2d6f4e2f5c700defaeda918df5",
+      "bytes": 1082
+    },
+    {
+      "path": "supabase/migrations/20260905142745_phase_37_payout_notifications_and_comments.sql",
+      "mode": "100644",
+      "git_blob": "ea371d4e2503fbad35a7100d922bda13bd9ac8c2",
+      "sha256": "5feeffcc9c6b48bbba9c8ba673465ae6d9cdfc0655bb8e2cf4700bf13bd49eeb",
+      "bytes": 7676
+    },
+    {
+      "path": "supabase/migrations/20260905143950_phase_37_payout_comment_rollout_safety.sql",
+      "mode": "100644",
+      "git_blob": "b6e6e5cd9f3e2f30dc8eb4de41f24d483fcbc558",
+      "sha256": "47d939750d79d91ae9eed43114946d8569e33531a80f6d9813ee311b1e8ed120",
+      "bytes": 610
+    },
+    {
+      "path": "supabase/migrations/20260906042554_phase_39_master_customer_directory.sql",
+      "mode": "100644",
+      "git_blob": "ce80060af4225f490726504adb2c1e4b0eed3a9f",
+      "sha256": "b2be00c1f1d117e4c5e4cf8b4db8556a56ad0082c96f6b5a427823c025da935a",
+      "bytes": 10481
+    },
+    {
+      "path": "supabase/migrations/20260906043620_phase_39_customer_rpc_invoker_security.sql",
+      "mode": "100644",
+      "git_blob": "40e21c3ae09713ad2595855cad0c46056ca965de",
+      "sha256": "93fbec176f6dce861f1ea42181a88dab773d376374e0645ddae3f933b4930476",
+      "bytes": 438
+    },
+    {
+      "path": "supabase/migrations/20260906062000_phase_40_customer_controls.sql",
+      "mode": "100644",
+      "git_blob": "907aee3ff0afa6ad1e91bc55c8a9249126e604e4",
+      "sha256": "0c56e74aa685b99a8bbaf08637c5c086fb54bf12bb8a1560f5c6bc9424417e9b",
+      "bytes": 36731
+    },
+    {
+      "path": "supabase/migrations/20260906063000_phase_40_advisor_hardening.sql",
+      "mode": "100644",
+      "git_blob": "b59ef3fbf8819f65d1f170d7455309a84cb64557",
+      "sha256": "f9b5ee1901a4728ea586483fcb17bc55c5bc189b761126d90edafd0abce5c337",
+      "bytes": 4052
+    },
+    {
+      "path": "supabase/migrations/20260906063500_phase_40_private_gate_execution.sql",
+      "mode": "100644",
+      "git_blob": "882685f7dd6ad6bb774ce01595fed248e90b8eca",
+      "sha256": "f46e16a17095ecfca685b764eda601c8aab9466d8401cdf0c4eb215cf3e90e08",
+      "bytes": 281
+    },
+    {
+      "path": "supabase/migrations/20260906115445_fix_customer_control_service_authorization.sql",
+      "mode": "100644",
+      "git_blob": "eff5eac83d571a4060c76b7a1fc1b9c36e1a4174",
+      "sha256": "ea5f8c66f2eb2437243390330b973b18473a08ace3c4883796bc88305173fa74",
+      "bytes": 18756
+    },
+    {
+      "path": "supabase/migrations/20260908112027_reliability_and_reporting.sql",
+      "mode": "100644",
+      "git_blob": "b2bc5757ad5314c021d0ee9449d084794e6c6253",
+      "sha256": "d85384a70fd223e4a51d1ebc5b177c68fc27e12dddae382a80d40afe03a07d99",
+      "bytes": 18379
+    },
+    {
+      "path": "supabase/migrations/20260909034047_order_communication_and_announcements.sql",
+      "mode": "100644",
+      "git_blob": "e1657607941e8d9bbe8c1204cdbb12bfb986f01d",
+      "sha256": "2ed23959f578750d1cc6df039bb8572868f32ad3ab034aeffd50dec3207adb0a",
+      "bytes": 8917
+    },
+    {
+      "path": "supabase/migrations/20260915151825_admin_inbox_screenshots_quick_replies.sql",
+      "mode": "100644",
+      "git_blob": "cc393a92018c657d09726d425c6baf76fa4016f0",
+      "sha256": "dbabacc6e2970d1280b987efdc80b43dd15457dfb1329536b9e0720e49c61336",
+      "bytes": 10643
+    },
+    {
+      "path": "supabase/migrations/20260918142326_loyalty_earning_rate_snapshots.sql",
+      "mode": "100644",
+      "git_blob": "8442761a8b111ee39d69c1142eed8529dcd51e03",
+      "sha256": "36bf9cdf942651b206742b67c94c5aca2b8502ebb81167b65b63020cadd7dd27",
+      "bytes": 3405
+    },
+    {
+      "path": "supabase/migrations/20260920094158_staff_messages_and_payout_requests.sql",
+      "mode": "100644",
+      "git_blob": "4319de5d9de34c81af237f4ff270abbdd02a2ca3",
+      "sha256": "7c953c2a34c554e3d10f79755f53e3aaa18a441ed6b44c74166c784cbc7952b4",
+      "bytes": 20396
+    },
+    {
+      "path": "supabase/migrations/20260920140429_reconcile_compensation_payouts.sql",
+      "mode": "100644",
+      "git_blob": "9b39ca59ce08481d95e91375840c28d727c1035d",
+      "sha256": "a52ef826a43acd16e8a08d40fd726e62fcaee4cddb8eec26a1c18aeea4249614",
+      "bytes": 11666
+    },
+    {
+      "path": "supabase/operations/halve-loyalty-earning-rate.sql",
+      "mode": "100644",
+      "git_blob": "444511e1bfb9a11610e414ff3989ccae2c8e690a",
+      "sha256": "8a09b07475a57a1916dcb45561e338caa8ecf93f48986e9b36d035ecdd09912e",
+      "bytes": 268
+    },
+    {
+      "path": "tests/admin-inbox-db.mjs",
+      "mode": "100644",
+      "git_blob": "3d3bf9525afa567cf971374adc0850120ec7b450",
+      "sha256": "2ae6f1652792a084c293ae8d3b881d242a26ac885e95f0400b5d4352648a0670",
+      "bytes": 7725
+    },
+    {
+      "path": "tests/admin-inbox.test.mjs",
+      "mode": "100644",
+      "git_blob": "4e00ca43b5a00f2a5465e0c9f12237eb9a6d04b1",
+      "sha256": "24bd43ca0a86c299666cdd9060326b0cba7bfe43984b3a00a874a550c1919004",
+      "bytes": 7126
+    },
+    {
+      "path": "tests/admin-roster.test.mjs",
+      "mode": "100644",
+      "git_blob": "4c2f94db98c3970777ae34d037ca975e726a75fb",
+      "sha256": "87f5891f3aecc3ecc3a3a34a2a45f64da9244e6dd857bb7b8b0c293a9d24f2e1",
+      "bytes": 4093
+    },
+    {
+      "path": "tests/compensation-settlement-db.mjs",
+      "mode": "100644",
+      "git_blob": "4baf9b158205f4f4c8019514d83cb7ddfe476589",
+      "sha256": "01813ff304e03c7199cc3e05c97641fb0cd2f870db1a08d2c4f13f5f0c1b66db",
+      "bytes": 11800
+    },
+    {
+      "path": "tests/compensation-settlement.test.mjs",
+      "mode": "100644",
+      "git_blob": "d442022a71d61dc13a364a5fa3873d75a3d9a47e",
+      "sha256": "4199bf8eb5b2a2d36bbf16b0fce24376e54b4393d5793bf42d7f1e7a5bc762f9",
+      "bytes": 4596
+    },
+    {
+      "path": "tests/customer-delete-dialog.test.mjs",
+      "mode": "100644",
+      "git_blob": "6130e91fe9c7ff706108e17df1a555315bb0a1b0",
+      "sha256": "0457dd00e78eda978b724d2ff666d13ebcd2caf4abd37709dff13b46af871f38",
+      "bytes": 3415
+    },
+    {
+      "path": "tests/customer-experience.test.mjs",
+      "mode": "100644",
+      "git_blob": "667891cae3c4ead391503f615d47e70e44f93d06",
+      "sha256": "05cd3170aa8b24d24679a90501c8385003b7b2fb2459daa5c740f973b87a992d",
+      "bytes": 3225
+    },
+    {
+      "path": "tests/finance-and-expiry.test.mjs",
+      "mode": "100644",
+      "git_blob": "1ed442d905ae6b2e8168f268368ddb4a7092c6d8",
+      "sha256": "270a84a165e23d3d146aba7eb39128415a6a04fd3d9698846a08f01bc2e2da1f",
+      "bytes": 3226
+    },
+    {
+      "path": "tests/fulfillment.test.mjs",
+      "mode": "100644",
+      "git_blob": "7a684df88f05a68a953cb8f2f8a0ad9efe9cfbaa",
+      "sha256": "9d499201a69bc3248d51dfa47c8c11db13b3de3d7df2d104e1265d3925bf49b7",
+      "bytes": 4487
+    },
+    {
+      "path": "tests/helpers/load-payout-client.mjs",
+      "mode": "100644",
+      "git_blob": "321ea266d2458b966fe3a964d5d8114384c8cc0c",
+      "sha256": "6b8af1042aa589b18bccdd8021c1dcbb59f313f09473e38c957dc23365aab4df",
+      "bytes": 1832
+    },
+    {
+      "path": "tests/invoices.test.mjs",
+      "mode": "100644",
+      "git_blob": "868fe8adba3a0ffbf85f0657a5c3b01da7d52f72",
+      "sha256": "3724e82c2e804cc4741e4aa0d9d3349c965eb3fc1c25444289a12f71af528413",
+      "bytes": 2655
+    },
+    {
+      "path": "tests/loyalty-earning-db.mjs",
+      "mode": "100644",
+      "git_blob": "c446b760deb865f3d40db9490ee94dd50ee731bd",
+      "sha256": "f0404d113e5b4726cf72a8f32a0253a56f6ebf35d8ea575fa094d96dd493409b",
+      "bytes": 5160
+    },
+    {
+      "path": "tests/loyalty.test.mjs",
+      "mode": "100644",
+      "git_blob": "1bcecdf7a4a9d6b2b47ae88b8f3b3307cdbaf43b",
+      "sha256": "ccf8fa937431c5a6ae3ce02b5f3e10bc2485abab8db8a622c13b1231e3a4e212",
+      "bytes": 7105
+    },
+    {
+      "path": "tests/master-rewards.test.mjs",
+      "mode": "100644",
+      "git_blob": "55af4ca013d6d5ae0a4bc422e9d506a1e7b11b10",
+      "sha256": "e6b9fac0f21543da8129499b80846c51f9c5f163285c11bc2e1375476b49194d",
+      "bytes": 8419
+    },
+    {
+      "path": "tests/monthly-finance-statement.test.mjs",
+      "mode": "100644",
+      "git_blob": "31e078e4f2e0d6737f3d3b83ebabbb584f441234",
+      "sha256": "5b88434929826b7ab2ea1aab764f97e27bee457b87fbd7a286852f9e8ce849e8",
+      "bytes": 2942
+    },
+    {
+      "path": "tests/order-communication-db.mjs",
+      "mode": "100644",
+      "git_blob": "0dbc081cc7efe1a4aeddd63790b3f4caf47bd85c",
+      "sha256": "9df92feb5944dd6b7e618a21d94ac17492beb05d3bc1043f3cf7622277830853",
+      "bytes": 931
+    },
+    {
+      "path": "tests/payment-verification.test.mjs",
+      "mode": "100644",
+      "git_blob": "91b6ca35160e89f6273fdbcaa0053d44f3c30fc3",
+      "sha256": "34fcd43c721c457582cb4318e2603409c77ca23c1b3e267ffe3517d6330aa705",
+      "bytes": 5634
+    },
+    {
+      "path": "tests/phase-32-commerce.test.mjs",
+      "mode": "100644",
+      "git_blob": "bda49fb5644460269d9028fa30e3ec79ed51c81b",
+      "sha256": "6894aafd1518e3d40b7ec319e059ac89391eae028001d0efb0389d9727183200",
+      "bytes": 5313
+    },
+    {
+      "path": "tests/phase-33-testnet-ton-payouts.test.mjs",
+      "mode": "100644",
+      "git_blob": "39f4979eeb691349f451120746e46a2f87fe6b5d",
+      "sha256": "3d9efefea62db2c7a6848e83525b72aab1ea64b3cc5685273c1d3c83455001a8",
+      "bytes": 4387
+    },
+    {
+      "path": "tests/phase-34-checkout-access.test.mjs",
+      "mode": "100644",
+      "git_blob": "494bf9c0cac539dcc665e9a8d87811d3eba1a405",
+      "sha256": "35066393799b850ec6bc165a46af45085e8a1c7316aa871d0351559ce9a450f2",
+      "bytes": 1248
+    },
+    {
+      "path": "tests/phase-35-reward-funding.test.mjs",
+      "mode": "100644",
+      "git_blob": "28cc459234cb44d9aecb0340ce3384bd9964c2b6",
+      "sha256": "802a8183ee6646f8fc7179aaf272aa13dba9489491f197cf7bcb17782ec4f5c4",
+      "bytes": 5409
+    },
+    {
+      "path": "tests/phase-36-payout-configuration.test.mjs",
+      "mode": "100644",
+      "git_blob": "7ebab90488dc0f281151a938049f46d58f756b66",
+      "sha256": "0b23fb3d9eb090ad8d2323c3517fec108ababafb409de6186ca838f86791d087",
+      "bytes": 1955
+    },
+    {
+      "path": "tests/phase-37-payout-notifications-comments.test.mjs",
+      "mode": "100644",
+      "git_blob": "a7f4f56c61ac43c19ede7d013a5bb214b68e8882",
+      "sha256": "16e971996dab60db13ec8f7642c94bbd44b47e0123410c54985b3ffebff28758",
+      "bytes": 3729
+    },
+    {
+      "path": "tests/phase-39-customer-directory.test.mjs",
+      "mode": "100644",
+      "git_blob": "96d09e1737dd942435ae8fb9795c54ef74f053e6",
+      "sha256": "6fb838997c2a402855b9fc0103815cf4d95950610a62efb835f5ab78cc833b7b",
+      "bytes": 3538
+    },
+    {
+      "path": "tests/phase-40-customer-controls.test.mjs",
+      "mode": "100644",
+      "git_blob": "36a7162b002fd7b7ffa79dff968023187ffccf9c",
+      "sha256": "c70013d1b4111ccadcc56a6e938b31b3e6ae76d3b792a10b6c1b4b6a04e2a726",
+      "bytes": 6190
+    },
+    {
+      "path": "tests/phase-41-runtime-fixes.test.mjs",
+      "mode": "100644",
+      "git_blob": "d02192d39dc7360f6e57bfcdb6e859776a4ebb2a",
+      "sha256": "8f324e05027ad4c9144d7f66bc14096a26b0448a7e5c0a069a5e2aa1ded02928",
+      "bytes": 1455
+    },
+    {
+      "path": "tests/pricing-rate.test.mjs",
+      "mode": "100644",
+      "git_blob": "f692c4cadb99171d2dc4e441c442a2da336de117",
+      "sha256": "afc1635147daa6a86be7ec9768c8cc8124f0eb62bd53dc3f27aa801eb9c0d3a6",
+      "bytes": 1429
+    },
+    {
+      "path": "tests/profit-sharing.test.mjs",
+      "mode": "100644",
+      "git_blob": "87bd09d28e8b001c96d754cfe6353190e0bf8762",
+      "sha256": "e638e88457d8327789538b558500392fd4d7df614d40ff57b020a3f82540d986",
+      "bytes": 5344
+    },
+    {
+      "path": "tests/reliability.test.mjs",
+      "mode": "100644",
+      "git_blob": "d164941e4b14e5459017d849ffc6cebb4a709ab0",
+      "sha256": "bca4ac552a1f293d1f78345d14cc24710638dc909ab47d965e3386c039dea56e",
+      "bytes": 1387
+    },
+    {
+      "path": "tests/rendered-html.test.mjs",
+      "mode": "100644",
+      "git_blob": "90f8ea3c5907ba14c106378370fc4c8ff39c5dd2",
+      "sha256": "161280bb039397bd7422981cb91369ebbf9f42ead229951ceb007a18e6a08e5f",
+      "bytes": 1713
+    },
+    {
+      "path": "tests/sql/communication-local-fixture.sql",
+      "mode": "100644",
+      "git_blob": "244a81892d8014f196fd35ea77543ae999476af0",
+      "sha256": "f4cb5e9fcb17062b29c816f8b20f5009c180befda3c88cfc4195a3dd32ce8e10",
+      "bytes": 3469
+    },
+    {
+      "path": "tests/sql/customer-control-service-regression.sql",
+      "mode": "100644",
+      "git_blob": "5e8650ac56750669fc584a8311f1b30a34e6e87d",
+      "sha256": "363e38fc24dfb9c3bb575f2a5f95dbc9723ea35cd93c48ad7cab84fa4e395b39",
+      "bytes": 4865
+    },
+    {
+      "path": "tests/sql/order-communication-regression.sql",
+      "mode": "100644",
+      "git_blob": "f25f1b28aa66b9b64bf8bc771e9e8efc011a906a",
+      "sha256": "5a74cd6f0bbb433570a06b3e31b5bd2ade333bc789bf00cf0a3cb3d68d5df838",
+      "bytes": 6606
+    },
+    {
+      "path": "tests/sql/reliability-report-regression.sql",
+      "mode": "100644",
+      "git_blob": "752709b0f8c98cbd44bb3824a4c890323ce3846a",
+      "sha256": "9fe3fa410d5ee3cedd6c0d631624d6f01a309c1fa360554083821fc2d87f4981",
+      "bytes": 3124
+    },
+    {
+      "path": "tests/sql/staff-requests-local-fixture.sql",
+      "mode": "100644",
+      "git_blob": "05c6a7d7d858494f24bf8151ca8ac2872784af69",
+      "sha256": "d2d77aa9569661a03f7f516031845e468fc2bc850dd4035ac9f91aa918ff5d17",
+      "bytes": 2815
+    },
+    {
+      "path": "tests/staff-requests-db.mjs",
+      "mode": "100644",
+      "git_blob": "00b7d2ebeea6b0e73649d565a728c56a970575af",
+      "sha256": "f395993586daed6a99761ad0ba75434c01cb71f113e9d35324b310a361a016be",
+      "bytes": 12140
+    },
+    {
+      "path": "tests/staff-requests.test.mjs",
+      "mode": "100644",
+      "git_blob": "e11d4099dbf30f86816849ce59324b7263662031",
+      "sha256": "4e3272403628d612971afd24e75095872d5cb3d40872c9ee3c402e49bd43c975",
+      "bytes": 3742
+    },
+    {
+      "path": "tests/support-and-history.test.mjs",
+      "mode": "100644",
+      "git_blob": "b51ddfb9f45be49b9f4f2e2248d43710086c8bd7",
+      "sha256": "67d44ba0450bb19f9ad8b5d64cc45fd56a3fbf35c80de6cdeec2fa084bf509ac",
+      "bytes": 2991
+    },
+    {
+      "path": "tests/ton-payment-inputs.test.mjs",
+      "mode": "100644",
+      "git_blob": "4d5ddb6bf2d2938ab831a5ad49968301b9e53024",
+      "sha256": "2075e3f8dc676e43bbb7f902ebbaabc4b2c2ecb7716b90ff25411e16d3bf3eb3",
+      "bytes": 1827
+    },
+    {
+      "path": "tests/ui-components.test.mjs",
+      "mode": "100644",
+      "git_blob": "c9ed7bd6aed1bcb9865e4ae3e3a82d53cbaa7e6a",
+      "sha256": "3bc5d9cf7904f4a1f7f33c61b4fe9fdeedb06355d88b2960c8d8056891b7981f",
+      "bytes": 2489
+    },
+    {
+      "path": "tsconfig.json",
+      "mode": "100644",
+      "git_blob": "3a13f90a773b0facb675bf5b1a8239c8f33d36f5",
+      "sha256": "be18523b23b78b6e1a876ddd107d330f0168bddf09d751b57e0b5edce69c66f3",
+      "bytes": 666
+    },
+    {
+      "path": "vendor/shadcn-tailwind-4.13.0.LICENSE.md",
+      "mode": "100644",
+      "git_blob": "fad4d887a681dd49233e5ed01ee2c7a1513089a0",
+      "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+      "bytes": 1063
+    },
+    {
+      "path": "vendor/shadcn-tailwind-4.13.0.css",
+      "mode": "100644",
+      "git_blob": "7807c58eb94de8b764b9b6b7b5d8cde6d012b17f",
+      "sha256": "bc7d83425702955b4cb67cb14ede9d603f9d912376d57a2d81d661094d2a782a",
+      "bytes": 16041
+    },
+    {
+      "path": "vite.config.ts",
+      "mode": "100644",
+      "git_blob": "d8c8054909af78d5d882f49271e1e322c2bfc4dd",
+      "sha256": "43e5f02f727ca043f08ebf34789f330580a7a0cb90f426c92f4a454d066988fc",
+      "bytes": 1807
+    },
+    {
+      "path": "worker/index.ts",
+      "mode": "100644",
+      "git_blob": "b3cd137862c517c1053481cf6efdf6dd4d423cdc",
+      "sha256": "2ed36d7fa996e946d9d7695c5925e7760246f6bf8fa35c06f1bc515c087dc450",
+      "bytes": 1731
+    }
+  ],
+  "backup_files": [
+    {
+      "path": ".env.example",
+      "mode": "100644",
+      "git_blob": "257b6a2ec04ffbb0d1e4c7d9b8c6e45720cc71a2",
+      "sha256": "4429ec2bef6f5cb1c803e67e577f43a17f828323f073b7000632c7164b173068",
+      "bytes": 533
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "git_blob": "7df3eeceaa1846fa2e966959f17da8a140653835",
+      "sha256": "9a8a4270044ee94dc09ad505616c1caf4d9472fd50565e96e25726274485051c",
+      "bytes": 560
+    },
+    {
+      "path": ".npmrc",
+      "mode": "100644",
+      "git_blob": "0edab15acd641cb940bbc25a32a6a60eae98ced7",
+      "sha256": "494e64a8818b6158e89321250500ad5ad018e33ad5cfea06a1cacd2cf4da75fa",
+      "bytes": 76
+    },
+    {
+      "path": ".openai/hosting.json",
+      "mode": "100644",
+      "git_blob": "494eeefa8efb5d19cb73a7da496ef29a2ae33a2e",
+      "sha256": "1287836ea23df37ae775699f326550db9144685ced2dc3b1a966057689f813a5",
+      "bytes": 91
+    },
+    {
+      "path": "CONTINUE_HERE.md",
+      "mode": "100644",
+      "git_blob": "fd42aba9a29aa5fc594efa27dc8c7d8c0dbabf9b",
+      "sha256": "b4bc9795d7017644b405137d12f77c0bf9de0ab409d7d53425e0b626e72a877b",
+      "bytes": 6540
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "git_blob": "a20319468a7d1bb22cf9b5f01e925346be3e2017",
+      "sha256": "e30a37280a2dbf1925c4256936b05a407c3196723273a92ca6d706e54ff2f669",
+      "bytes": 5077
+    },
+    {
+      "path": "SUPABASE_SETUP.md",
+      "mode": "100644",
+      "git_blob": "547f83ccfee575cda75e76480cc719f8cf79e90a",
+      "sha256": "469a8aaa8c84a5cedc60f9c03f007bace0e1e3f279a5b71ae7ec33caa423cc53",
+      "bytes": 4632
+    },
+    {
+      "path": "app/account-restricted/page.tsx",
+      "mode": "100644",
+      "git_blob": "e538be4cd973f965723a019a2e6b28f57757976b",
+      "sha256": "3b6f4b773649789b44269c5280f5635016390935708ad454a432e09ebf80d040",
+      "bytes": 4912
+    },
+    {
+      "path": "app/admin/announcements/page.tsx",
+      "mode": "100644",
+      "git_blob": "456eba51c0eddfab60d7272b5ada62ee2d758e7e",
+      "sha256": "01ea2229d7f8d2136c25584051f1466f73569876cd34bd0fd4c730dc92691c9b",
+      "bytes": 1344
+    },
+    {
+      "path": "app/admin/commerce/page.tsx",
+      "mode": "100644",
+      "git_blob": "79bb6e3a7e6a14a5b1644fa92c78792474d5a132",
+      "sha256": "8970c79b6cec14747677ba7552bb761a85630db97cd640e14f46c46a2a54de5a",
+      "bytes": 3477
+    },
+    {
+      "path": "app/admin/customers/[id]/page.tsx",
+      "mode": "100644",
+      "git_blob": "8da4a2a0c66fa0ef9f28794096c85f260b1d6089",
+      "sha256": "e2042d21be37f9cb7cba5c43eeb9b40cec73512ba281c9508ab4ca7aa57b34a5",
+      "bytes": 28265
+    },
+    {
+      "path": "app/admin/customers/page.tsx",
+      "mode": "100644",
+      "git_blob": "7a9a4171217ff01134c77be7d38146b429431eeb",
+      "sha256": "7b57db0217b49b9ade74a161497e6e2affa57222dfca8d7fd02e31c6f8499a7f",
+      "bytes": 20063
+    },
+    {
+      "path": "app/admin/earnings/page.tsx",
+      "mode": "100644",
+      "git_blob": "41dfedbbf1f62b028efb11053c0d19c1115f1bd5",
+      "sha256": "42dfed95d290b01719d6cc559eca08138d0dc8953073459370696409555d5ed6",
+      "bytes": 22822
+    },
+    {
+      "path": "app/admin/error.tsx",
+      "mode": "100644",
+      "git_blob": "3e66ee239ec10cedf0cea49115327605be69c91f",
+      "sha256": "06007f3a78e0d631a78334764ecbb2394ab1f45fb611d8973c501fed3feddd22",
+      "bytes": 80
+    },
+    {
+      "path": "app/admin/finance/admins/[id]/page.tsx",
+      "mode": "100644",
+      "git_blob": "9771fcdac69b5569146badebb21bfad46fd81cd0",
+      "sha256": "d7e61c00ce69dbac39e5579c44329e00dbbb39bf3672710247fe96a209e2d34c",
+      "bytes": 17187
+    },
+    {
+      "path": "app/admin/finance/page.tsx",
+      "mode": "100644",
+      "git_blob": "d2f4933dc3ad59b9b7564bd546832ca929cf69d3",
+      "sha256": "9cdbfcf732a1ba727ea07500f1eddbe0e5506aad62c1ed3bbb4767af78040024",
+      "bytes": 26478
+    },
+    {
+      "path": "app/admin/inbox/page.tsx",
+      "mode": "100644",
+      "git_blob": "3237f49e40fae382858b4978f67fde81e4992a80",
+      "sha256": "7b313d57c764f6931c12fd54fb59f0364b2eb2b5142ab40783d4cfa63f28956d",
+      "bytes": 569
+    },
+    {
+      "path": "app/admin/layout.tsx",
+      "mode": "100644",
+      "git_blob": "6bbcea44f901b2f36c23a2d3bbde1ef9dc97e470",
+      "sha256": "5baa2e1c4156d98680c43b066ea4a20102ce2005ddfd621c78099f487d232994",
+      "bytes": 954
+    },
+    {
+      "path": "app/admin/loading.tsx",
+      "mode": "100644",
+      "git_blob": "8267e0b39d68718121695bf3add59f7f3586128f",
+      "sha256": "7da5302b1ee36b2cc1db1abc22efb7e7bb52b958918a0d2801d5e73e048aab59",
+      "bytes": 70
+    },
+    {
+      "path": "app/admin/messages/page.tsx",
+      "mode": "100644",
+      "git_blob": "0a6549fe66c4fd3ffe6f25171fb4d01dbcb2b51d",
+      "sha256": "0d3c70a7036c4713862b592d21a6b4edfd6bcbd6973cc791646141a6056bea04",
+      "bytes": 1474
+    },
+    {
+      "path": "app/admin/orders/[id]/page.tsx",
+      "mode": "100644",
+      "git_blob": "ff3f8fa899ed53f5879515a8975ffa7537ec1fbe",
+      "sha256": "135b9aad98479be5dd2963a62eb39ac89a23dd6b98fa10d5e62efad4b7f4afe3",
+      "bytes": 18303
+    },
+    {
+      "path": "app/admin/page.tsx",
+      "mode": "100644",
+      "git_blob": "fef641d65a89bd03d4c84384023632a7a062a22e",
+      "sha256": "f6916ffe425a844d455b47a48db8da8bac173435bf18b858c3b88046a3fcfa0a",
+      "bytes": 15774
+    },
+    {
+      "path": "app/admin/payouts/error.tsx",
+      "mode": "100644",
+      "git_blob": "30b45bff293777656031d97e313b2b121582679b",
+      "sha256": "789136ad2127088ad253ce3171257a6668b03a2bbc5a8d89f66f0750599e1f0a",
+      "bytes": 1112
+    },
+    {
+      "path": "app/admin/payouts/page.tsx",
+      "mode": "100644",
+      "git_blob": "3be05e0e47710b5301ac776b21d9ce82441fb8c8",
+      "sha256": "1a8dc091635c6a3d7a4554587723b6bfa9880e6128c8bc19bb3311abd09653e8",
+      "bytes": 7961
+    },
+    {
+      "path": "app/admin/rewards/page.tsx",
+      "mode": "100644",
+      "git_blob": "116ff84c4599d1b1590df41e0a4f6560a7bb2191",
+      "sha256": "31e50c215b2ded62bb137170494a7703d93304bc92cf83f1668b5c4017054f89",
+      "bytes": 8549
+    },
+    {
+      "path": "app/admin/support/page.tsx",
+      "mode": "100644",
+      "git_blob": "4e4e41f33a355324d4f5b20c6eba7f950e89584a",
+      "sha256": "8c79a1600d70ddba3a98a2cadbe8e3f2012e851530aa8a35a68b2946bfc2ecb7",
+      "bytes": 5536
+    },
+    {
+      "path": "app/admin/team/page.tsx",
+      "mode": "100644",
+      "git_blob": "e3ce10208b5c202037a1dd1642e48b90de266f8b",
+      "sha256": "ccc7b01671fdaea9da8fe1d64a8f77750f0b6ef9dd7e58a04c0ede1912fdcd79",
+      "bytes": 10463
+    },
+    {
+      "path": "app/auth/callback/route.ts",
+      "mode": "100644",
+      "git_blob": "92d488fca6b85833603fc95e117611d6beaeec35",
+      "sha256": "b4490bf0d92554472e7b466c99b98a9b502c07f4ea1650f2ab1c648057e39074",
+      "bytes": 705
+    },
+    {
+      "path": "app/buy/page.tsx",
+      "mode": "100644",
+      "git_blob": "de800dcc3326be205f8dc7ae8069138c8043f911",
+      "sha256": "f1d66df06b1ffdbfc903d2ddf9a6036bcbd6e48efebf151add423cc608f3c82e",
+      "bytes": 6135
+    },
+    {
+      "path": "app/chatgpt-auth.ts",
+      "mode": "100644",
+      "git_blob": "8d1fb3534463fb53fc0ff10ce6d5eccebf5964fa",
+      "sha256": "17a965f8948b21510cdf8ecbd70c5fdf58100e10970463f6a8fd2cc4795f8044",
+      "bytes": 2404
+    },
+    {
+      "path": "app/dashboard/page.tsx",
+      "mode": "100644",
+      "git_blob": "34bb8ba65596421916d8d8855c04f5f036d6e8bb",
+      "sha256": "cc20be717da913d78f020cb9e7ba9b34651dafc5769b73e59b1f202b85834138",
+      "bytes": 7965
+    },
+    {
+      "path": "app/error.tsx",
+      "mode": "100644",
+      "git_blob": "3e66ee239ec10cedf0cea49115327605be69c91f",
+      "sha256": "06007f3a78e0d631a78334764ecbb2394ab1f45fb611d8973c501fed3feddd22",
+      "bytes": 80
+    },
+    {
+      "path": "app/forgot-password/page.tsx",
+      "mode": "100644",
+      "git_blob": "07a159b73d1d7cb96b6c4b49ff4e610fedb8aaab",
+      "sha256": "3c01af64fba506e327ae6f8d33c6e345a7210a1a5cc19d777bd88e5ea2e03045",
+      "bytes": 365
+    },
+    {
+      "path": "app/globals.css",
+      "mode": "100644",
+      "git_blob": "186239ab9bae5aa49bf40e84bfd9353940cd1ca7",
+      "sha256": "edf5a7a9919c6f62e20c9f58916a5fc33b5da369355a170717dcf0f46c1c84f5",
+      "bytes": 4984
+    },
+    {
+      "path": "app/layout.tsx",
+      "mode": "100644",
+      "git_blob": "21f026201f09cbdbeec18269eae1e45270bcedc9",
+      "sha256": "79e0ec20bb8ff9f844f0354d1bece91602f0f671d24a297dd3f08d78bce079dd",
+      "bytes": 742
+    },
+    {
+      "path": "app/loading.tsx",
+      "mode": "100644",
+      "git_blob": "8267e0b39d68718121695bf3add59f7f3586128f",
+      "sha256": "7da5302b1ee36b2cc1db1abc22efb7e7bb52b958918a0d2801d5e73e048aab59",
+      "bytes": 70
+    },
+    {
+      "path": "app/login/page.tsx",
+      "mode": "100644",
+      "git_blob": "f0c3d55e48dfa6e3db3484d7858fb67c4308ce1b",
+      "sha256": "02b035fc7ead778f9af8265a6438ecb136a1861f8ececc6f12f32e18f9512d06",
+      "bytes": 455
+    },
+    {
+      "path": "app/loyalty/page.tsx",
+      "mode": "100644",
+      "git_blob": "6ae2363a8eef98f1f86e1b70660d21201ece4d2a",
+      "sha256": "cfa15acb0931f0579ac48d03a98b7b7122f72acea662839561facb645d346580",
+      "bytes": 10843
+    },
+    {
+      "path": "app/orders/[id]/page.tsx",
+      "mode": "100644",
+      "git_blob": "989f4c3e4d2e9dafe277da100fa4eebee8c0ac5a",
+      "sha256": "8b2b3a341a4c639e3992807838c3283c68a80b2c8b8d8e0723d44fa89078b4d0",
+      "bytes": 18675
+    },
+    {
+      "path": "app/page.tsx",
+      "mode": "100644",
+      "git_blob": "a020c653b68f07b939b24397212dd666309bb867",
+      "sha256": "98c4748f10913d5cceaccc83337b85b046fd8d1ccf2f9b7a2c3dfbe2d8982b6b",
+      "bytes": 119
+    },
+    {
+      "path": "app/register/page.tsx",
+      "mode": "100644",
+      "git_blob": "d4ac83c1e04c4e6b746983da513489bac19f76f4",
+      "sha256": "f292ab9e063134b535508eb0e63f1853193e77b87df6a15022849874e8e1215e",
+      "bytes": 525
+    },
+    {
+      "path": "app/reset-password/page.tsx",
+      "mode": "100644",
+      "git_blob": "8246f4a3a8d4e182e6bd2165beb97c13fe410945",
+      "sha256": "8b71d811042ee35b6c105f12d7ef14dcc633ef7210325c3b1c0ea15f746e67da",
+      "bytes": 359
+    },
+    {
+      "path": "app/support/page.tsx",
+      "mode": "100644",
+      "git_blob": "d28284c7d58fa4c00fc503f5648fbf43636dc20f",
+      "sha256": "f40031fff924378bec8bf0919e25455ddcf53e407cb7a70ae5df309193ca1a35",
+      "bytes": 5670
+    },
+    {
+      "path": "backups/starvia-sites-v48.bundle",
+      "mode": "100644",
+      "git_blob": "d3d42ea3deaade1454af4a4f098a28fe88af281d",
+      "sha256": "e4093ee73adc941a8fa39bd246b3c4433b2d62c73112d4eef75320ca5d1aea28",
+      "bytes": 828492
+    },
+    {
+      "path": "build/sites-vite-plugin.ts",
+      "mode": "100644",
+      "git_blob": "26563fdd77ff1027eeb08917d15d733da79a560a",
+      "sha256": "81b7cbfaeb970611572256aba0e313425beb3809f6426f63750696c15d9c756b",
+      "bytes": 1254
+    },
+    {
+      "path": "components/admin/admin-duty-control.tsx",
+      "mode": "100644",
+      "git_blob": "d4a5ab66fda675156f43316e094693abe3794cbc",
+      "sha256": "2429cb8a50841d6251621b43de9f013588afec800ee7b46e297fb7aa524d26b0",
+      "bytes": 3199
+    },
+    {
+      "path": "components/admin/admin-fulfillment-actions.tsx",
+      "mode": "100644",
+      "git_blob": "838bd721f08f0bb45c7619d91e72bf0e5b514408",
+      "sha256": "7d1eb6f40e18560f5cf8a702326f7bb2123ad9ecfe176c8907cac69661bb9c43",
+      "bytes": 11570
+    },
+    {
+      "path": "components/admin/admin-header.tsx",
+      "mode": "100644",
+      "git_blob": "de7131cffefb3d039af1ccefc35ddb08c8203789",
+      "sha256": "ae73bfe68f5d743ed5eff4cd09bb82bdc6e3b7cf81646528217e1be770c22539",
+      "bytes": 538
+    },
+    {
+      "path": "components/admin/admin-loyalty-actions.tsx",
+      "mode": "100644",
+      "git_blob": "8da62d5f869061836a01cb0cb665865e8a63437f",
+      "sha256": "38b139813da774927e996890a9e1b700e8eb7cd156578ffedc70eaa147298421",
+      "bytes": 10241
+    },
+    {
+      "path": "components/admin/admin-navigation.tsx",
+      "mode": "100644",
+      "git_blob": "800a4b65a7422dd17ff7c5bb7973b969efc2a1b8",
+      "sha256": "e2e20533cd6934304978f8fd3d990b7e040cf8f24214ca5223997c3850cc4e03",
+      "bytes": 2170
+    },
+    {
+      "path": "components/admin/admin-payout-wallet-form.tsx",
+      "mode": "100644",
+      "git_blob": "fc560185e662811115c2d271167ee7a2fdd5520b",
+      "sha256": "991b6a93aac62d9f57adcd1bf9192068e02f3616ead54fa3db6a995254a7b17c",
+      "bytes": 3994
+    },
+    {
+      "path": "components/admin/admin-presence-heartbeat.tsx",
+      "mode": "100644",
+      "git_blob": "1c22e5779cb32b831d4a1c954f9575b62eacfecd",
+      "sha256": "e072e151305ffb1ba8a7b00aafc598abf9688a3878bda0fbd524b58dbca117bd",
+      "bytes": 678
+    },
+    {
+      "path": "components/admin/announcement-editor.tsx",
+      "mode": "100644",
+      "git_blob": "7e4c8e48d4a623f5010e30f8c1c2bf2b1b56361e",
+      "sha256": "e72fe8ad02544dcd8054ab6279bf39cb8d03c6e5d28ed9573522d5e7bc201894",
+      "bytes": 5806
+    },
+    {
+      "path": "components/admin/communication-inbox.tsx",
+      "mode": "100644",
+      "git_blob": "c33feeac8b5f475f29d0532378e3e577d0606c78",
+      "sha256": "b04e84a8bda6190b1c5aaf3333b1725c2180769a89c8265c9b729a89e014a554",
+      "bytes": 10668
+    },
+    {
+      "path": "components/admin/finance-performance-chart.tsx",
+      "mode": "100644",
+      "git_blob": "507d796b250b908443084a53b38566cd7c2758c2",
+      "sha256": "abb6edf282b31f48d513c6ef753ceb659ebe34d56c304a838eefa87676ebeae4",
+      "bytes": 1891
+    },
+    {
+      "path": "components/admin/master-admin-team-actions.tsx",
+      "mode": "100644",
+      "git_blob": "6be350392f14442781cd6841a36c65adb3e3d76a",
+      "sha256": "d1c006c2fc49838a1e3e8dd1aa7c3fb73bdefe579f0f719f5b0d4016ef105f04",
+      "bytes": 14521
+    },
+    {
+      "path": "components/admin/master-commerce-controls.tsx",
+      "mode": "100644",
+      "git_blob": "ab34f526a1dc899792c29f9c5a3c5dfacf94fa67",
+      "sha256": "510cfc39e3f683c97e0fb33b0a16322f4ec054e89b1bb255e1b54a6e2c634042",
+      "bytes": 24992
+    },
+    {
+      "path": "components/admin/master-customer-controls.tsx",
+      "mode": "100644",
+      "git_blob": "49cbc339e072aa53ecc446b2343eb4314ec7ba39",
+      "sha256": "d2bc9f5fd5ca97fa7f8610259750a37b08777312ab63ac86f42fba0c88d04211",
+      "bytes": 30213
+    },
+    {
+      "path": "components/admin/master-rewards-actions.tsx",
+      "mode": "100644",
+      "git_blob": "07939f880787b85ac2298af49bfa03e89bf3718f",
+      "sha256": "bb564f3c858521500c6acd1a60d271eb6da997cdf5e16e035b23f6a19f535e17",
+      "bytes": 33084
+    },
+    {
+      "path": "components/admin/monthly-statement-download.tsx",
+      "mode": "100644",
+      "git_blob": "1db80cb3c9590d3c66dfce6f4d2224a2b182ab03",
+      "sha256": "cccfd51d212311945fc198679573fcf40f6d5cd42296a9d91971a507793a1798",
+      "bytes": 3339
+    },
+    {
+      "path": "components/admin/payout-requests.tsx",
+      "mode": "100644",
+      "git_blob": "0c28308cf1f81115f75d5857f093266e31e2edbe",
+      "sha256": "b5b13a9eee654397fbd9fca52d6de78288e5b69213c146e1780fb42927b7dff4",
+      "bytes": 14866
+    },
+    {
+      "path": "components/admin/payout-settlement-actions.tsx",
+      "mode": "100644",
+      "git_blob": "e3b6a5e2551f564b3e6c69667ad5c19a5457e797",
+      "sha256": "a16e4a5f4e985e7e3365ecbfadbfb38a2a57edcc3ba4bfd9cd5a45e475a1d53d",
+      "bytes": 35006
+    },
+    {
+      "path": "components/admin/quick-replies.tsx",
+      "mode": "100644",
+      "git_blob": "30954c09f698ff87028b6a1c7f88899fe6fb9f48",
+      "sha256": "958a3c320df5e94376cca8172d9cc98c1a0944d89310630ef56069a5607ff3bc",
+      "bytes": 6201
+    },
+    {
+      "path": "components/admin/staff-messages.tsx",
+      "mode": "100644",
+      "git_blob": "8c13ef9e6f5dc5bf03508986490555954485f406",
+      "sha256": "7a9ebfe8ea678c81a8fe5d70b6a6543b584b2773e77b8e71e96ae8cee174c6e4",
+      "bytes": 14007
+    },
+    {
+      "path": "components/admin/support-inquiry-actions.tsx",
+      "mode": "100644",
+      "git_blob": "cd4a31e8e962ac4bb870861fe9ebdd95ee2e66a6",
+      "sha256": "d71fa44aa121635de293dfe8e65cb2b11c3a4b4980adf7b5d7bcee2dbbb08b14",
+      "bytes": 3445
+    },
+    {
+      "path": "components/admin-availability.tsx",
+      "mode": "100644",
+      "git_blob": "afb1d17edb97a8dfb7244463bc05876eb6631d65",
+      "sha256": "5a4fc898b976b12707537a8150ec63906b1d44bc9a9bbe23164e3e7d305b31be",
+      "bytes": 4604
+    },
+    {
+      "path": "components/announcement-banner.tsx",
+      "mode": "100644",
+      "git_blob": "cb9bb3fb5ed2725856de014158dc710bdaf4cd2b",
+      "sha256": "c59ea9e446919eb421ed96347fad08906a1e6c31716b496bda4f9a870421b572",
+      "bytes": 1251
+    },
+    {
+      "path": "components/auth/auth-form.tsx",
+      "mode": "100644",
+      "git_blob": "eb52d959012dbc59b29fadd3597feee9d8957e16",
+      "sha256": "f0f0faa92823d413fb11c2cf4bd978991c5761d8dd35e6525ca871d577c30ff1",
+      "bytes": 7654
+    },
+    {
+      "path": "components/auth/auth-nav.tsx",
+      "mode": "100644",
+      "git_blob": "bc0f00d21a96497a775a6b8f42771ff524412ddc",
+      "sha256": "5defcfb7d4b16f859d66efbe139f30c0a07c24594f88d98ab6c87d6e3c63a379",
+      "bytes": 1425
+    },
+    {
+      "path": "components/auth/auth-shell.tsx",
+      "mode": "100644",
+      "git_blob": "410f55e7cf986f9fb4d861085484cb8183dcf258",
+      "sha256": "3c6938c3bc7cd4086d2333f058c497d9a890df46c9b7c6da9046b4727b4c2b31",
+      "bytes": 2367
+    },
+    {
+      "path": "components/auth/logout-button.tsx",
+      "mode": "100644",
+      "git_blob": "0528656a9219b883104a548c002b55efe4f72c77",
+      "sha256": "dca659dc84cfb645360df6646edcd06f44773da0b42ff026880710bc5718c521",
+      "bytes": 632
+    },
+    {
+      "path": "components/automatic-payment-status.tsx",
+      "mode": "100644",
+      "git_blob": "a2d5fca5cf0d1533c0bc20da38c3103638d94017",
+      "sha256": "70be4684f487ec5064ead157fda26b08b30ef62eba7194015f071cae8fc6997a",
+      "bytes": 4273
+    },
+    {
+      "path": "components/brand-mark.tsx",
+      "mode": "100644",
+      "git_blob": "a466534936680433e89317806cd38d9d1221bce5",
+      "sha256": "c00fb8e4571e34ada3079c28548695b9b3fd964ea0bf1f1d1a19f8dba670e6e0",
+      "bytes": 681
+    },
+    {
+      "path": "components/buy-stars-flow.tsx",
+      "mode": "100644",
+      "git_blob": "fb7517e689784855f2cca53ebb5a53ee2d57b65c",
+      "sha256": "8ff511b07050ba457fed8de387175893f7ead560f2f7a0aafab0519772238324",
+      "bytes": 34025
+    },
+    {
+      "path": "components/chat-screenshot.tsx",
+      "mode": "100644",
+      "git_blob": "b9fdc466edc42d376bae2da63d198debfee1f42e",
+      "sha256": "2188fb7b41e975d55095a6e3d8a3b570a255485ed11a1cf8e95ac9a533b9fe2c",
+      "bytes": 1569
+    },
+    {
+      "path": "components/copy-id.tsx",
+      "mode": "100644",
+      "git_blob": "9f7dc17736a0f0dd265bd57c66e0f39ba387363d",
+      "sha256": "5975e180a770154efb1f05fa70f14813712d343c2ce038ff9171ccd1cb263d2f",
+      "bytes": 619
+    },
+    {
+      "path": "components/customer-navigation.tsx",
+      "mode": "100644",
+      "git_blob": "e35a5aea5011cdde0e4293162cedf93254a15b9d",
+      "sha256": "d69fd6673d0c8e6087d4e07248a0c0033f6b237284136bba7e7ccfe4636d11e6",
+      "bytes": 613
+    },
+    {
+      "path": "components/customer-order-history.tsx",
+      "mode": "100644",
+      "git_blob": "44920761e5b5d85f1e9dcba73deb457098bff038",
+      "sha256": "ed5934993e6b4ecb7db138a0b94a38350de4707eac98a45b08832f1622ef2a26",
+      "bytes": 6652
+    },
+    {
+      "path": "components/customer-record-tabs.tsx",
+      "mode": "100644",
+      "git_blob": "740890c943f1770f67bf92e87af3157e4a9a8baf",
+      "sha256": "3bf40ee7395c401380d52adc7a748f71e8c077c4501f39bfc60196493b9236ae",
+      "bytes": 649
+    },
+    {
+      "path": "components/customer-shell.tsx",
+      "mode": "100644",
+      "git_blob": "16b8693347699d681911e374f288239a79712d75",
+      "sha256": "44f6a2970f840931c6284d42c964708ef2c6c3197ea1637720dbae765dc8c9ab",
+      "bytes": 1158
+    },
+    {
+      "path": "components/invoice-download-button.tsx",
+      "mode": "100644",
+      "git_blob": "13a7a23b66556e88e2ec158f4e66d55dbacb5aaf",
+      "sha256": "0ed086889d87532dd96743d3f4c472ab8c8d19c2e82989cd461d29821578e320",
+      "bytes": 2681
+    },
+    {
+      "path": "components/loyalty-earning-notice.tsx",
+      "mode": "100644",
+      "git_blob": "f905b21cd273fb4e3c56c511d0adb3be70025188",
+      "sha256": "e9151360fffe7bd77158ef54c6edb8bcfadbcc0125fcdd013306a330aefa60af",
+      "bytes": 713
+    },
+    {
+      "path": "components/loyalty-redemption-form.tsx",
+      "mode": "100644",
+      "git_blob": "5ac69b01a56bcab5af3a1817e08f2cfb0d72b3e4",
+      "sha256": "10bd608f0fbe051cd234f5b1c4f7d625a5f94d592c5bc24ece97d8343878fddb",
+      "bytes": 8173
+    },
+    {
+      "path": "components/notification-center.tsx",
+      "mode": "100644",
+      "git_blob": "25952a7a386d303dbffb5b642e1b96a3bc5c5b71",
+      "sha256": "48b9a5808e44864344b3b92549b2fe3b32db79ad09d3346969aed96d92623e04",
+      "bytes": 8316
+    },
+    {
+      "path": "components/order-conversation.tsx",
+      "mode": "100644",
+      "git_blob": "ab7ef73d226602ef4e933e5501131aa4142ca27a",
+      "sha256": "de021006beb87eaa283665e92164fb4443589ac4abf8b0833642f4a3ad2c9a1c",
+      "bytes": 9012
+    },
+    {
+      "path": "components/order-rating-form.tsx",
+      "mode": "100644",
+      "git_blob": "d71d1c8653692af126872fe717f23605f22bdb6a",
+      "sha256": "eaee30401ac7d0679c281ae3855ab7d434d82fe4e59c0253498043ed73bbdc26",
+      "bytes": 4449
+    },
+    {
+      "path": "components/order-realtime-refresh.tsx",
+      "mode": "100644",
+      "git_blob": "9a8598b7b30e92218c0beb09a0c713ae962518a6",
+      "sha256": "2fec4b87ee9717a1e1c6c0f43672c428fbfd407f58155432f681e3a5a5a12479",
+      "bytes": 1584
+    },
+    {
+      "path": "components/payment-address-qr.tsx",
+      "mode": "100644",
+      "git_blob": "eaac4e3dea1900fda47435953b24c2465309d5fe",
+      "sha256": "71ef3d13761eb38e1823d822d9a439e8798a9d2ce3de3a36e3fb66c29fccbe57",
+      "bytes": 3293
+    },
+    {
+      "path": "components/payment-quote-card.tsx",
+      "mode": "100644",
+      "git_blob": "419548583e388ae554b37391672ca77dc865e797",
+      "sha256": "e7679707c7bb2010952563da5d0dddabc4e4b5f85e54bd463f0920dddf5fcca3",
+      "bytes": 5965
+    },
+    {
+      "path": "components/record-pagination.tsx",
+      "mode": "100644",
+      "git_blob": "26690dbcfeca8b2b68da0bc25221bd62d68bbf51",
+      "sha256": "8d2d7ac88f2b1ea51b89d469f4612de82575a0f781397e109de3bac1bdaff9cc",
+      "bytes": 898
+    },
+    {
+      "path": "components/route-error.tsx",
+      "mode": "100644",
+      "git_blob": "e0d2d1a754a64ea03f22f9e6fcf52d5571baa5d8",
+      "sha256": "de00aae9be5c6e4ed357b27c0e4092260f456f8572eb2f79b469548f76711282",
+      "bytes": 627
+    },
+    {
+      "path": "components/route-loading.tsx",
+      "mode": "100644",
+      "git_blob": "0185d738de011530efe61b0c930e7edc4da8a494",
+      "sha256": "49890b8d953ff8d5dff1c0f5e98e461336a40416e161b63b14e9c7e56d102d83",
+      "bytes": 333
+    },
+    {
+      "path": "components/starvia-home.tsx",
+      "mode": "100644",
+      "git_blob": "d34aa9b1027beeecc45415ebd8de0ba96c36cede",
+      "sha256": "4673cb862990f10fef813f339b24311c384a604852ad07ed5fb4a9346f38110c",
+      "bytes": 15375
+    },
+    {
+      "path": "components/support-inquiry-form.tsx",
+      "mode": "100644",
+      "git_blob": "8b61ba1d7ffbb8dc9574b66f9ff1c827cc919ec4",
+      "sha256": "587e08ab87e1197bd4509f0a9487d14e1a9aaac5db4f11096555c59a341d0393",
+      "bytes": 6685
+    },
+    {
+      "path": "components/theme-provider.tsx",
+      "mode": "100644",
+      "git_blob": "58bd0dc324ae82e6e42de01a1ef5b22307353fa1",
+      "sha256": "3e6cde377550aa2dcc325568950b809fb34afe6570605779793903ee7fa135ac",
+      "bytes": 299
+    },
+    {
+      "path": "components/theme-toggle.tsx",
+      "mode": "100644",
+      "git_blob": "fa2a1172f633095d2d4b86f50dd5c92e632d779a",
+      "sha256": "3a60235cd5540b805ee2947aef5e47b60d1e43bbc4bdc2dbe97faa73e0e44b6f",
+      "bytes": 1323
+    },
+    {
+      "path": "components/ui/accordion.tsx",
+      "mode": "100644",
+      "git_blob": "91e3a250ce6ee0797b0258454d774800650adcc8",
+      "sha256": "a4f153089ba886dfcf73fac26b5c01ca933fa12fbe88df6fb723912bfffdfbb0",
+      "bytes": 2048
+    },
+    {
+      "path": "components/ui/alert-dialog.tsx",
+      "mode": "100644",
+      "git_blob": "dad327341382f200b84d5f833eb1b7a74b0e7469",
+      "sha256": "9a8d950f2b9b4352d5ebb762fb44d5c28c2d353aa29712071973656a8736e311",
+      "bytes": 5439
+    },
+    {
+      "path": "components/ui/alert.tsx",
+      "mode": "100644",
+      "git_blob": "f99164ed4b320790482f514342dab5e72f284aca",
+      "sha256": "2cc59b5f7bda91c1670884b1bf46bfc8a2a6f226cef184f5762acc037188885b",
+      "bytes": 1614
+    },
+    {
+      "path": "components/ui/aspect-ratio.tsx",
+      "mode": "100644",
+      "git_blob": "57e38fa96f9c0cb767d7b8de0d6dbc171d1b921a",
+      "sha256": "b1c157886236782cb92d8fbcd4749532aaf6d8aabefd6e157ca40358f902f407",
+      "bytes": 274
+    },
+    {
+      "path": "components/ui/attachment.tsx",
+      "mode": "100644",
+      "git_blob": "5bdd1ce7db5800eb55198cd0291a1e47dc67fb0d",
+      "sha256": "ae8a25dd1a896d3964e3ef54d97e51221b418cde287dfd794428b89951c5c790",
+      "bytes": 6002
+    },
+    {
+      "path": "components/ui/avatar.tsx",
+      "mode": "100644",
+      "git_blob": "ea658505703a577fe93341e5e1a0b478c27245f7",
+      "sha256": "58a846bf1617b94b9681921db9b8461d0145f311424663d11678a06b6153cb34",
+      "bytes": 2916
+    },
+    {
+      "path": "components/ui/badge.tsx",
+      "mode": "100644",
+      "git_blob": "6eb2a057aae0e23a74368cc4daf9657210e9a740",
+      "sha256": "46a0de5224f6a5d5d63d45246534288518dce888f031064bff925bbc7fe6ad97",
+      "bytes": 1776
+    },
+    {
+      "path": "components/ui/breadcrumb.tsx",
+      "mode": "100644",
+      "git_blob": "004bb63a4c92229e612b6126d79fb7b078aa7565",
+      "sha256": "d4c0831bba2212e778248f54a6ace6ef378df8bba4616d1abf27787a31eabae5",
+      "bytes": 2350
+    },
+    {
+      "path": "components/ui/bubble.tsx",
+      "mode": "100644",
+      "git_blob": "792146e61d80ef595d032d5d09a3d572d50f1374",
+      "sha256": "870cc0c5cfc8a515053f7e41e706a6bd017a909b45f1305fd3b164a52cc4483b",
+      "bytes": 4699
+    },
+    {
+      "path": "components/ui/button-group.tsx",
+      "mode": "100644",
+      "git_blob": "cd550d7afca6562548afe3f595b352406f7f3951",
+      "sha256": "784c89d8ee683e1bc972ae69e6ea8225a7f63abe22aa1b5fc3423ae8a2a399c0",
+      "bytes": 2202
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "mode": "100644",
+      "git_blob": "4d38506cee5430d95a59ec6a2a0cef2b79217e7a",
+      "sha256": "cc36af0f8b5019c33cc039fbf03bb952a513072b15b55b53c592b78af3e5f4c4",
+      "bytes": 2392
+    },
+    {
+      "path": "components/ui/calendar.tsx",
+      "mode": "100644",
+      "git_blob": "5d31419b130a18c52320f5a21546a9236123b6bf",
+      "sha256": "3855fbe0d3f8ad3a4b93071f98b76a9f6782d46ec8b05f5d2ddbee1e4e39bc84",
+      "bytes": 7832
+    },
+    {
+      "path": "components/ui/card.tsx",
+      "mode": "100644",
+      "git_blob": "acf57dc5a534792273b8fb86227e92e001f3dc53",
+      "sha256": "c48dd3b96be90a7066f1aebf294f0af9d00ebcdc367d5d4aca55429ade570c1c",
+      "bytes": 1987
+    },
+    {
+      "path": "components/ui/carousel.tsx",
+      "mode": "100644",
+      "git_blob": "0e05a77ea155fde6af5d9a4848b1d3953df6ea5a",
+      "sha256": "b7ea0dda3903d972c186f739e23da61f547bc83b5a0bf13b16856577846d5fc3",
+      "bytes": 5556
+    },
+    {
+      "path": "components/ui/chart.tsx",
+      "mode": "100644",
+      "git_blob": "9813c584e125847d88e9e7e7f9edff7e9ba45a97",
+      "sha256": "45aa5ea4a386f4fb5b8869ff4bab3a08cf89255190ee322043baf84c3e950b6a",
+      "bytes": 10614
+    },
+    {
+      "path": "components/ui/checkbox.tsx",
+      "mode": "100644",
+      "git_blob": "f5a7e433f3795b82a00c5c06a1fc6decf116a84a",
+      "sha256": "b23ab9d4deeedf2ac8f512c368361ede681aa383437ef48563a6f9b7dbe95f27",
+      "bytes": 1214
+    },
+    {
+      "path": "components/ui/collapsible.tsx",
+      "mode": "100644",
+      "git_blob": "2f7a4e7fc64a8874373c1584646a63f28cd63c47",
+      "sha256": "c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b",
+      "bytes": 795
+    },
+    {
+      "path": "components/ui/combobox.tsx",
+      "mode": "100644",
+      "git_blob": "2415bd801031a16bbcee8343058825feecfaea69",
+      "sha256": "2d68e78b2dc7e38a085f222dede60a80b4f8229a6e91732c484605e204d46735",
+      "bytes": 9158
+    },
+    {
+      "path": "components/ui/command.tsx",
+      "mode": "100644",
+      "git_blob": "8fe3ccb406be52d28961b0c0220e87ecd19596ca",
+      "sha256": "361193df1e3d64a9e9b5048f045264782fcb387aab3f00f2b805fdcbf538b16a",
+      "bytes": 4818
+    },
+    {
+      "path": "components/ui/context-menu.tsx",
+      "mode": "100644",
+      "git_blob": "5aaca76552cf0468b1def03c9e2c42f1f0b60734",
+      "sha256": "2cf1fcf59df0649a3e2a126d1df2f639145f6b6bf5689ee54af1f40ab1245017",
+      "bytes": 8268
+    },
+    {
+      "path": "components/ui/dialog.tsx",
+      "mode": "100644",
+      "git_blob": "84bdef4bb307087da1bfaf3cadf7be5dbda73f24",
+      "sha256": "dce39c6adc47d997bd2567f8b7a72f466b0134715105cd42f9194007b8ecdb14",
+      "bytes": 4303
+    },
+    {
+      "path": "components/ui/direction.tsx",
+      "mode": "100644",
+      "git_blob": "22e165774bd595fbf41d0c45efef1cf996897983",
+      "sha256": "84ae2ad658207f0e0f367978e5508cd8027cd00c29c41d3d13db21a708c3d1e6",
+      "bytes": 506
+    },
+    {
+      "path": "components/ui/drawer.tsx",
+      "mode": "100644",
+      "git_blob": "ad08671442203fe345093f364696bdf43528e0b7",
+      "sha256": "cb6eaf58eb0757ca91af284e5d925b89a42ad7eb19cb3f44c575a3487aa9350f",
+      "bytes": 4255
+    },
+    {
+      "path": "components/ui/dropdown-menu.tsx",
+      "mode": "100644",
+      "git_blob": "ae1fcf62f1e3b648554789b8fe02943d92bf00fc",
+      "sha256": "98f0dcdae38225b73734aceeb9213dd751fea2c72ea520df31003cd133deac8a",
+      "bytes": 8418
+    },
+    {
+      "path": "components/ui/empty.tsx",
+      "mode": "100644",
+      "git_blob": "ce4b0095f6d19d2eae2e465060e9060b0c210856",
+      "sha256": "ae95bdcf367a076ae02e7925f14522a148798f72d9651749c6d55497dba584c0",
+      "bytes": 2396
+    },
+    {
+      "path": "components/ui/field.tsx",
+      "mode": "100644",
+      "git_blob": "ec849dae4d3dd06a973ba22e4b2248a25cf18148",
+      "sha256": "ba67d76f017ac059fc86cf8c344e0b2991c4322d3619e125498c19b87f6eefbd",
+      "bytes": 6159
+    },
+    {
+      "path": "components/ui/form.tsx",
+      "mode": "100644",
+      "git_blob": "f371fea1bc35380d28678c6cf53df8f65deb2776",
+      "sha256": "315b46bb75ab7d1c6061b5d750aa4bedf6e7a455e15e2d7f9182f053d5972b1e",
+      "bytes": 3757
+    },
+    {
+      "path": "components/ui/hover-card.tsx",
+      "mode": "100644",
+      "git_blob": "91e869c0d3091cbeddf5cb0266e82ddf56f829a6",
+      "sha256": "f5d8df42c59370ec14d61bcc54f7d68e9bb7dfa0d6a872b2f7cffc2aafbf23b8",
+      "bytes": 1526
+    },
+    {
+      "path": "components/ui/input-group.tsx",
+      "mode": "100644",
+      "git_blob": "a7652d936fffd9c5bca4b88e6b9715bf559e667d",
+      "sha256": "6afbd58fea4c438e6252dc4568bddc122e84ababead4ad5cee50ace01100c9a0",
+      "bytes": 5065
+    },
+    {
+      "path": "components/ui/input-otp.tsx",
+      "mode": "100644",
+      "git_blob": "6a556afacd71996bf0e385ff2b04869fb2ee4523",
+      "sha256": "161946daa89f0eda2575b9271c0494e35807c4ffb55598a49f67160c17fec299",
+      "bytes": 2254
+    },
+    {
+      "path": "components/ui/input.tsx",
+      "mode": "100644",
+      "git_blob": "f1124aea14eee062fc2f4c55dad5f0d9de0ccc1a",
+      "sha256": "8c4612a7c41319ac5049daa3b34b080f9784b6245c17780eb87c127e58e473db",
+      "bytes": 962
+    },
+    {
+      "path": "components/ui/item.tsx",
+      "mode": "100644",
+      "git_blob": "d5dbb1a9c2e70456e45a39887a4b7cc56d484a45",
+      "sha256": "6e2144d6d87142dbbe56d568810bf546318c8aa661447ebb0d76ebbf382cb45f",
+      "bytes": 4486
+    },
+    {
+      "path": "components/ui/kbd.tsx",
+      "mode": "100644",
+      "git_blob": "2459224fbc531f6306b73aaeb22e9022d9985332",
+      "sha256": "6088c3a5432338b1719c17e9b5d0e1fa74fd1f66060f248fc88909d33a82cd13",
+      "bytes": 862
+    },
+    {
+      "path": "components/ui/label.tsx",
+      "mode": "100644",
+      "git_blob": "1ac80f701ebfe9dc02d632c08cafade732e46625",
+      "sha256": "a476e41f08b9de5bd447de66a33d8bc2ad18f2fa6b96c064778bab4b6f439f4c",
+      "bytes": 606
+    },
+    {
+      "path": "components/ui/marker.tsx",
+      "mode": "100644",
+      "git_blob": "cfa76c6c014ab342befcbf7571eb932917406522",
+      "sha256": "3d798763f094b2bb5e7ade2d5cd1b9bab498bc8ca7fd4cfaf4e5835bdedc34a0",
+      "bytes": 1864
+    },
+    {
+      "path": "components/ui/menubar.tsx",
+      "mode": "100644",
+      "git_blob": "4af16a428377f81cbb3f66adfe518308e0b690d8",
+      "sha256": "9243af8afcea03703398ccd1c2a8c0a87ad6cbaf2bd272fb609f5b79fe46aebb",
+      "bytes": 8389
+    },
+    {
+      "path": "components/ui/message-scroller.tsx",
+      "mode": "100644",
+      "git_blob": "0b05011259c026a357380c3834bce0ead8565d22",
+      "sha256": "bb7660a248e4e9589c3816c7c1c199ea1381a70d2c8476ae895b567a7a4d86cf",
+      "bytes": 3992
+    },
+    {
+      "path": "components/ui/message.tsx",
+      "mode": "100644",
+      "git_blob": "53437e8db2b0fad1da06a7499e54ddaf116295c2",
+      "sha256": "9d2952bf3b641081f09aa2739535e6bbd1be0a4946789752a2c20d8aaef43185",
+      "bytes": 2232
+    },
+    {
+      "path": "components/ui/native-select.tsx",
+      "mode": "100644",
+      "git_blob": "3058398399ad6c029ad527052475b360b114715b",
+      "sha256": "007516b111fca8c98a6c40c94ab91bb68cc5b52afce1ed1f5e510c3d86e7347c",
+      "bytes": 1995
+    },
+    {
+      "path": "components/ui/navigation-menu.tsx",
+      "mode": "100644",
+      "git_blob": "0a673f513c97fbeaae0872403b7582ab2ba7e3c3",
+      "sha256": "889d358a77de88e9cb6f39ea4895ea4c76eaf01d731b74e44f1c41e97a78a044",
+      "bytes": 6658
+    },
+    {
+      "path": "components/ui/pagination.tsx",
+      "mode": "100644",
+      "git_blob": "1dcfb0cc050c5f2bdd930522d627313d03d3690c",
+      "sha256": "374ad135c3d4ff3ec080a0009cd9745cdd0e12faa89d2b0e86074f11e5127fd1",
+      "bytes": 2717
+    },
+    {
+      "path": "components/ui/popover.tsx",
+      "mode": "100644",
+      "git_blob": "30058c4ec284ca9cad1ed1162d084ce3cd94e2b0",
+      "sha256": "31c350309ff5d3034e6ecf1b0eda75ba8855bdbf987fc7ad6d71f0ef07c5a447",
+      "bytes": 2357
+    },
+    {
+      "path": "components/ui/progress.tsx",
+      "mode": "100644",
+      "git_blob": "b3ae25089ad549b7f13125e482f99b43dd895bd2",
+      "sha256": "c8c26e8f5f041c3cdf4915347dc1d9c022f9448f149990fadcaf303e952fa57d",
+      "bytes": 755
+    },
+    {
+      "path": "components/ui/radio-group.tsx",
+      "mode": "100644",
+      "git_blob": "fe514536ed771f7adef0a6b9e4d1aeadc2c95481",
+      "sha256": "fe5ce39636d0818c2bf9c4eebddff893d1225fa2c81b5fa4bb8cbb39a8c913ce",
+      "bytes": 1460
+    },
+    {
+      "path": "components/ui/resizable.tsx",
+      "mode": "100644",
+      "git_blob": "a76832a10b4c5c2a137e25c16478567ba86daf0d",
+      "sha256": "bc63958467aa00557c551bb0d96a5ae4c965c1e1ba2380e595949d933b132f7c",
+      "bytes": 1815
+    },
+    {
+      "path": "components/ui/scroll-area.tsx",
+      "mode": "100644",
+      "git_blob": "73c4eb1cdcd4a699b150a9ddc3e87bfb90b63d09",
+      "sha256": "8bd9d986b2844c9a87de825c6de4787b6739b36c3dc9a05ccf3eb107160e4043",
+      "bytes": 1639
+    },
+    {
+      "path": "components/ui/select.tsx",
+      "mode": "100644",
+      "git_blob": "c0dc7120b4f78008ae5efc6d1c8b7ec8205c35d5",
+      "sha256": "0b796a108a4eb5ba52d9ad938b7aea36dc56ae66c703a6d0a23dbc24f96daff3",
+      "bytes": 6353
+    },
+    {
+      "path": "components/ui/separator.tsx",
+      "mode": "100644",
+      "git_blob": "cd873e3631b571060f166897b7b62e033e87c18f",
+      "sha256": "6da346505c8629a4668420d2a5ca48891383bbe0b0ceb14163537c671879427e",
+      "bytes": 694
+    },
+    {
+      "path": "components/ui/sheet.tsx",
+      "mode": "100644",
+      "git_blob": "cb53bb28b6850745c9519e8e7462e05f85a50c93",
+      "sha256": "63863cf2df8f8973e52b3459ac9bdbf81be1262dbc70eb53d5271ffb03488e16",
+      "bytes": 4188
+    },
+    {
+      "path": "components/ui/sidebar.tsx",
+      "mode": "100644",
+      "git_blob": "f5f6c5aefc88ffa2e999e284b299472215c05161",
+      "sha256": "4a8d73e7730a2b1fcecfca31299ed26db65c2307b84197a59c6ec7c01c7ad28e",
+      "bytes": 21526
+    },
+    {
+      "path": "components/ui/skeleton.tsx",
+      "mode": "100644",
+      "git_blob": "3ec6be770b846170b8e7f8916e5f165e2d1730df",
+      "sha256": "ba48dd5be5a6a1378bd4e011028654b5bf419f1e7d20ee4b9f8330c1264e7239",
+      "bytes": 276
+    },
+    {
+      "path": "components/ui/slider.tsx",
+      "mode": "100644",
+      "git_blob": "46ebc4b4df1e9baf1f3997a4b6c08ef80c84a9c9",
+      "sha256": "0e37484f4b416e79ac18c655cac961aefacf6e67085cfc2b320ea8af545635a3",
+      "bytes": 1991
+    },
+    {
+      "path": "components/ui/sonner.tsx",
+      "mode": "100644",
+      "git_blob": "9b20afe2e10fd9b94d1abc1ae732054b2fb9821c",
+      "sha256": "13ccc9b0fe4248e622f83a1d3b2f0566b72b5e04162d7d0c8db8945ecc71b55f",
+      "bytes": 1034
+    },
+    {
+      "path": "components/ui/spinner.tsx",
+      "mode": "100644",
+      "git_blob": "a70e713c5b4ecb2af186efe3fadea51805f26ba5",
+      "sha256": "3e6e6e8d37fb4069f8e43e55318f8db06fbc36e6c8be0096da3c9337c1c798b9",
+      "bytes": 331
+    },
+    {
+      "path": "components/ui/switch.tsx",
+      "mode": "100644",
+      "git_blob": "8baa844fdb17d668b3ce07cfbd6a7ef52e2eb5eb",
+      "sha256": "386d4d4deb39f34126f9700fe9bf5393d238485dd94018bba9d154dda84c62ae",
+      "bytes": 1408
+    },
+    {
+      "path": "components/ui/table.tsx",
+      "mode": "100644",
+      "git_blob": "7add5f1a22db954ac6cb3446f1bf8c8a9fc5c335",
+      "sha256": "20e5a7f224959c6b75802995706a97e9da171f693d4b6b1b436388fcd9df96f3",
+      "bytes": 2478
+    },
+    {
+      "path": "components/ui/tabs.tsx",
+      "mode": "100644",
+      "git_blob": "b463afd170637df477e36184aa27d2ad1bd3c3e0",
+      "sha256": "865d0194331b9b2be36723fa79d3575dc83078b4cb941cafee87cb72fc2cff46",
+      "bytes": 3782
+    },
+    {
+      "path": "components/ui/textarea.tsx",
+      "mode": "100644",
+      "git_blob": "e67d8fefe50c41dfa2deed9a5096d5be7691581a",
+      "sha256": "253cdeb487c73beaaccdf47fc163e36e7d5b7ae6ddf09a4f64998a109a112979",
+      "bytes": 759
+    },
+    {
+      "path": "components/ui/toggle-group.tsx",
+      "mode": "100644",
+      "git_blob": "9894607b212ff7182bf2024f4262da03df0a8973",
+      "sha256": "69f643e889e933f05c1439084480d8646f66a161c7d1cf0730ee926382ade35e",
+      "bytes": 2308
+    },
+    {
+      "path": "components/ui/toggle.tsx",
+      "mode": "100644",
+      "git_blob": "5250c98ff7f11f531af38c227230a76b7d25bf19",
+      "sha256": "ba4d0b0a2b2fee75dc36dfc19e32082e721024b919050c97fd5dc70faa924e16",
+      "bytes": 1565
+    },
+    {
+      "path": "components/ui/tooltip.tsx",
+      "mode": "100644",
+      "git_blob": "ec65c1e4255f050d9555c6cdade90a5f8a6c0c29",
+      "sha256": "a0784eb77831a799fad7991df4f1b666f876201565a80175e1aa68733574a2e4",
+      "bytes": 1830
+    },
+    {
+      "path": "components.json",
+      "mode": "100644",
+      "git_blob": "c8f5bb16f79ed774f67415a8dc2b4a38243e3e90",
+      "sha256": "31f4ca67a4a62572571003d3d5aac85ee6fbfca67a192924bac6b168d95e98fd",
+      "bytes": 420
+    },
+    {
+      "path": "db/index.ts",
+      "mode": "100644",
+      "git_blob": "19b379900d94124b674f07ffe2dbba8f70bd8d6d",
+      "sha256": "dc7610b00b918e0ffff1360a63626f16655ced3064b2eaf96095a4101fb14bcd",
+      "bytes": 423
+    },
+    {
+      "path": "db/schema.ts",
+      "mode": "100644",
+      "git_blob": "d2dd83cd250ecaa6ac022559fc9640271f2b2dd5",
+      "sha256": "13ddacbf0be50e054d450a6c642b7fdc1aa943fd6b99084711e07e58b600390d",
+      "bytes": 169
+    },
+    {
+      "path": "docs/RECOVERY_AND_HOSTING.md",
+      "mode": "100644",
+      "git_blob": "f65a57b5f6c6dc096229a6e1af9db1fbc3826817",
+      "sha256": "e20c7926aa9a12ede61fa2635cd88d2b1ea75d5f0abffee7ed21c7eac658ee16",
+      "bytes": 5246
+    },
+    {
+      "path": "docs/backend-inventory-2026-09-22.json",
+      "mode": "100644",
+      "git_blob": "e955877a07eb79fc7d0e2d423dc704f1eba984b8",
+      "sha256": "1a64a0e4729d9a42af425053f191bf1bf4a64d775f03dc0fa82d56d01e55ea4f",
+      "bytes": 8339
+    },
+    {
+      "path": "docs/phase-41-runtime-fixes.md",
+      "mode": "100644",
+      "git_blob": "b284c3a40dfb0268809f2f93147f6295483be582",
+      "sha256": "f0b552d77971af830b575b6bac807f4a73164b239115ff437ff5a9b3fb459ec1",
+      "bytes": 2926
+    },
+    {
+      "path": "docs/phase-42-deletion-dialog.md",
+      "mode": "100644",
+      "git_blob": "18e46a3c1ae0eced2df5349028f50d8c7d97c0bd",
+      "sha256": "d18af19b9e8f359a751483a875e6a9ec3a065f586f6aba5084ad9617f4cdf754",
+      "bytes": 1379
+    },
+    {
+      "path": "docs/phase-43-reliability-and-ui.md",
+      "mode": "100644",
+      "git_blob": "586275793aeff54aab5de6c78bb62df693a5c9c0",
+      "sha256": "0aef07cd81bc0aeb4fc197331528e69197dc4ba2ab0b04539cf3edaeea93dac0",
+      "bytes": 4373
+    },
+    {
+      "path": "docs/phase-44-order-communication.md",
+      "mode": "100644",
+      "git_blob": "c8da3ac90f84a5fe678f7a32342d7e35d6f5d434",
+      "sha256": "69086a874241e3a90bcc18189349f9cb471e4aa0a1a4d509c13fcd3bb9bef153",
+      "bytes": 3621
+    },
+    {
+      "path": "docs/phase-45-communication-centre.md",
+      "mode": "100644",
+      "git_blob": "d0ee1d71ed8d0bae1ecac2a8be1b4d41e8f0147a",
+      "sha256": "ceb5382b1dc8b1b8bfd2a027edb8c32b743b783b52cacff588905ac1675068c8",
+      "bytes": 4344
+    },
+    {
+      "path": "docs/phase-46-review-and-loyalty.md",
+      "mode": "100644",
+      "git_blob": "7c72032c2ac1521679b4c7404588f39056a1acda",
+      "sha256": "51fb92e76211910f317b7ec8cdd7659420df5d56154ef00c0673d2a07dc90f17",
+      "bytes": 9119
+    },
+    {
+      "path": "docs/phase-47-staff-messages-and-payout-requests.md",
+      "mode": "100644",
+      "git_blob": "5af9e58f4049b850de00a93b0c665955a59addba",
+      "sha256": "4cd4922a18c772b1fa536e87952fbff7c7a4b5e0f383693ddf1e6437410c91fc",
+      "bytes": 6096
+    },
+    {
+      "path": "docs/phase-48-compensation-settlement-repair.md",
+      "mode": "100644",
+      "git_blob": "2cb9a688cde5386df6180799ba542a2ac6dc758c",
+      "sha256": "31d3264be43131d874842b0299df9769b2197555c340c35004af505e4f7cc64b",
+      "bytes": 4699
+    },
+    {
+      "path": "drizzle/meta/_journal.json",
+      "mode": "100644",
+      "git_blob": "4377507400414768c5915808bf080a1403cf6cb3",
+      "sha256": "90cb374e093894d0efce6f1830d873a42aadd8ba49d2f024495e5cb2e1c8c303",
+      "bytes": 61
+    },
+    {
+      "path": "drizzle.config.ts",
+      "mode": "100644",
+      "git_blob": "c2b2f34376984744343453838ce66658ad9d9b6a",
+      "sha256": "af081f7384aaeb0082cf422e29f139d137ca2f6a57c69b2c37b9fb1f8479867b",
+      "bytes": 148
+    },
+    {
+      "path": "eslint.config.mjs",
+      "mode": "100644",
+      "git_blob": "1c56c0144ce558825265a2d79d06b1ce6150d24f",
+      "sha256": "f22a254df7d934bbf9be499d3c969a13abb7f7f64c03f5967d0095cad81dfe06",
+      "bytes": 846
+    },
+    {
+      "path": "examples/d1/app/api/notes/route.ts",
+      "mode": "100644",
+      "git_blob": "07f8318c3c290d68163e95aa3e170ad92a235f27",
+      "sha256": "a3d4a74fd53b7bf53e2df41f169d9d9d44a8b22aeb6d92f4e754956079af8909",
+      "bytes": 1700
+    },
+    {
+      "path": "examples/d1/db/schema.ts",
+      "mode": "100644",
+      "git_blob": "7bb0c157110799b9b53c767517e0d192b7201f2e",
+      "sha256": "d89eabd95716ce404f5f7ca2a254220435be8ddce7c899d7ef461ff22ec80454",
+      "bytes": 370
+    },
+    {
+      "path": "hooks/use-mobile.ts",
+      "mode": "100644",
+      "git_blob": "2b0fe1dfef3b17850bbac040665f514a8ffd0f15",
+      "sha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "bytes": 565
+    },
+    {
+      "path": "lib/admin-profit-sharing.ts",
+      "mode": "100644",
+      "git_blob": "b1436ed500c55b2b512b1a9820cd34d731239f7c",
+      "sha256": "0e82a22fe54240b982ed26453af9c23c6d003d526113988903d55c152890e493",
+      "bytes": 2871
+    },
+    {
+      "path": "lib/admin-requests.ts",
+      "mode": "100644",
+      "git_blob": "c775e4720a326e2733b587ef3cb9625eb93b1309",
+      "sha256": "03c3119a249e95ac7fbd248f691f9cc0a0c0611d22d460f3ba2208f6f118b121",
+      "bytes": 2250
+    },
+    {
+      "path": "lib/chat-attachments.ts",
+      "mode": "100644",
+      "git_blob": "f20a9de745ed10d76330b759cd3baaabe8518194",
+      "sha256": "4a404b7215dbc18f8846b274114f7ad437e93563fe3587475168c319f381ec6b",
+      "bytes": 749
+    },
+    {
+      "path": "lib/customer-access.ts",
+      "mode": "100644",
+      "git_blob": "cae743625a3acb979c13742f086cba2f2f2b1f3e",
+      "sha256": "740aee25b4fdad1ec15f59aa7a7febc372ab06d0347991f9a777e5d43a0a8810",
+      "bytes": 1487
+    },
+    {
+      "path": "lib/customer-insights.ts",
+      "mode": "100644",
+      "git_blob": "c1b795fcf80b1c32489d56dae305f86b8f39c165",
+      "sha256": "0a25f838758b26274a0574fe565cc0f4df961646a54add3740c3382a0f45226d",
+      "bytes": 2259
+    },
+    {
+      "path": "lib/delivery-performance.ts",
+      "mode": "100644",
+      "git_blob": "5380a83b1d758624e7cd5b6b19ca3652196a53f1",
+      "sha256": "cf9d4d4e73dbe483900bcc61af2eb279ea44031eb79d838132b9b4de9c90c9ba",
+      "bytes": 2925
+    },
+    {
+      "path": "lib/invoice.ts",
+      "mode": "100644",
+      "git_blob": "72c4f1eb4cb7faf2922c7341dd49b1c13d4962ab",
+      "sha256": "6cf7cd71daa91a94bda2edc52da72a1e72d2e87d2a608313e6fbc876cdadc314",
+      "bytes": 727
+    },
+    {
+      "path": "lib/loyalty-earning.ts",
+      "mode": "100644",
+      "git_blob": "257456ff099f4e573150aacf4e41c70f50fe0293",
+      "sha256": "97e01161d31d6aa8cf41d01781c0aff0f234cc9a20a03a94186883fe53f10d30",
+      "bytes": 402
+    },
+    {
+      "path": "lib/record-page.ts",
+      "mode": "100644",
+      "git_blob": "74b05cbc6027f363058e5ffd333e0fd92eef0a9b",
+      "sha256": "22dfa1dfae1e778e42d1adf79323c68fa9df937c53f1b3be78614251836680b5",
+      "bytes": 142
+    },
+    {
+      "path": "lib/safe-return-path.ts",
+      "mode": "100644",
+      "git_blob": "2ce67fff0b88e02480b3496e1064930cabbd5e6f",
+      "sha256": "fc0a0b52b114376158a0530211540e3de2d3a3aa7a5987327418787abf56f509",
+      "bytes": 536
+    },
+    {
+      "path": "lib/send-order-message.ts",
+      "mode": "100644",
+      "git_blob": "55896563c0ba62e1c8c426c51e5e50dd5e2a4055",
+      "sha256": "35b9c5f16128b48da81fcd95dea9b2ecb96f3a51b2dd9733b43ebddba6d526c4",
+      "bytes": 2550
+    },
+    {
+      "path": "lib/starvia-config.ts",
+      "mode": "100644",
+      "git_blob": "2f638acba34f33f0e777c7749ff618a946c552e6",
+      "sha256": "89325ab15b7cb33b50b036942de5f0de13700bc3b01dd73c9369e70e14d5272d",
+      "bytes": 508
+    },
+    {
+      "path": "lib/supabase/client.ts",
+      "mode": "100644",
+      "git_blob": "e50bdf6889b8195c9b7a5daae9b5ff2d1a99b295",
+      "sha256": "8317fec273b554a10f9d6b18f701a3a5e73c21a955ffedb8096197879ef118a3",
+      "bytes": 222
+    },
+    {
+      "path": "lib/supabase/proxy.ts",
+      "mode": "100644",
+      "git_blob": "c21b938a1a34d62d38a4d3512a24eaafb5f46fde",
+      "sha256": "72cb0fe8a6da94e7decc4acd5cfd95e9357a413c40d3617755e1df1157e63070",
+      "bytes": 1389
+    },
+    {
+      "path": "lib/supabase/server.ts",
+      "mode": "100644",
+      "git_blob": "af582ddbeb1c2073bae39202b544f1f3c09dd8ac",
+      "sha256": "b764d5e9a58195c67e5bd9c47076695aa10d9eb1a6d19dc07d31e5f160be2a8a",
+      "bytes": 722
+    },
+    {
+      "path": "lib/ton-payment-link.ts",
+      "mode": "100644",
+      "git_blob": "5b48c845b46983735cb6cd8e5fa7841041686aa9",
+      "sha256": "4b70e2f41cfefe43d653e28558bb110bc262ad4b11a1df0df4ada0470e017e59",
+      "bytes": 1477
+    },
+    {
+      "path": "lib/utils.ts",
+      "mode": "100644",
+      "git_blob": "b500fb167fdaa78785feb0ff03b51f8a182a44ae",
+      "sha256": "53f3d3d070f0a9082934da25b875f9499855c2b0693868dd28be8c23d8730f68",
+      "bytes": 177
+    },
+    {
+      "path": "next.config.ts",
+      "mode": "100644",
+      "git_blob": "e9ffa3083ad279ecf95fd8eae59cb253e9a539c4",
+      "sha256": "614bce25b089c3f19b1e17a6346c74b858034040154c6621e7d35303004767cc",
+      "bytes": 133
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "git_blob": "500432a3f6f0e41e5dff7276395ab34188148b80",
+      "sha256": "0a7c2e3d6ffe009ae27727e816a7eb38cea0695b2f1d9a4c0fc9bd1894f4d37e",
+      "bytes": 519168
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "git_blob": "646731cacd7d83db9870152996826f40f0d9a800",
+      "sha256": "64652af2ee771473c184f3409014f7dde05d44ec3cdbd26e4c10099a9adacde3",
+      "bytes": 2107
+    },
+    {
+      "path": "postcss.config.mjs",
+      "mode": "100644",
+      "git_blob": "61e36849cf7cfa9f1f71b4a3964a4953e3e243d3",
+      "sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "bytes": 94
+    },
+    {
+      "path": "proxy.ts",
+      "mode": "100644",
+      "git_blob": "b600234aa288cf1c1ac36edd7a350166bb4be1df",
+      "sha256": "c1c75abf8619d174c8491a0b35e732982187dd178870f8d4c85527727644ef36",
+      "bytes": 325
+    },
+    {
+      "path": "public/favicon.svg",
+      "mode": "100644",
+      "git_blob": "ca747cb66b233fedec5ff0c84f97bb4631c05dbf",
+      "sha256": "e6d2e59b7b5bbb0342e0fb496dfc262decbfe4426bbb7b047aec8d467d1dc6f7",
+      "bytes": 712
+    },
+    {
+      "path": "public/file.svg",
+      "mode": "100644",
+      "git_blob": "16fe3d3a3ab9bd42e1616ec00066faba7e4aabe0",
+      "sha256": "1e0ae4d1a1ddfa36752988647b731e4abf150c414d069ec83c96fb0aaeff0307",
+      "bytes": 392
+    },
+    {
+      "path": "public/globe.svg",
+      "mode": "100644",
+      "git_blob": "c7215fe0f2634ae9f51d15dacc09184f5343941a",
+      "sha256": "d051a8c47936990a9085693d307bb7cea1bc1b6d7ed956bcbaacf674f4ec96b9",
+      "bytes": 1036
+    },
+    {
+      "path": "public/icon-180.png",
+      "mode": "100644",
+      "git_blob": "c93099e572c1458a6b0ffdbdd195b9bbbe943b07",
+      "sha256": "e84fa599cbccf791814041935479b6fce263285f770161aa69a2c718ffc84d79",
+      "bytes": 1124
+    },
+    {
+      "path": "public/tonconnect-manifest.json",
+      "mode": "100644",
+      "git_blob": "3b95f896a547005ff1ee2cdafe85fb835ce205e9",
+      "sha256": "f5fcc3100af8f39308cbb552fc5ecbe816925f7668ee6f6da2c34d782a213b2b",
+      "bytes": 147
+    },
+    {
+      "path": "public/window.svg",
+      "mode": "100644",
+      "git_blob": "d05e7a1bc066341298657dcc304dbadc4ddcab9d",
+      "sha256": "decf1cf7bb22b5c99c4857cfcd5718ce5465c4454166317589c83fc73df74b66",
+      "bytes": 386
+    },
+    {
+      "path": "scripts/build-verified.sh",
+      "mode": "100755",
+      "git_blob": "6c69cf3ad6855c25c312b67f02fd1afffb97b63d",
+      "sha256": "2ae5329ac860076070c9217a43106a15cb5ecf907a0f7baeb9ef903f76b53c68",
+      "bytes": 661
+    },
+    {
+      "path": "scripts/install-ci.sh",
+      "mode": "100755",
+      "git_blob": "d02e1703800ada1677c8bfcb9451c791a10ac314",
+      "sha256": "f63e840679ca885f206d17b7f8285199bb6bcd47ebc360008d04d16b8e54f63c",
+      "bytes": 6326
+    },
+    {
+      "path": "scripts/sites-env.sh",
+      "mode": "100755",
+      "git_blob": "728416424d5d2f4c9a746d53621668225645356c",
+      "sha256": "df86ebfc27d2f00860036658e933ac0ddd7b5f6879aa5d51218f0863c7e1fb60",
+      "bytes": 1530
+    },
+    {
+      "path": "supabase/functions/_shared/ton-comment.ts",
+      "mode": "100644",
+      "git_blob": "0437576c200ffcefa171da4f68cb10dc6f89a0ff",
+      "sha256": "3a66323ce75e196a471dc9864fd74efa505e3292766f08bea99f460e25ec7459",
+      "bytes": 406
+    },
+    {
+      "path": "supabase/functions/admin-manage-fulfillment/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/admin-manage-fulfillment/index.ts",
+      "mode": "100644",
+      "git_blob": "da7f11a418f363274115cfdd4b3da001130baa72",
+      "sha256": "fcc484a289cd86e4431cec4525c026e0c57085d3ea586fcaa541db392042a302",
+      "bytes": 6975
+    },
+    {
+      "path": "supabase/functions/create-order-quote/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/create-order-quote/index.ts",
+      "mode": "100644",
+      "git_blob": "a512e286fbd8520e908dd9e32a48906bbe707c4d",
+      "sha256": "bf001c050961d397360a5a064efb225a2a26a8c41fd833b1ccc977ba98a32af1",
+      "bytes": 15024
+    },
+    {
+      "path": "supabase/functions/download-monthly-finance-statement/deno.json",
+      "mode": "100644",
+      "git_blob": "80af78a1fa6d12d48a8515d6929aa760a6cbf316",
+      "sha256": "cab074c9d47228a68bce1c818201efaf751d99a38f4a2402e369c754349ff55b",
+      "bytes": 125
+    },
+    {
+      "path": "supabase/functions/download-monthly-finance-statement/index.ts",
+      "mode": "100644",
+      "git_blob": "7ab82dbc2dc60be40a03f3d151f178b046b11122",
+      "sha256": "3a460b41a5fdcdbeb138b63d05556734be1bf9632cb488757dee195af2d944cb",
+      "bytes": 26929
+    },
+    {
+      "path": "supabase/functions/download-order-invoice/deno.json",
+      "mode": "100644",
+      "git_blob": "80af78a1fa6d12d48a8515d6929aa760a6cbf316",
+      "sha256": "cab074c9d47228a68bce1c818201efaf751d99a38f4a2402e369c754349ff55b",
+      "bytes": 125
+    },
+    {
+      "path": "supabase/functions/download-order-invoice/index.ts",
+      "mode": "100644",
+      "git_blob": "30ff4b09b4d2bce395f623a9ce977ed2195035ce",
+      "sha256": "eaad539f22b7e669d249b416b244787ba699f7a242913c36f8a668f26b8cf3d3",
+      "bytes": 12117
+    },
+    {
+      "path": "supabase/functions/manage-loyalty-redemption/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/manage-loyalty-redemption/index.ts",
+      "mode": "100644",
+      "git_blob": "5a34382342bd136623b04a893154d6ef83d90650",
+      "sha256": "52a765aa5622a61638423267e83ec3bb6e556fa3ee78b4013cf11a5d3fb8f155",
+      "bytes": 10284
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-commerce/deno.json",
+      "mode": "100644",
+      "git_blob": "eecfeaea7e7540cb31f2a6047f90d20347e6132c",
+      "sha256": "e2e5f424d8215046f2bf1830ce363bff0a7730d7a905430c65a162019b9e8a79",
+      "bytes": 168
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-commerce/index.ts",
+      "mode": "100644",
+      "git_blob": "a3446edb25cb5e65e745fcea19badeb2590774c7",
+      "sha256": "54c68500261cc0c4b2d0bb85fc5806725c768ca9f26887a1f520093ea920c40e",
+      "bytes": 32019
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-customers/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-customers/helpers.ts",
+      "mode": "100644",
+      "git_blob": "4e9f18bced5271cd7befaa6c32562e72af3bb749",
+      "sha256": "8336f82ba6039bb70be7b165d01b517d85ec2a8ab8f34dec69df8d2a02a87174",
+      "bytes": 3996
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-customers/index.ts",
+      "mode": "100644",
+      "git_blob": "fb87542169f43363d70216bdf53ab710a4f77213",
+      "sha256": "6c5c9a9d62e124c489117005ea82d7731f6d337d0f853c9563b79f4e9a820c01",
+      "bytes": 16010
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-rewards/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-rewards/index.ts",
+      "mode": "100644",
+      "git_blob": "5076c1966ad44f55bc2868edc9d51f8ef648bf53",
+      "sha256": "8a78ed3dd62ffe4c6324dbbb185b7c51ddfe3dee3863f0d191a15e70836ce46e",
+      "bytes": 21404
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-staff/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/master-admin-manage-staff/index.ts",
+      "mode": "100644",
+      "git_blob": "3fb96ef5ec98b312ddd524dbcb958c54fb90c341",
+      "sha256": "7aaf3159f19eec333db302ecc79d4d24e68f27b19ca3870c4d36f65f18f22b0a",
+      "bytes": 10751
+    },
+    {
+      "path": "supabase/functions/scan-order-payments/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/scan-order-payments/hash-input.ts",
+      "mode": "100644",
+      "git_blob": "545370297db7cd462f49fa60c48088e62011934a",
+      "sha256": "b1338b8d4b2478c4270f3db9af02e835875ebd7828845bcca6ab8980a55d6a42",
+      "bytes": 822
+    },
+    {
+      "path": "supabase/functions/scan-order-payments/index.ts",
+      "mode": "100644",
+      "git_blob": "9b657e845960120229226754747dc48cae302254",
+      "sha256": "1d8216ae51b73642a796dcdcd708f5361449cc570fef1c4e99c89fb3c259eeab",
+      "bytes": 14280
+    },
+    {
+      "path": "supabase/functions/verify-order-payment/deno.json",
+      "mode": "100644",
+      "git_blob": "12b64005f68a1ee225d021ad2c90764d415cfa9e",
+      "sha256": "3398d81f698eced78207f150b0952d64863cf5d48fd0ca82bcaa40ae2dffd344",
+      "bytes": 88
+    },
+    {
+      "path": "supabase/functions/verify-order-payment/hash-input.ts",
+      "mode": "100644",
+      "git_blob": "d91e29b11b0ee00ce0af3dd6a2a44124a0171de6",
+      "sha256": "cad0628c52e9b38d8d7737c6bf7f0d0d8eae56abcc2d3650cc81dc9a8f030221",
+      "bytes": 2138
+    },
+    {
+      "path": "supabase/functions/verify-order-payment/index.ts",
+      "mode": "100644",
+      "git_blob": "209581d987bfd5ec065fe75ba64c98c599f1e174",
+      "sha256": "9662ac5bad6a600b43d027eb9bd10d7dbc8a6feba4f980844a4dfa966568e575",
+      "bytes": 23982
+    },
+    {
+      "path": "supabase/functions/verify-telegram-username/deno.json",
+      "mode": "100644",
+      "git_blob": "c39142772f6fddf7a526bd84dc274bd4ec9c3559",
+      "sha256": "108c74e483b85053a722bac87507429954e1cc96cf098c2eb6c3a08b489cb709",
+      "bytes": 180
+    },
+    {
+      "path": "supabase/functions/verify-telegram-username/index.ts",
+      "mode": "100644",
+      "git_blob": "88ce73bea4412c0c8bf321bc885359ee23fca3eb",
+      "sha256": "52515a2e8b85a5fb130ffe34f7a01afeafea947f966c796235d33faf50cffa3b",
+      "bytes": 10536
+    },
+    {
+      "path": "supabase/migrations/20260829150541_phase_2_auth_foundation.sql",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "supabase/migrations/20260829150552_phase_2_auth_foundation.sql",
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "supabase/migrations/20260829150642_phase_2_auth_foundation.sql",
+      "mode": "100644",
+      "git_blob": "004f8f92d010ae5fee6d790c9942100b44664af4",
+      "sha256": "f5f97d1c732ffde608195a950343376847fdd8ff6325e93fc2477e19dbefe3d7",
+      "bytes": 2574
+    },
+    {
+      "path": "supabase/migrations/20260829150727_optimize_profile_policies.sql",
+      "mode": "100644",
+      "git_blob": "c7c88d36e34f5fc20e9ffe05b911d5a1b87a1310",
+      "sha256": "af7279b3f1d94e1d1e3d22ac9d3f67cdac47ceb302f46a26cedf6797dd06a8cf",
+      "bytes": 351
+    },
+    {
+      "path": "supabase/migrations/20260829162000_phase_3_catalog_and_recipient_checks.sql",
+      "mode": "100644",
+      "git_blob": "ab997fc237f4daf39fe0b07926ee9f1340774910",
+      "sha256": "abd4af2ac038175739c79ea3ce21449c36eb7a4b1aaf14e6a1f0bd6c916ee769",
+      "bytes": 8426
+    },
+    {
+      "path": "supabase/migrations/20260829170000_add_telegram_verification_diagnostics.sql",
+      "mode": "100644",
+      "git_blob": "3cee6a06a7ab5ecce9d7f0b0203e9b603325dea1",
+      "sha256": "917afc566331f0759b89b297d4931a78b45d98ddc784d5d5c81eba6f02c167db",
+      "bytes": 1243
+    },
+    {
+      "path": "supabase/migrations/20260830030000_phase_4_pricing_and_order_quotes.sql",
+      "mode": "100644",
+      "git_blob": "4d9c1e40991048d6acafa528b9668c0ea785e46b",
+      "sha256": "238bd35f54e4620adbd49954b2079b36f646c7c2e0fe21f3bbfb26a0c114c9d5",
+      "bytes": 17992
+    },
+    {
+      "path": "supabase/migrations/20260830063000_phase_4_pricing_safety_and_testnet_wallet.sql",
+      "mode": "100644",
+      "git_blob": "b205f898e047eb9b7176cfb40f63d510e5b88a67",
+      "sha256": "ba7c45186e74ec8b899642f77c3440b78688f4c6ee779013f3c60b3cf86e4f6a",
+      "bytes": 10106
+    },
+    {
+      "path": "supabase/migrations/20260830064500_harden_volume_discount_tier_access.sql",
+      "mode": "100644",
+      "git_blob": "086f6a44535d7ad4722a24b2547cfda8018e3333",
+      "sha256": "ace4c67a1884ce1741afd3d4d13cec28c1537c622192c7bca903967302ecc022",
+      "bytes": 964
+    },
+    {
+      "path": "supabase/migrations/20260830080000_phase_5_payment_verification.sql",
+      "mode": "100644",
+      "git_blob": "35428c1160f37ce3f264264074492bac05e501e1",
+      "sha256": "12e4570fd2db88ee82bc6b2f06afe2b6416fd9ef0bbf2baddf14fcebfcdba616",
+      "bytes": 14097
+    },
+    {
+      "path": "supabase/migrations/20260830081500_index_payment_submission_transaction_fk.sql",
+      "mode": "100644",
+      "git_blob": "b43984c00e041fd1f75214d182bd7c59fbbf237d",
+      "sha256": "b170f27b5ebe10962c18d4ea525c8a73db7347599ab83d27743b8f1fb734b4df",
+      "bytes": 170
+    },
+    {
+      "path": "supabase/migrations/20260830083000_fix_create_order_quote_expiry_ambiguity.sql",
+      "mode": "100644",
+      "git_blob": "034a8aa30f7949190133b42b7407933e6ea43dbf",
+      "sha256": "02e827501164e836a1e4afc722adbc1c18fdcf4172638e8a8abaf3e5c705a8f9",
+      "bytes": 4681
+    },
+    {
+      "path": "supabase/migrations/20260830100000_phase_6_admin_payment_review.sql",
+      "mode": "100644",
+      "git_blob": "75f7ec5f5bff314bc825ae354bc9b427849040dc",
+      "sha256": "846549a92c1e2ac399be31fb4ae771873fbeb38a293f34d451573594d8abcb22",
+      "bytes": 3907
+    },
+    {
+      "path": "supabase/migrations/20260830101500_harden_admin_payment_review.sql",
+      "mode": "100644",
+      "git_blob": "4653071a58ae28e7c512db59435177a6249b2dc8",
+      "sha256": "5a25c6eea99abe89b989c2a2a980a1384de3b4af994021edc2debb741184cb78",
+      "bytes": 3722
+    },
+    {
+      "path": "supabase/migrations/20260830102319_phase_7_manual_fulfillment.sql",
+      "mode": "100644",
+      "git_blob": "1881c46dd098ebc4ae33a5a9845270e917c93af0",
+      "sha256": "91a67f0516c7542cbbb145d3cde3703788304fe54d7628b7a3d114d529918cc0",
+      "bytes": 16042
+    },
+    {
+      "path": "supabase/migrations/20260830140251_index_fulfillment_audit_actors.sql",
+      "mode": "100644",
+      "git_blob": "a233e8960ef792c6f53439643ce00624ccc2ded6",
+      "sha256": "22caef21bf1cee5e18f7386bb7b348f986d9ebd813ae1a16074405d83aa5951f",
+      "bytes": 427
+    },
+    {
+      "path": "supabase/migrations/20260830142849_simplify_automatic_payment_and_delivery.sql",
+      "mode": "100644",
+      "git_blob": "a937118b8ce145ad47e0d5a7126c2ead1d4bae27",
+      "sha256": "c34c254968dcea4ae2fb10612cce785aea369774cd3b454599f592f18c296fe8",
+      "bytes": 11809
+    },
+    {
+      "path": "supabase/migrations/20260830150611_fix_delivery_order_id_ambiguity.sql",
+      "mode": "100644",
+      "git_blob": "aa996b39e6375e1bc6a899bd93b7e9068239ec10",
+      "sha256": "0112f4801d139114cb4f203a1fb6d7f846607ef45c43ee984887923eb1d162b3",
+      "bytes": 5727
+    },
+    {
+      "path": "supabase/migrations/20260830152530_phase_8_finance_and_automatic_expiry.sql",
+      "mode": "100644",
+      "git_blob": "931b00e31523a9d0bc9c9a5c696a0e36f3aee016",
+      "sha256": "cee39ee3d946d593b803273dc02cbe677c332af3ceb52eb9d181e4dcf2d23ba2",
+      "bytes": 15753
+    },
+    {
+      "path": "supabase/migrations/20260830194000_phase_9_automatic_payments_support_and_customer_history.sql",
+      "mode": "100644",
+      "git_blob": "42f87d78896de425c76227f80f8e194079c8f67e",
+      "sha256": "8c323b6002c4ac9d427c1ac3749be210c2db8d5044b672b41f0670e8bcddb705",
+      "bytes": 24406
+    },
+    {
+      "path": "supabase/migrations/20260830201500_phase_9_security_advisor_cleanup.sql",
+      "mode": "100644",
+      "git_blob": "db64ace86ffe69ddf6aedc8943602058bf51fe92",
+      "sha256": "aade8e506afaea68dca3dba5096ff227cc4cee83deaf86096ddff53f4cd7d43d",
+      "bytes": 244
+    },
+    {
+      "path": "supabase/migrations/20260830202500_phase_9_quote_status_sync.sql",
+      "mode": "100644",
+      "git_blob": "50a4ab0b25c3a2b5094dbae828e45ec0c95b4567",
+      "sha256": "3cd5f37e56b0461c431201dad8bbeb916815a3ce42fc9b3c7985626a19abb5b6",
+      "bytes": 1328
+    },
+    {
+      "path": "supabase/migrations/20260831120000_phase_10_multi_admin_roster.sql",
+      "mode": "100644",
+      "git_blob": "f255e2c91f25d6439f976b1b82e79bf98e9cb2f6",
+      "sha256": "083ba6ced6a2258132b57c79240aaa377c9e2bb1dc42c3121751fe6091b018fc",
+      "bytes": 32499
+    },
+    {
+      "path": "supabase/migrations/20260831121000_fix_admin_claim_order_ambiguity.sql",
+      "mode": "100644",
+      "git_blob": "e05c82c13727b0481d4d718e33daf06e65794195",
+      "sha256": "a26bfafd91d36881e28c6932ba4ed4c5067076aefe97ce7ca6207158a552977c",
+      "bytes": 3098
+    },
+    {
+      "path": "supabase/migrations/20260831122000_restrict_fulfillment_finance_to_master.sql",
+      "mode": "100644",
+      "git_blob": "532f33608c89ed11e4e3e58ce68a31ef0f2fab5c",
+      "sha256": "e8c92ec997de0605bb795fb6318f25abcaf4d06799720fe60558cf1adaf00039",
+      "bytes": 379
+    },
+    {
+      "path": "supabase/migrations/20260831123000_harden_admin_rpc_privileges.sql",
+      "mode": "100644",
+      "git_blob": "f1c7a78f801966d49b2c49944a7a015408e4728f",
+      "sha256": "36e24ec30c1f83df00dac3756734d4da882128cf48fc645fe52a4808790fa18b",
+      "bytes": 2706
+    },
+    {
+      "path": "supabase/migrations/20260831124000_make_order_claim_race_safe.sql",
+      "mode": "100644",
+      "git_blob": "75c5839685d16e7bbb393a31c4e71269a9f7a69c",
+      "sha256": "dbbbc290e1644ac23ed243a69bc80d766fdcc2927899efcf37b148e60c866448",
+      "bytes": 3086
+    },
+    {
+      "path": "supabase/migrations/20260831125000_fix_claim_conflict_target.sql",
+      "mode": "100644",
+      "git_blob": "a93a3e4919f78f2617431319758f0634ede65a64",
+      "sha256": "456e1a54af6eee6c06e4ef446fd14f52f278b5bfad4f326ab8947c5374ac3352",
+      "bytes": 3116
+    },
+    {
+      "path": "supabase/migrations/20260901090000_phase_21_seven_day_invoices.sql",
+      "mode": "100644",
+      "git_blob": "ed5f3012e859d037ca30fd6edebc5cfd3acc05b2",
+      "sha256": "2c96656d63b149c18335515d41ffef46d6a8238701a0235bc6e099e6862d1ddc",
+      "bytes": 6867
+    },
+    {
+      "path": "supabase/migrations/20260901130000_phase_22_admin_profit_sharing.sql",
+      "mode": "100644",
+      "git_blob": "1277d533932724509b99598e9c9d063d71edbfb1",
+      "sha256": "c661d0f2830ff6f895a4b3d12927fe4e598ed81fe3154b7f11b0a6a8a9468c0e",
+      "bytes": 26117
+    },
+    {
+      "path": "supabase/migrations/20260901143000_update_fragment_star_purchase_rate.sql",
+      "mode": "100644",
+      "git_blob": "3c3b2c30c61e2bf4369363164c8d3d7d2969464b",
+      "sha256": "5eb501188fbb65a685e27174aa26cae4a435b83b9f84919b875075811ed4b669",
+      "bytes": 597
+    },
+    {
+      "path": "supabase/migrations/20260901160000_phase_25_master_rewards_and_star_grants.sql",
+      "mode": "100644",
+      "git_blob": "a711305bf46078a18afacb18eb5349547d8d57b0",
+      "sha256": "4704d248c70b46201a7b5fd07116eb1282dff6ce6e50580670a8cc077025d1e1",
+      "bytes": 19002
+    },
+    {
+      "path": "supabase/migrations/20260902043231_phase_27_payment_scan_30_seconds.sql",
+      "mode": "100644",
+      "git_blob": "ec3afd648db9660ffb753bff1ceefa330c1d66c3",
+      "sha256": "33f5c97da87f8af41e9f7d17a2d34f7d45ddf76e1b4aadc8e6b4c8e4f2866e0e",
+      "bytes": 424
+    },
+    {
+      "path": "supabase/migrations/20260902060000_fix_reward_pool_service_access.sql",
+      "mode": "100644",
+      "git_blob": "cad2447fd4206a947f60449e04c204f7d6e1b0dd",
+      "sha256": "5465909321b898b6d62232fe7a7afdfe664b210fc9372497213473736bafdb64",
+      "bytes": 9261
+    },
+    {
+      "path": "supabase/migrations/20260902090000_phase_29_loyalty_and_reward_pool_controls.sql",
+      "mode": "100644",
+      "git_blob": "3c59443aed50e6d054ae1228d870b898b78290fb",
+      "sha256": "eedcdaf4cef457cbf57f86076ee4a61f1b471745bae877c98de35e36c6819418",
+      "bytes": 31728
+    },
+    {
+      "path": "supabase/migrations/20260902092000_phase_29_loyalty_indexes.sql",
+      "mode": "100644",
+      "git_blob": "d7e88bd4e159d0bff645a3a5faa502dd737c1634",
+      "sha256": "2e35d897c8ebcd0385008d0618c9532748f94a1981936ef43129f8df1a269c03",
+      "bytes": 520
+    },
+    {
+      "path": "supabase/migrations/20260902120332_refine_loyalty_redemption_steps.sql",
+      "mode": "100644",
+      "git_blob": "f82a03fd245efb4ecb947ee83238ccdfb6b51db1",
+      "sha256": "57514d3bc44d17cfe60d07e5bc835363717cbb5fbf3844dcbf4dd34c62de0c3f",
+      "bytes": 5227
+    },
+    {
+      "path": "supabase/migrations/20260903164107_phase_31_customer_experience.sql",
+      "mode": "100644",
+      "git_blob": "0af1538f1899f8dfd857ed75b737b1d349dc70f7",
+      "sha256": "1eb69905504f35088375a3063f993024450a62aed8a476f89845a2a42e331d36",
+      "bytes": 9084
+    },
+    {
+      "path": "supabase/migrations/20260903165024_index_order_ratings_owned_order.sql",
+      "mode": "100644",
+      "git_blob": "ecd21483bb7a80cfabe0cd82c74b37ab2836ee1b",
+      "sha256": "d8e67049cf2557b1c4a129e599a464f7b6bfaa8fb868335d134757aadddae6ed",
+      "bytes": 181
+    },
+    {
+      "path": "supabase/migrations/20260904090000_phase_32_commerce_notifications_promotions.sql",
+      "mode": "100644",
+      "git_blob": "fb5403ade8144a6c394945a31c75ce0c30fdc617",
+      "sha256": "d04a7d4b7a9e00ef8d292455ab928240cf3732bb3aaeaa95b20aeda54dad52e8",
+      "bytes": 56571
+    },
+    {
+      "path": "supabase/migrations/20260904153000_phase_33_testnet_ton_admin_payouts.sql",
+      "mode": "100644",
+      "git_blob": "b1ca8dafdc937224ea391b502e83e44e7606b77f",
+      "sha256": "9cdb4749849cf92c8cd7adb1e63a1e8d13705028b398962a63cd8125aa79d17f",
+      "bytes": 30331
+    },
+    {
+      "path": "supabase/migrations/20260904154500_phase_33_payout_index_advisors.sql",
+      "mode": "100644",
+      "git_blob": "9d724d5539b15dad7c01e17b6f951ff33d6845de",
+      "sha256": "7647c37ad7b6c8aa223d3b6de2b174ca6e10b3e17b38d2a2010f613d827601ba",
+      "bytes": 302
+    },
+    {
+      "path": "supabase/migrations/20260905050929_fix_checkout_payment_settings_access.sql",
+      "mode": "100644",
+      "git_blob": "442fdcdcfd36fa56e938be948fd4f43888ff2ac9",
+      "sha256": "0cc7687a809d4ffea9f4943b0e130d450c9e6a010ec49507d93ed57820102c69",
+      "bytes": 616
+    },
+    {
+      "path": "supabase/migrations/20260905090000_phase_35_reward_funding_and_payout_balances.sql",
+      "mode": "100644",
+      "git_blob": "e96fa4ef9150e6f08386ca35b8582099e0cf0373",
+      "sha256": "9267e922c8a089364393bca1492b9db25b598619739debe31eb763f72a5d969b",
+      "bytes": 56567
+    },
+    {
+      "path": "supabase/migrations/20260905092000_phase_35_reward_funding_advisor_fixes.sql",
+      "mode": "100644",
+      "git_blob": "009f1b7ec113d6a8cc05233ce369d8e70cd1c268",
+      "sha256": "68da49657af35cd4d99aa46d6c255871513cd36b68a11e0eb2bffe583c224f91",
+      "bytes": 353
+    },
+    {
+      "path": "supabase/migrations/20260905132147_fix_master_payout_configuration_access.sql",
+      "mode": "100644",
+      "git_blob": "fc143f321c197ef6336fb6ccd7ebeb1d0fd76163",
+      "sha256": "7333410d92744a65eb58772bceaece022ee81e2d6f4e2f5c700defaeda918df5",
+      "bytes": 1082
+    },
+    {
+      "path": "supabase/migrations/20260905142745_phase_37_payout_notifications_and_comments.sql",
+      "mode": "100644",
+      "git_blob": "ea371d4e2503fbad35a7100d922bda13bd9ac8c2",
+      "sha256": "5feeffcc9c6b48bbba9c8ba673465ae6d9cdfc0655bb8e2cf4700bf13bd49eeb",
+      "bytes": 7676
+    },
+    {
+      "path": "supabase/migrations/20260905143950_phase_37_payout_comment_rollout_safety.sql",
+      "mode": "100644",
+      "git_blob": "b6e6e5cd9f3e2f30dc8eb4de41f24d483fcbc558",
+      "sha256": "47d939750d79d91ae9eed43114946d8569e33531a80f6d9813ee311b1e8ed120",
+      "bytes": 610
+    },
+    {
+      "path": "supabase/migrations/20260906042554_phase_39_master_customer_directory.sql",
+      "mode": "100644",
+      "git_blob": "ce80060af4225f490726504adb2c1e4b0eed3a9f",
+      "sha256": "b2be00c1f1d117e4c5e4cf8b4db8556a56ad0082c96f6b5a427823c025da935a",
+      "bytes": 10481
+    },
+    {
+      "path": "supabase/migrations/20260906043620_phase_39_customer_rpc_invoker_security.sql",
+      "mode": "100644",
+      "git_blob": "40e21c3ae09713ad2595855cad0c46056ca965de",
+      "sha256": "93fbec176f6dce861f1ea42181a88dab773d376374e0645ddae3f933b4930476",
+      "bytes": 438
+    },
+    {
+      "path": "supabase/migrations/20260906062000_phase_40_customer_controls.sql",
+      "mode": "100644",
+      "git_blob": "907aee3ff0afa6ad1e91bc55c8a9249126e604e4",
+      "sha256": "0c56e74aa685b99a8bbaf08637c5c086fb54bf12bb8a1560f5c6bc9424417e9b",
+      "bytes": 36731
+    },
+    {
+      "path": "supabase/migrations/20260906063000_phase_40_advisor_hardening.sql",
+      "mode": "100644",
+      "git_blob": "b59ef3fbf8819f65d1f170d7455309a84cb64557",
+      "sha256": "f9b5ee1901a4728ea586483fcb17bc55c5bc189b761126d90edafd0abce5c337",
+      "bytes": 4052
+    },
+    {
+      "path": "supabase/migrations/20260906063500_phase_40_private_gate_execution.sql",
+      "mode": "100644",
+      "git_blob": "882685f7dd6ad6bb774ce01595fed248e90b8eca",
+      "sha256": "f46e16a17095ecfca685b764eda601c8aab9466d8401cdf0c4eb215cf3e90e08",
+      "bytes": 281
+    },
+    {
+      "path": "supabase/migrations/20260906115445_fix_customer_control_service_authorization.sql",
+      "mode": "100644",
+      "git_blob": "eff5eac83d571a4060c76b7a1fc1b9c36e1a4174",
+      "sha256": "ea5f8c66f2eb2437243390330b973b18473a08ace3c4883796bc88305173fa74",
+      "bytes": 18756
+    },
+    {
+      "path": "supabase/migrations/20260908112027_reliability_and_reporting.sql",
+      "mode": "100644",
+      "git_blob": "b2bc5757ad5314c021d0ee9449d084794e6c6253",
+      "sha256": "d85384a70fd223e4a51d1ebc5b177c68fc27e12dddae382a80d40afe03a07d99",
+      "bytes": 18379
+    },
+    {
+      "path": "supabase/migrations/20260909034047_order_communication_and_announcements.sql",
+      "mode": "100644",
+      "git_blob": "e1657607941e8d9bbe8c1204cdbb12bfb986f01d",
+      "sha256": "2ed23959f578750d1cc6df039bb8572868f32ad3ab034aeffd50dec3207adb0a",
+      "bytes": 8917
+    },
+    {
+      "path": "supabase/migrations/20260915151825_admin_inbox_screenshots_quick_replies.sql",
+      "mode": "100644",
+      "git_blob": "cc393a92018c657d09726d425c6baf76fa4016f0",
+      "sha256": "dbabacc6e2970d1280b987efdc80b43dd15457dfb1329536b9e0720e49c61336",
+      "bytes": 10643
+    },
+    {
+      "path": "supabase/migrations/20260918142326_loyalty_earning_rate_snapshots.sql",
+      "mode": "100644",
+      "git_blob": "8442761a8b111ee39d69c1142eed8529dcd51e03",
+      "sha256": "36bf9cdf942651b206742b67c94c5aca2b8502ebb81167b65b63020cadd7dd27",
+      "bytes": 3405
+    },
+    {
+      "path": "supabase/migrations/20260920094158_staff_messages_and_payout_requests.sql",
+      "mode": "100644",
+      "git_blob": "4319de5d9de34c81af237f4ff270abbdd02a2ca3",
+      "sha256": "7c953c2a34c554e3d10f79755f53e3aaa18a441ed6b44c74166c784cbc7952b4",
+      "bytes": 20396
+    },
+    {
+      "path": "supabase/migrations/20260920140429_reconcile_compensation_payouts.sql",
+      "mode": "100644",
+      "git_blob": "9b39ca59ce08481d95e91375840c28d727c1035d",
+      "sha256": "a52ef826a43acd16e8a08d40fd726e62fcaee4cddb8eec26a1c18aeea4249614",
+      "bytes": 11666
+    },
+    {
+      "path": "supabase/operations/halve-loyalty-earning-rate.sql",
+      "mode": "100644",
+      "git_blob": "444511e1bfb9a11610e414ff3989ccae2c8e690a",
+      "sha256": "8a09b07475a57a1916dcb45561e338caa8ecf93f48986e9b36d035ecdd09912e",
+      "bytes": 268
+    },
+    {
+      "path": "tests/admin-inbox-db.mjs",
+      "mode": "100644",
+      "git_blob": "3d3bf9525afa567cf971374adc0850120ec7b450",
+      "sha256": "2ae6f1652792a084c293ae8d3b881d242a26ac885e95f0400b5d4352648a0670",
+      "bytes": 7725
+    },
+    {
+      "path": "tests/admin-inbox.test.mjs",
+      "mode": "100644",
+      "git_blob": "4e00ca43b5a00f2a5465e0c9f12237eb9a6d04b1",
+      "sha256": "24bd43ca0a86c299666cdd9060326b0cba7bfe43984b3a00a874a550c1919004",
+      "bytes": 7126
+    },
+    {
+      "path": "tests/admin-roster.test.mjs",
+      "mode": "100644",
+      "git_blob": "4c2f94db98c3970777ae34d037ca975e726a75fb",
+      "sha256": "87f5891f3aecc3ecc3a3a34a2a45f64da9244e6dd857bb7b8b0c293a9d24f2e1",
+      "bytes": 4093
+    },
+    {
+      "path": "tests/compensation-settlement-db.mjs",
+      "mode": "100644",
+      "git_blob": "4baf9b158205f4f4c8019514d83cb7ddfe476589",
+      "sha256": "01813ff304e03c7199cc3e05c97641fb0cd2f870db1a08d2c4f13f5f0c1b66db",
+      "bytes": 11800
+    },
+    {
+      "path": "tests/compensation-settlement.test.mjs",
+      "mode": "100644",
+      "git_blob": "d442022a71d61dc13a364a5fa3873d75a3d9a47e",
+      "sha256": "4199bf8eb5b2a2d36bbf16b0fce24376e54b4393d5793bf42d7f1e7a5bc762f9",
+      "bytes": 4596
+    },
+    {
+      "path": "tests/customer-delete-dialog.test.mjs",
+      "mode": "100644",
+      "git_blob": "6130e91fe9c7ff706108e17df1a555315bb0a1b0",
+      "sha256": "0457dd00e78eda978b724d2ff666d13ebcd2caf4abd37709dff13b46af871f38",
+      "bytes": 3415
+    },
+    {
+      "path": "tests/customer-experience.test.mjs",
+      "mode": "100644",
+      "git_blob": "667891cae3c4ead391503f615d47e70e44f93d06",
+      "sha256": "05cd3170aa8b24d24679a90501c8385003b7b2fb2459daa5c740f973b87a992d",
+      "bytes": 3225
+    },
+    {
+      "path": "tests/finance-and-expiry.test.mjs",
+      "mode": "100644",
+      "git_blob": "1ed442d905ae6b2e8168f268368ddb4a7092c6d8",
+      "sha256": "270a84a165e23d3d146aba7eb39128415a6a04fd3d9698846a08f01bc2e2da1f",
+      "bytes": 3226
+    },
+    {
+      "path": "tests/fulfillment.test.mjs",
+      "mode": "100644",
+      "git_blob": "7a684df88f05a68a953cb8f2f8a0ad9efe9cfbaa",
+      "sha256": "9d499201a69bc3248d51dfa47c8c11db13b3de3d7df2d104e1265d3925bf49b7",
+      "bytes": 4487
+    },
+    {
+      "path": "tests/helpers/load-payout-client.mjs",
+      "mode": "100644",
+      "git_blob": "321ea266d2458b966fe3a964d5d8114384c8cc0c",
+      "sha256": "6b8af1042aa589b18bccdd8021c1dcbb59f313f09473e38c957dc23365aab4df",
+      "bytes": 1832
+    },
+    {
+      "path": "tests/invoices.test.mjs",
+      "mode": "100644",
+      "git_blob": "868fe8adba3a0ffbf85f0657a5c3b01da7d52f72",
+      "sha256": "3724e82c2e804cc4741e4aa0d9d3349c965eb3fc1c25444289a12f71af528413",
+      "bytes": 2655
+    },
+    {
+      "path": "tests/loyalty-earning-db.mjs",
+      "mode": "100644",
+      "git_blob": "c446b760deb865f3d40db9490ee94dd50ee731bd",
+      "sha256": "f0404d113e5b4726cf72a8f32a0253a56f6ebf35d8ea575fa094d96dd493409b",
+      "bytes": 5160
+    },
+    {
+      "path": "tests/loyalty.test.mjs",
+      "mode": "100644",
+      "git_blob": "1bcecdf7a4a9d6b2b47ae88b8f3b3307cdbaf43b",
+      "sha256": "ccf8fa937431c5a6ae3ce02b5f3e10bc2485abab8db8a622c13b1231e3a4e212",
+      "bytes": 7105
+    },
+    {
+      "path": "tests/master-rewards.test.mjs",
+      "mode": "100644",
+      "git_blob": "55af4ca013d6d5ae0a4bc422e9d506a1e7b11b10",
+      "sha256": "e6b9fac0f21543da8129499b80846c51f9c5f163285c11bc2e1375476b49194d",
+      "bytes": 8419
+    },
+    {
+      "path": "tests/monthly-finance-statement.test.mjs",
+      "mode": "100644",
+      "git_blob": "31e078e4f2e0d6737f3d3b83ebabbb584f441234",
+      "sha256": "5b88434929826b7ab2ea1aab764f97e27bee457b87fbd7a286852f9e8ce849e8",
+      "bytes": 2942
+    },
+    {
+      "path": "tests/order-communication-db.mjs",
+      "mode": "100644",
+      "git_blob": "0dbc081cc7efe1a4aeddd63790b3f4caf47bd85c",
+      "sha256": "9df92feb5944dd6b7e618a21d94ac17492beb05d3bc1043f3cf7622277830853",
+      "bytes": 931
+    },
+    {
+      "path": "tests/payment-verification.test.mjs",
+      "mode": "100644",
+      "git_blob": "91b6ca35160e89f6273fdbcaa0053d44f3c30fc3",
+      "sha256": "34fcd43c721c457582cb4318e2603409c77ca23c1b3e267ffe3517d6330aa705",
+      "bytes": 5634
+    },
+    {
+      "path": "tests/phase-32-commerce.test.mjs",
+      "mode": "100644",
+      "git_blob": "bda49fb5644460269d9028fa30e3ec79ed51c81b",
+      "sha256": "6894aafd1518e3d40b7ec319e059ac89391eae028001d0efb0389d9727183200",
+      "bytes": 5313
+    },
+    {
+      "path": "tests/phase-33-testnet-ton-payouts.test.mjs",
+      "mode": "100644",
+      "git_blob": "39f4979eeb691349f451120746e46a2f87fe6b5d",
+      "sha256": "3d9efefea62db2c7a6848e83525b72aab1ea64b3cc5685273c1d3c83455001a8",
+      "bytes": 4387
+    },
+    {
+      "path": "tests/phase-34-checkout-access.test.mjs",
+      "mode": "100644",
+      "git_blob": "494bf9c0cac539dcc665e9a8d87811d3eba1a405",
+      "sha256": "35066393799b850ec6bc165a46af45085e8a1c7316aa871d0351559ce9a450f2",
+      "bytes": 1248
+    },
+    {
+      "path": "tests/phase-35-reward-funding.test.mjs",
+      "mode": "100644",
+      "git_blob": "28cc459234cb44d9aecb0340ce3384bd9964c2b6",
+      "sha256": "802a8183ee6646f8fc7179aaf272aa13dba9489491f197cf7bcb17782ec4f5c4",
+      "bytes": 5409
+    },
+    {
+      "path": "tests/phase-36-payout-configuration.test.mjs",
+      "mode": "100644",
+      "git_blob": "7ebab90488dc0f281151a938049f46d58f756b66",
+      "sha256": "0b23fb3d9eb090ad8d2323c3517fec108ababafb409de6186ca838f86791d087",
+      "bytes": 1955
+    },
+    {
+      "path": "tests/phase-37-payout-notifications-comments.test.mjs",
+      "mode": "100644",
+      "git_blob": "a7f4f56c61ac43c19ede7d013a5bb214b68e8882",
+      "sha256": "16e971996dab60db13ec8f7642c94bbd44b47e0123410c54985b3ffebff28758",
+      "bytes": 3729
+    },
+    {
+      "path": "tests/phase-39-customer-directory.test.mjs",
+      "mode": "100644",
+      "git_blob": "96d09e1737dd942435ae8fb9795c54ef74f053e6",
+      "sha256": "6fb838997c2a402855b9fc0103815cf4d95950610a62efb835f5ab78cc833b7b",
+      "bytes": 3538
+    },
+    {
+      "path": "tests/phase-40-customer-controls.test.mjs",
+      "mode": "100644",
+      "git_blob": "36a7162b002fd7b7ffa79dff968023187ffccf9c",
+      "sha256": "c70013d1b4111ccadcc56a6e938b31b3e6ae76d3b792a10b6c1b4b6a04e2a726",
+      "bytes": 6190
+    },
+    {
+      "path": "tests/phase-41-runtime-fixes.test.mjs",
+      "mode": "100644",
+      "git_blob": "d02192d39dc7360f6e57bfcdb6e859776a4ebb2a",
+      "sha256": "8f324e05027ad4c9144d7f66bc14096a26b0448a7e5c0a069a5e2aa1ded02928",
+      "bytes": 1455
+    },
+    {
+      "path": "tests/pricing-rate.test.mjs",
+      "mode": "100644",
+      "git_blob": "f692c4cadb99171d2dc4e441c442a2da336de117",
+      "sha256": "afc1635147daa6a86be7ec9768c8cc8124f0eb62bd53dc3f27aa801eb9c0d3a6",
+      "bytes": 1429
+    },
+    {
+      "path": "tests/profit-sharing.test.mjs",
+      "mode": "100644",
+      "git_blob": "87bd09d28e8b001c96d754cfe6353190e0bf8762",
+      "sha256": "e638e88457d8327789538b558500392fd4d7df614d40ff57b020a3f82540d986",
+      "bytes": 5344
+    },
+    {
+      "path": "tests/reliability.test.mjs",
+      "mode": "100644",
+      "git_blob": "d164941e4b14e5459017d849ffc6cebb4a709ab0",
+      "sha256": "bca4ac552a1f293d1f78345d14cc24710638dc909ab47d965e3386c039dea56e",
+      "bytes": 1387
+    },
+    {
+      "path": "tests/rendered-html.test.mjs",
+      "mode": "100644",
+      "git_blob": "90f8ea3c5907ba14c106378370fc4c8ff39c5dd2",
+      "sha256": "161280bb039397bd7422981cb91369ebbf9f42ead229951ceb007a18e6a08e5f",
+      "bytes": 1713
+    },
+    {
+      "path": "tests/sql/communication-local-fixture.sql",
+      "mode": "100644",
+      "git_blob": "244a81892d8014f196fd35ea77543ae999476af0",
+      "sha256": "f4cb5e9fcb17062b29c816f8b20f5009c180befda3c88cfc4195a3dd32ce8e10",
+      "bytes": 3469
+    },
+    {
+      "path": "tests/sql/customer-control-service-regression.sql",
+      "mode": "100644",
+      "git_blob": "5e8650ac56750669fc584a8311f1b30a34e6e87d",
+      "sha256": "363e38fc24dfb9c3bb575f2a5f95dbc9723ea35cd93c48ad7cab84fa4e395b39",
+      "bytes": 4865
+    },
+    {
+      "path": "tests/sql/order-communication-regression.sql",
+      "mode": "100644",
+      "git_blob": "f25f1b28aa66b9b64bf8bc771e9e8efc011a906a",
+      "sha256": "5a74cd6f0bbb433570a06b3e31b5bd2ade333bc789bf00cf0a3cb3d68d5df838",
+      "bytes": 6606
+    },
+    {
+      "path": "tests/sql/reliability-report-regression.sql",
+      "mode": "100644",
+      "git_blob": "752709b0f8c98cbd44bb3824a4c890323ce3846a",
+      "sha256": "9fe3fa410d5ee3cedd6c0d631624d6f01a309c1fa360554083821fc2d87f4981",
+      "bytes": 3124
+    },
+    {
+      "path": "tests/sql/staff-requests-local-fixture.sql",
+      "mode": "100644",
+      "git_blob": "05c6a7d7d858494f24bf8151ca8ac2872784af69",
+      "sha256": "d2d77aa9569661a03f7f516031845e468fc2bc850dd4035ac9f91aa918ff5d17",
+      "bytes": 2815
+    },
+    {
+      "path": "tests/staff-requests-db.mjs",
+      "mode": "100644",
+      "git_blob": "00b7d2ebeea6b0e73649d565a728c56a970575af",
+      "sha256": "f395993586daed6a99761ad0ba75434c01cb71f113e9d35324b310a361a016be",
+      "bytes": 12140
+    },
+    {
+      "path": "tests/staff-requests.test.mjs",
+      "mode": "100644",
+      "git_blob": "e11d4099dbf30f86816849ce59324b7263662031",
+      "sha256": "4e3272403628d612971afd24e75095872d5cb3d40872c9ee3c402e49bd43c975",
+      "bytes": 3742
+    },
+    {
+      "path": "tests/support-and-history.test.mjs",
+      "mode": "100644",
+      "git_blob": "b51ddfb9f45be49b9f4f2e2248d43710086c8bd7",
+      "sha256": "67d44ba0450bb19f9ad8b5d64cc45fd56a3fbf35c80de6cdeec2fa084bf509ac",
+      "bytes": 2991
+    },
+    {
+      "path": "tests/ton-payment-inputs.test.mjs",
+      "mode": "100644",
+      "git_blob": "4d5ddb6bf2d2938ab831a5ad49968301b9e53024",
+      "sha256": "2075e3f8dc676e43bbb7f902ebbaabc4b2c2ecb7716b90ff25411e16d3bf3eb3",
+      "bytes": 1827
+    },
+    {
+      "path": "tests/ui-components.test.mjs",
+      "mode": "100644",
+      "git_blob": "c9ed7bd6aed1bcb9865e4ae3e3a82d53cbaa7e6a",
+      "sha256": "3bc5d9cf7904f4a1f7f33c61b4fe9fdeedb06355d88b2960c8d8056891b7981f",
+      "bytes": 2489
+    },
+    {
+      "path": "tsconfig.json",
+      "mode": "100644",
+      "git_blob": "3a13f90a773b0facb675bf5b1a8239c8f33d36f5",
+      "sha256": "be18523b23b78b6e1a876ddd107d330f0168bddf09d751b57e0b5edce69c66f3",
+      "bytes": 666
+    },
+    {
+      "path": "vendor/shadcn-tailwind-4.13.0.LICENSE.md",
+      "mode": "100644",
+      "git_blob": "fad4d887a681dd49233e5ed01ee2c7a1513089a0",
+      "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+      "bytes": 1063
+    },
+    {
+      "path": "vendor/shadcn-tailwind-4.13.0.css",
+      "mode": "100644",
+      "git_blob": "7807c58eb94de8b764b9b6b7b5d8cde6d012b17f",
+      "sha256": "bc7d83425702955b4cb67cb14ede9d603f9d912376d57a2d81d661094d2a782a",
+      "bytes": 16041
+    },
+    {
+      "path": "vite.config.ts",
+      "mode": "100644",
+      "git_blob": "d8c8054909af78d5d882f49271e1e322c2bfc4dd",
+      "sha256": "43e5f02f727ca043f08ebf34789f330580a7a0cb90f426c92f4a454d066988fc",
+      "bytes": 1807
+    },
+    {
+      "path": "worker/index.ts",
+      "mode": "100644",
+      "git_blob": "b3cd137862c517c1053481cf6efdf6dd4d423cdc",
+      "sha256": "2ed36d7fa996e946d9d7695c5925e7760246f6bf8fa35c06f1bc515c087dc450",
+      "bytes": 1731
+    }
+  ]
+}

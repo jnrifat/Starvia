@@ -1,0 +1,1 @@
+export function RouteLoading() { return <div role="status" aria-live="polite" className="mx-auto max-w-7xl space-y-5 p-8"><p className="text-sm text-muted-foreground">Loading your latest records…</p><div className="h-12 w-64 animate-pulse rounded-xl bg-muted" /><div className="h-64 animate-pulse rounded-2xl bg-muted" /></div>; }

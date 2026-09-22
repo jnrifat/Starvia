@@ -1,0 +1,30 @@
+-- Minimal isolated PostgreSQL fixture for unchanged platform dependencies.
+-- Never execute this setup on the connected Supabase project.
+create role anon;
+create role authenticated;
+create role service_role bypassrls;
+create schema auth;
+create schema private;
+grant usage on schema auth,private,public to anon,authenticated,service_role;
+create table auth.users(id uuid primary key);
+create function auth.uid() returns uuid language sql stable as $$select (nullif(current_setting('request.jwt.claims',true),'')::jsonb->>'sub')::uuid $$;
+create table public.profiles(id uuid primary key references auth.users,role text);
+create table public.admin_staff(user_id uuid primary key references auth.users,staff_role text,status text);
+create table public.customer_account_controls(customer_id uuid primary key references auth.users,account_status text default 'ACTIVE');
+create table public.orders(id uuid primary key default gen_random_uuid(),user_id uuid references auth.users,order_number text);
+create table public.notifications(id uuid primary key default gen_random_uuid(),user_id uuid references auth.users,notification_type text,title text,body text,href text,dedupe_key text unique);
+create table public.support_inquiries(id uuid primary key default gen_random_uuid(),user_id uuid references auth.users,order_id uuid references public.orders,status text default 'OPEN',admin_note text);
+create function public.current_user_is_active_admin() returns boolean language sql stable security definer set search_path='' as $$select exists(select 1 from public.admin_staff where user_id=auth.uid() and status='ACTIVE')$$;
+create function public.current_user_is_master_admin() returns boolean language sql stable security definer set search_path='' as $$select exists(select 1 from public.admin_staff where user_id=auth.uid() and status='ACTIVE' and staff_role='MASTER_ADMIN')$$;
+create function private.current_account_can_read() returns boolean language sql stable security definer set search_path='' as $$select public.current_user_is_active_admin() or exists(select 1 from public.profiles p left join public.customer_account_controls c on c.customer_id=p.id where p.id=auth.uid() and p.role='customer' and coalesce(c.account_status,'ACTIVE') not in ('PERMANENTLY_SUSPENDED','DELETED'))$$;
+create function private.set_phase_3_updated_at() returns trigger language plpgsql as $$begin new.updated_at=now();return new;end$$;
+grant select on public.profiles,public.admin_staff,public.customer_account_controls,public.orders to authenticated;
+grant all on all tables in schema public to service_role;
+alter table public.orders enable row level security;
+create policy orders_read on public.orders for select to authenticated using((select private.current_account_can_read()) and (user_id=auth.uid() or public.current_user_is_active_admin()));
+insert into auth.users select gen_random_uuid() from generate_series(1,3);
+insert into public.profiles select id,'customer' from auth.users;
+insert into public.admin_staff select id,case when row_number() over(order by id)=1 then 'MASTER_ADMIN' else 'ADMIN' end,'ACTIVE' from auth.users order by id limit 2;
+update public.profiles set role='admin' where id in (select user_id from public.admin_staff);
+insert into public.customer_account_controls select id,'ACTIVE' from public.profiles where role='customer';
+insert into public.orders(user_id,order_number) select id,'ISOLATED-TEST-44' from public.profiles where role='customer';

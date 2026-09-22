@@ -1,0 +1,133 @@
+// Isolated PostgreSQL checks: synthetic staff and ledgers only; never production.
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+if (!process.env.PGLITE_MODULE) throw new Error('Set PGLITE_MODULE to a scratch PGlite installation.');
+const { PGlite } = await import(process.env.PGLITE_MODULE);
+const db = new PGlite();
+const read = file => fs.readFile(new URL(file, import.meta.url), 'utf8');
+const uid = () => crypto.randomUUID();
+let checks = 0;
+function equal(actual, expected, message) { assert.deepEqual(actual, expected, message); checks++; }
+async function rejects(promise, pattern) { await assert.rejects(promise, pattern); checks++; }
+async function as(id, sql, params=[], role='authenticated') {
+ await db.exec('reset role');
+ await db.query("select set_config('request.jwt.claims',$1,false)", [JSON.stringify({sub:id})]);
+ await db.exec(`set role ${role}`);
+ try { return (await db.query(sql,params)).rows; } finally { await db.exec('reset role'); }
+}
+try {
+ await db.exec(await read('./sql/communication-local-fixture.sql'));
+ await db.exec(await read('./sql/staff-requests-local-fixture.sql'));
+ const source=await read('../supabase/migrations/20260905090000_phase_35_reward_funding_and_payout_balances.sql');
+ const balance=source.match(/create or replace function public\.current_admin_payout_account\(\)[\s\S]*?\n\$\$;/)[0].replace('security definer','security invoker');
+ await db.exec(balance);
+ const files=await fs.readdir(new URL('../supabase/migrations/',import.meta.url));
+ await db.exec(await read('../supabase/migrations/'+files.find(f=>f.endsWith('_staff_messages_and_payout_requests.sql'))));
+ const master=(await db.query("select user_id from admin_staff where staff_role='MASTER_ADMIN'")).rows[0].user_id;
+ const admin=(await db.query("select user_id from admin_staff where staff_role='ADMIN'")).rows[0].user_id;
+ const customer=(await db.query("select id from profiles where role='customer'")).rows[0].id;
+ const other=uid();
+ await db.query("insert into auth.users values($1)",[other]);
+ await db.query("insert into admin_staff(user_id,staff_role,status) values($1,'ADMIN','ACTIVE')",[other]);
+ const send=(actor, target, id, body)=>as(actor,'select send_admin_direct_message($1,$2,$3) as id',[target,id,body]);
+ const msg=uid();
+ await rejects(send(customer,admin,uid(),'Spoof'),/ACTIVE_ADMIN_REQUIRED/);
+ await rejects(as(null,'select admin_direct_message_threads()',[],'anon'),/permission denied/);
+ await rejects(send(other,admin,uid(),'Cross-admin message'),/PRIVATE_CONVERSATION_UNAVAILABLE/);
+ await send(admin,admin,msg,'  Private fixture message  ');
+ equal((await as(admin,'select body from admin_direct_messages'))[0].body,'Private fixture message');
+ equal((await as(other,'select * from admin_direct_messages')).length,0,'other admins cannot read the thread');
+ equal((await as(customer,'select * from admin_direct_messages')).length,0,'customers cannot read staff messages');
+ equal((await as(master,'select * from admin_direct_messages')).length,1);
+ await send(admin,admin,msg,'Private fixture message');
+ equal((await db.query('select count(*)::int as n from notifications')).rows[0].n,1,'idempotent send notifies once');
+ await rejects(send(admin,admin,msg,'Changed text'),/REQUEST_KEY_CONFLICT/);
+ await rejects(as(admin,'update admin_direct_messages set body=$1 where id=$2',['Changed',msg]),/permission denied/);
+ await rejects(as(admin,'delete from admin_direct_messages'),/permission denied/);
+ await rejects(as(admin,'insert into admin_direct_messages(admin_id,sender_id,body) values($1,$2,$3)',[admin,master,'Spoofed sender']),/permission denied/);
+ await rejects(as(admin,'insert into admin_direct_messages(admin_id,body,created_at) values($1,$2,now())',[admin,'Forged date']),/permission denied/);
+ const threads=async actor=>(await as(actor,'select admin_direct_message_threads() as value'))[0].value;
+ equal((await threads(master)).unread,1);
+ await as(master,'select mark_admin_message_read($1)',[msg]);
+ equal((await threads(master)).unread,0);
+ await rejects(as(other,'select mark_admin_message_read($1)',[msg]),/PRIVATE_CONVERSATION_UNAVAILABLE/);
+ await rejects(as(master,"insert into admin_message_reads(admin_id,reader_id,last_read_at) values($1,$2,now()+interval '1 day') on conflict(admin_id,reader_id) do update set last_read_at=excluded.last_read_at",[admin,master]),/INVALID_READ_CURSOR/);
+ const reply=uid(); await send(master,admin,reply,'Master reply');
+ equal((await threads(admin)).unread,1);
+ await as(admin,'select mark_admin_message_read($1)',[reply]);
+ equal((await threads(admin)).unread,0);
+ await as(admin,'select mark_admin_message_read($1)',[msg]);
+ equal((await threads(admin)).unread,0,'read cursor cannot move backwards');
+ await db.query("update admin_staff set status='SUSPENDED' where user_id=$1",[admin]);
+ equal((await as(admin,'select * from admin_direct_messages')).length,0,'inactive stale sessions lose read access');
+ await rejects(send(admin,admin,uid(),'Inactive'),/ACTIVE_ADMIN_REQUIRED/);
+ await rejects(send(master,admin,uid(),'To inactive'),/PRIVATE_CONVERSATION_UNAVAILABLE/);
+ await db.query("update admin_staff set status='ACTIVE' where user_id=$1",[admin]);
+ for(let i=0;i<9;i++) await send(admin,admin,uid(),'Rate fixture '+i);
+ await rejects(send(admin,admin,uid(),'Rate overflow'),/wait a minute/);
+ await send(admin,admin,msg,'Private fixture message');
+ checks++;
+ // Use the existing balance RPC with actual synthetic sources, adjustments and deductions.
+ const distribution=uid();
+ await db.query("insert into order_profit_distributions(id,completed_by_admin_id,completed_by_role_snapshot,admin_share_usd) values($1,$2,'ADMIN',5)",[distribution,admin]);
+ await db.query('insert into profit_distribution_adjustments(distribution_id,admin_share_adjustment_usd) values($1,-0.000001)',[distribution]);
+ const request=uid(), requestFn='select create_admin_payout_request($1,$2) as id';
+ await rejects(as(admin,requestFn,[request,'Fixture request']),/PAYOUT_REQUEST_MINIMUM_5/);
+ await db.query('insert into admin_compensation_entries(admin_id,amount_usd) values($1,0.000001)',[admin]);
+ await rejects(as(customer,requestFn,[uid(),'Customer']),/ACTIVE_REGULAR_ADMIN_REQUIRED/);
+ await rejects(as(master,requestFn,[uid(),'Master']),/ACTIVE_REGULAR_ADMIN_REQUIRED/);
+ await as(admin,requestFn,[request,'Fixture request']);
+ const getRequest=async()=>(await as(admin,'select * from admin_payout_requests where id=$1',[request]))[0];
+ equal(Number((await getRequest()).requested_usd),5,'exactly 5 is eligible');
+ const beforeNotifications=(await db.query('select count(*)::int as n from notifications')).rows[0].n;
+ await as(admin,requestFn,[request,'Fixture request']);
+ equal((await db.query('select count(*)::int as n from notifications')).rows[0].n,beforeNotifications,'retry creates no duplicate request notification');
+ await rejects(as(admin,requestFn,[request,'Different note']),/REQUEST_KEY_CONFLICT/);
+ await rejects(as(admin,requestFn,[uid(),'Duplicate']),/PAYOUT_REQUEST_ALREADY_OPEN/);
+ equal(Number((await as(admin,'select available_payout_usd from current_admin_payout_account()'))[0].available_payout_usd),5,'request does not reserve or deduct balance');
+ equal((await as(other,'select * from admin_payout_requests')).length,0);
+ equal((await as(customer,'select * from admin_payout_requests')).length,0);
+ await rejects(as(admin,'update admin_payout_requests set paid_usd=5 where id=$1',[request]),/permission denied/);
+ await rejects(as(admin,"update admin_payout_requests set status='PAID' where id=$1",[request]),/REQUEST_OWNER_CAN_ONLY_CANCEL/);
+ await rejects(as(master,"update admin_payout_requests set status='PAID' where id=$1",[request]),/DECLINE_REASON_REQUIRED/);
+ await rejects(as(admin,'insert into admin_payout_requests(id,requested_usd) values($1,500)',[uid()]),/permission denied/);
+ equal((await as(other,"update admin_payout_requests set status='CANCELLED' where id=$1 returning id",[request])).length,0);
+ const active=uid();
+ await db.query("insert into admin_payout_transfer_intents values($1,$2,5,'BROADCAST')",[active,admin]);
+ await rejects(as(admin,"update admin_payout_requests set status='CANCELLED' where id=$1",[request]),/PAYOUT_TRANSFER_IN_PROGRESS/);
+ await rejects(as(master,"update admin_payout_requests set status='DECLINED',decision_note='Wait for transfer' where id=$1",[request]),/PAYOUT_TRANSFER_IN_PROGRESS/);
+ await db.query("update admin_payout_transfer_intents set status='CONFIRMED' where id=$1",[active]);
+ // Real settlements only; linking does not write a second settlement or change amount.
+ const partial=uid();
+ await db.query('insert into admin_payout_settlements(id,admin_id,total_usd) values($1,$2,2)',[partial,admin]);
+ equal(Number((await getRequest()).paid_usd),2); equal((await getRequest()).status,'PENDING');
+ await db.query('insert into admin_payout_settlements(admin_id,total_usd) values($1,1)',[other]);
+ equal(Number((await getRequest()).paid_usd),2,'another admin payment cannot satisfy request');
+ await db.query('insert into admin_payout_settlements(admin_id,total_usd) values($1,3)',[admin]);
+ equal((await getRequest()).status,'PAID'); equal(Number((await getRequest()).paid_usd),5);
+ equal((await as(admin,'select * from admin_payout_request_settlements')).length,2);
+ equal((await as(other,'select * from admin_payout_request_settlements')).length,0);
+ equal(Number((await as(admin,'select available_payout_usd from current_admin_payout_account()'))[0].available_payout_usd),0,'only settlements deduct funds');
+ await rejects(as(master,"update admin_payout_requests set status='DECLINED',decision_note='Too late' where id=$1",[request]),/PAYOUT_REQUEST_ALREADY_RESOLVED/);
+ await rejects(as(admin,'insert into admin_payout_request_settlements values($1,$2,5)',[request,uid()]),/permission denied/);
+ await rejects(as(admin,'delete from admin_payout_requests where id=$1',[request]),/permission denied/);
+ // Accrual, reward funding and active reservations all affect eligibility.
+ await db.query('insert into admin_compensation_entries(admin_id,amount_usd) values($1,10)',[admin]);
+ await db.query("insert into loyalty_reward_funding_allocations(admin_id,staff_role_snapshot,amount_usd) values($1,'ADMIN',5.000001)",[admin]);
+ await rejects(as(admin,requestFn,[uid(),'Below after funding']),/PAYOUT_REQUEST_MINIMUM_5/);
+ await db.query('insert into admin_compensation_entries(admin_id,amount_usd) values($1,0.000001)',[admin]);
+ await db.query("update admin_payout_transfer_intents set status='AWAITING_WALLET' where id=$1",[active]);
+ await rejects(as(admin,requestFn,[uid(),'Reserved']),/PAYOUT_TRANSFER_IN_PROGRESS/);
+ await db.query("update admin_payout_transfer_intents set status='CANCELLED' where id=$1",[active]);
+ const cancel=uid(); await as(admin,requestFn,[cancel,'Cancel test']);
+ await as(admin,"update admin_payout_requests set status='CANCELLED' where id=$1",[cancel]);
+ equal((await as(admin,'select status from admin_payout_requests where id=$1',[cancel]))[0].status,'CANCELLED');
+ const decline=uid(); await as(admin,requestFn,[decline,'Decline test']);
+ await rejects(as(master,"update admin_payout_requests set status='DECLINED',decision_note=' ' where id=$1",[decline]),/DECLINE_REASON_REQUIRED/);
+ await as(master,"update admin_payout_requests set status='DECLINED',decision_note='Please confirm your payout address.' where id=$1",[decline]);
+ equal((await as(admin,'select decision_note from admin_payout_requests where id=$1',[decline]))[0].decision_note,'Please confirm your payout address.');
+ // A manual settlement below the request threshold still works without a request.
+ const tiny=uid(); await db.query('insert into admin_payout_settlements(id,admin_id,total_usd) values($1,$2,0.25)',[tiny,other]);
+ equal((await db.query('select count(*)::int as n from admin_payout_request_settlements where settlement_id=$1',[tiny])).rows[0].n,0);
+ console.log(`Phase 47 isolated database checks passed: ${checks} assertions covering message privacy, read cursors, retry idempotency, rate limits, exact threshold, deductions, request states and settlement links.`);
+} finally { await db.close(); }

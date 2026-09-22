@@ -1,0 +1,7 @@
+{
+  "imports": {
+    "@mtcute/core": "jsr:@mtcute/core@0.32.0",
+    "@mtcute/web": "npm:@mtcute/web@0.32.0",
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@2.112.4"
+  }
+}

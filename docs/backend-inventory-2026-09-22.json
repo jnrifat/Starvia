@@ -1,0 +1,333 @@
+{
+  "captured_on": "2026-09-22",
+  "project_ref": "lcnfirivkymvufnrsqvk",
+  "functions": [
+    {
+      "name": "verify-telegram-username",
+      "status": "ACTIVE",
+      "version": 3,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    },
+    {
+      "name": "create-order-quote",
+      "status": "ACTIVE",
+      "version": 6,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    },
+    {
+      "name": "verify-order-payment",
+      "status": "ACTIVE",
+      "version": 4,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    },
+    {
+      "name": "admin-review-payment",
+      "status": "ACTIVE",
+      "version": 1,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": false
+    },
+    {
+      "name": "admin-manage-fulfillment",
+      "status": "ACTIVE",
+      "version": 6,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    },
+    {
+      "name": "scan-order-payments",
+      "status": "ACTIVE",
+      "version": 1,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    },
+    {
+      "name": "master-admin-manage-staff",
+      "status": "ACTIVE",
+      "version": 1,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    },
+    {
+      "name": "download-order-invoice",
+      "status": "ACTIVE",
+      "version": 2,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    },
+    {
+      "name": "master-admin-manage-rewards",
+      "status": "ACTIVE",
+      "version": 3,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    },
+    {
+      "name": "download-monthly-finance-statement",
+      "status": "ACTIVE",
+      "version": 4,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    },
+    {
+      "name": "manage-loyalty-redemption",
+      "status": "ACTIVE",
+      "version": 3,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    },
+    {
+      "name": "master-admin-manage-commerce",
+      "status": "ACTIVE",
+      "version": 6,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    },
+    {
+      "name": "master-admin-manage-customers",
+      "status": "ACTIVE",
+      "version": 5,
+      "verify_jwt": true,
+      "import_map": true,
+      "source_in_current_release": true
+    }
+  ],
+  "applied_migrations": [
+    {
+      "version": "20260829150642",
+      "name": "phase_2_auth_foundation"
+    },
+    {
+      "version": "20260829150727",
+      "name": "optimize_profile_policies"
+    },
+    {
+      "version": "20260829153848",
+      "name": "phase_3_catalog_and_recipient_checks"
+    },
+    {
+      "version": "20260829161628",
+      "name": "add_telegram_verification_diagnostics"
+    },
+    {
+      "version": "20260830030417",
+      "name": "phase_4_pricing_and_order_quotes"
+    },
+    {
+      "version": "20260830041944",
+      "name": "phase_4_pricing_safety_and_testnet_wallet"
+    },
+    {
+      "version": "20260830042222",
+      "name": "harden_volume_discount_tier_access"
+    },
+    {
+      "version": "20260830044654",
+      "name": "phase_5_payment_verification"
+    },
+    {
+      "version": "20260830045039",
+      "name": "index_payment_submission_transaction_fk"
+    },
+    {
+      "version": "20260830082403",
+      "name": "fix_create_order_quote_expiry_ambiguity"
+    },
+    {
+      "version": "20260830085252",
+      "name": "phase_6_admin_payment_review"
+    },
+    {
+      "version": "20260830085806",
+      "name": "harden_admin_payment_review"
+    },
+    {
+      "version": "20260830140336",
+      "name": "index_fulfillment_audit_actors"
+    },
+    {
+      "version": "20260830201055",
+      "name": "phase_9_automatic_payments_support_and_customer_history"
+    },
+    {
+      "version": "20260830201322",
+      "name": "phase_9_security_advisor_cleanup"
+    },
+    {
+      "version": "20260830201431",
+      "name": "phase_9_quote_status_sync"
+    },
+    {
+      "version": "20260831082016",
+      "name": "phase_10_multi_admin_roster"
+    },
+    {
+      "version": "20260831082351",
+      "name": "fix_admin_claim_order_ambiguity"
+    },
+    {
+      "version": "20260831083056",
+      "name": "restrict_fulfillment_finance_to_master"
+    },
+    {
+      "version": "20260831083603",
+      "name": "harden_admin_rpc_privileges"
+    },
+    {
+      "version": "20260831084056",
+      "name": "make_order_claim_race_safe"
+    },
+    {
+      "version": "20260831084258",
+      "name": "fix_claim_conflict_target"
+    },
+    {
+      "version": "20260831194129",
+      "name": "phase_21_seven_day_invoices"
+    },
+    {
+      "version": "20260901041328",
+      "name": "phase_22_admin_profit_sharing"
+    },
+    {
+      "version": "20260901111115",
+      "name": "update_fragment_star_purchase_rate"
+    },
+    {
+      "version": "20260901122014",
+      "name": "phase_25_master_rewards_and_star_grants"
+    },
+    {
+      "version": "20260902043231",
+      "name": "phase_27_payment_scan_30_seconds"
+    },
+    {
+      "version": "20260902050609",
+      "name": "fix_reward_pool_service_access"
+    },
+    {
+      "version": "20260902055127",
+      "name": "phase_29_loyalty_and_reward_pool_controls"
+    },
+    {
+      "version": "20260902060459",
+      "name": "phase_29_loyalty_indexes"
+    },
+    {
+      "version": "20260902120749",
+      "name": "refine_loyalty_redemption_steps"
+    },
+    {
+      "version": "20260903164905",
+      "name": "phase_31_customer_experience"
+    },
+    {
+      "version": "20260903165044",
+      "name": "index_order_ratings_owned_order"
+    },
+    {
+      "version": "20260904062330",
+      "name": "phase_32_commerce_notifications_promotions"
+    },
+    {
+      "version": "20260904152521",
+      "name": "phase_33_testnet_ton_admin_payouts"
+    },
+    {
+      "version": "20260904152732",
+      "name": "phase_33_payout_index_advisors"
+    },
+    {
+      "version": "20260905051016",
+      "name": "fix_checkout_payment_settings_access"
+    },
+    {
+      "version": "20260905062210",
+      "name": "phase_35_reward_funding_and_payout_balances"
+    },
+    {
+      "version": "20260905062636",
+      "name": "phase_35_reward_funding_advisor_fixes"
+    },
+    {
+      "version": "20260905132458",
+      "name": "fix_master_payout_configuration_access"
+    },
+    {
+      "version": "20260905143432",
+      "name": "phase_37_payout_notifications_and_comments"
+    },
+    {
+      "version": "20260905144044",
+      "name": "phase_37_payout_comment_rollout_safety"
+    },
+    {
+      "version": "20260906043431",
+      "name": "phase_39_master_customer_directory"
+    },
+    {
+      "version": "20260906043648",
+      "name": "phase_39_customer_rpc_invoker_security"
+    },
+    {
+      "version": "20260906052358",
+      "name": "phase_40_customer_controls"
+    },
+    {
+      "version": "20260906052746",
+      "name": "phase_40_advisor_hardening"
+    },
+    {
+      "version": "20260906052830",
+      "name": "phase_40_private_gate_execution"
+    },
+    {
+      "version": "20260906115445",
+      "name": "fix_customer_control_service_authorization"
+    },
+    {
+      "version": "20260908112027",
+      "name": "reliability_and_reporting"
+    },
+    {
+      "version": "20260909034047",
+      "name": "order_communication_and_announcements"
+    },
+    {
+      "version": "20260915151825",
+      "name": "admin_inbox_screenshots_quick_replies"
+    },
+    {
+      "version": "20260918142326",
+      "name": "loyalty_earning_rate_snapshots"
+    },
+    {
+      "version": "20260920094158",
+      "name": "staff_messages_and_payout_requests"
+    },
+    {
+      "version": "20260920140429",
+      "name": "reconcile_compensation_payouts"
+    }
+  ],
+  "notes": [
+    "Metadata only; no database rows, Auth users, Storage objects or secret values are included.",
+    "The legacy admin-review-payment endpoint remains deployed; it is not part of the current application's source. Do not restore its old approval workflow.",
+    "Historical migration timestamps differ between source filenames and live applied history. Reconcile before any database push."
+  ]
+}
